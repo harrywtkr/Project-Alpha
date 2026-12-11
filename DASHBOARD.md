@@ -1,3 +1,140 @@
-# Project Alpha dashboard
+# Project Alpha | Research dashboard
 
-No live scans have been run yet.
+Last run: 2026-12-11T23:17:15+00:00
+
+**Research only. No automatic trades. Missing data is not a pass.**
+
+Processed: 45 | Pending: 1137 | Errors: 5
+
+## Recent findings
+
+| Date | Company / ticker | Form | Status | Key issues | Source |
+|---|---|---|---|---|---|
+| 2026-12-10 | CMTL | 10-Q | REJECT_GROWTH | quarterly revenue growth, cash runway, operating income, free cash flow, market cap USD, median daily dollar volume, prior quarterly growth, EV / annual sales, EV / annual operating income, 20-session price runup, materi | [Original](https://www.sec.gov/Archives/edgar/data/23197/0000023197-26-000133.txt) |
+| 2026-12-10 | OXM | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, operating income, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 I | [Original](https://www.sec.gov/Archives/edgar/data/75288/0000075288-26-000108.txt) |
+| 2026-12-10 | MITK | 10-K | REVIEW_MISSING | fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, EV / annual sales, EV / annual operating income, 20- | [Original](https://www.sec.gov/Archives/edgar/data/807863/0000807863-26-000047.txt) |
+| 2026-12-10 | BKE | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, market cap USD, median daily dollar volume, cash runway, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest | [Original](https://www.sec.gov/Archives/edgar/data/885245/0000885245-26-000048.txt) |
+| 2026-12-10 | ProtoKinetix, Inc. (0001128189) (Filer) | 10-Q | IDENTITY_UNRESOLVED |  | [Original](https://www.sec.gov/Archives/edgar/data/1128189/0001079973-26-001607.txt) |
+| 2026-12-10 | Bakhu Holdings, Corp. (0001440153) (Filer) | 10-K | IDENTITY_UNRESOLVED |  | [Original](https://www.sec.gov/Archives/edgar/data/1440153/0001096906-26-001958.txt) |
+| 2026-12-10 | RH | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability | [Original](https://www.sec.gov/Archives/edgar/data/1528849/0001104659-26-136289.txt) |
+| 2026-12-10 | GIII | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, market cap USD, median daily dollar volume, cash runway, operating income, free cash flow, EV / annual sales, EV / annual operating income, 20-session price runup, materi | [Original](https://www.sec.gov/Archives/edgar/data/821002/0001104659-26-136291.txt) |
+| 2026-12-10 | SPACCircle Acquisition Corp. (0002131303) (Filer) | 10-Q | IDENTITY_UNRESOLVED |  | [Original](https://www.sec.gov/Archives/edgar/data/2131303/0001185185-26-005938.txt) |
+| 2026-12-10 | GCO | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, cash runway, free cash flow, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Tr | [Original](https://www.sec.gov/Archives/edgar/data/18498/0001193125-26-492813.txt) |
+| 2026-12-10 | URBN | 10-Q | REJECT_GROWTH | quarterly revenue growth, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability | [Original](https://www.sec.gov/Archives/edgar/data/912615/0001193125-26-493194.txt) |
+| 2026-12-10 | PL | 10-Q | REJECT_GROWTH | operating income, free cash flow, market cap USD, median daily dollar volume, share dilution, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability | [Original](https://www.sec.gov/Archives/edgar/data/1836833/0001193125-26-493236.txt) |
+| 2026-12-10 | LAKE | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, operating income, market cap USD, median daily dollar volume, cash runway, share dilution, EV / annual sales, EV / annual operating income, 20-session price runup, materi | [Original](https://www.sec.gov/Archives/edgar/data/798081/0001193125-26-493344.txt) |
+| 2026-12-10 | MAYS | 10-Q | REJECT_GROWTH | quarterly revenue growth, cash runway, operating income, free cash flow, market cap USD, median daily dollar volume, prior quarterly growth, EV / annual sales, EV / annual operating income, 20-session price runup, materi | [Original](https://www.sec.gov/Archives/edgar/data/54187/0001206774-26-000631.txt) |
+| 2026-12-09 | Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne | POLICY | POLICY_LEAD_ONLY |  | [Original](https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john) |
+| 2026-12-09 | National Pearl Harbor Remembrance Day, 2026 | POLICY | POLICY_LEAD_ONLY |  | [Original](https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026) |
+| 2026-12-09 | CPB | 10-Q | REJECT_GROWTH | quarterly revenue growth, market cap USD, median daily dollar volume, prior quarterly growth, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability | [Original](https://www.sec.gov/Archives/edgar/data/16732/0000016732-26-000042.txt) |
+| 2026-12-09 | KFY | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, cash runway, free cash flow, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Tr | [Original](https://www.sec.gov/Archives/edgar/data/56679/0000056679-26-000045.txt) |
+| 2026-12-09 | MEI | 10-Q | REJECT_GROWTH | quarterly revenue growth, operating income, free cash flow, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest av | [Original](https://www.sec.gov/Archives/edgar/data/65270/0000065270-26-000071.txt) |
+| 2026-12-09 | ASYS | 10-K | REJECT_GROWTH | share dilution, fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, EV / annual sales, EV / annual opera | [Original](https://www.sec.gov/Archives/edgar/data/720500/0000720500-26-000015.txt) |
+| 2026-12-09 | JACK | 10-K | REVIEW_MISSING | fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, share dilution, EV / annual sales, EV / annual opera | [Original](https://www.sec.gov/Archives/edgar/data/807882/0000807882-26-000110.txt) |
+| 2026-12-09 | MTN | 10-Q | REJECT_GROWTH | quarterly revenue growth, operating income, market cap USD, median daily dollar volume, prior quarterly growth, cash runway, free cash flow, EV / annual sales, EV / annual operating income, 20-session price runup, materi | [Original](https://www.sec.gov/Archives/edgar/data/812011/0000812011-26-000181.txt) |
+| 2026-12-09 | NVDA | 10-Q | REVIEW_MISSING | market cap USD, median daily dollar volume, cash runway, free cash flow, share dilution, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability | [Original](https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000101.txt) |
+| 2026-12-09 | CTRN | 10-Q | REJECT_GROWTH | quarterly revenue growth, operating income, market cap USD, median daily dollar volume, cash runway, free cash flow, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading  | [Original](https://www.sec.gov/Archives/edgar/data/1318484/0001104659-26-136000.txt) |
+| 2026-12-09 | IX Acquisition Corp. (0001852019) (Filer) | 10-Q | IDENTITY_UNRESOLVED |  | [Original](https://www.sec.gov/Archives/edgar/data/1852019/0001104659-26-136035.txt) |
+| 2026-12-09 | WOOF | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, market cap USD, median daily dollar volume, share dilution, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Inv | [Original](https://www.sec.gov/Archives/edgar/data/1826470/0001193125-26-492038.txt) |
+| 2026-12-09 | JILL | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability | [Original](https://www.sec.gov/Archives/edgar/data/1687932/0001193125-26-492070.txt) |
+| 2026-12-09 | SPWH | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, cash runway, free cash flow, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Tr | [Original](https://www.sec.gov/Archives/edgar/data/1132105/0001193125-26-492085.txt) |
+| 2026-12-09 | CPRT | 10-Q | REJECT_GROWTH | quarterly revenue growth, market cap USD, median daily dollar volume, prior quarterly growth, cash runway, share dilution, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Tr | [Original](https://www.sec.gov/Archives/edgar/data/900075/0001193125-26-492197.txt) |
+| 2026-12-09 | ALZN | 10-Q | REJECT_GROWTH | share dilution, fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, free cash flow, EV / annual sales, E | [Original](https://www.sec.gov/Archives/edgar/data/1677077/0001214659-26-015286.txt) |
+| 2026-12-09 | VERU | 10-K | REJECT_GROWTH | share dilution, fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, free cash flow, EV / annual sales, E | [Original](https://www.sec.gov/Archives/edgar/data/863894/0001437749-26-039188.txt) |
+| 2026-12-09 | SKIL | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, operating income, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 I | [Original](https://www.sec.gov/Archives/edgar/data/1774675/0001437749-26-039245.txt) |
+| 2026-12-09 | MIND | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, operating income, free cash flow, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk revie | [Original](https://www.sec.gov/Archives/edgar/data/926423/0001437749-26-039249.txt) |
+| 2026-12-09 | HNNA | 10-K | REVIEW_MISSING | fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, EV / annual sales, EV / annual operating income, 20- | [Original](https://www.sec.gov/Archives/edgar/data/1145255/0001437749-26-039250.txt) |
+| 2026-12-09 | PPIH | 10-Q | REJECT_GROWTH | quarterly revenue growth, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability | [Original](https://www.sec.gov/Archives/edgar/data/914122/0001437749-26-039257.txt) |
+| 2026-12-09 | UEC | 10-Q | REJECT_GROWTH | free cash flow, fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, EV / annual sales, EV / annual opera | [Original](https://www.sec.gov/Archives/edgar/data/1334933/0001437749-26-039279.txt) |
+| 2026-12-09 | P | 10-Q | FINANCIAL_LEAD | market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability | [Original](https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt) |
+| 2026-12-09 | ESSI | 10-Q | REJECT_GROWTH | quarterly revenue, operating income, market cap USD, median daily dollar volume, quarterly revenue growth, prior quarterly growth, cash runway, free cash flow, share dilution, EV / annual sales, EV / annual operating inc | [Original](https://www.sec.gov/Archives/edgar/data/1490873/0001477932-26-007476.txt) |
+| 2026-12-09 | Quantum Genesis AI Corp. (0001663038) (Filer) | 10-K | IDENTITY_UNRESOLVED |  | [Original](https://www.sec.gov/Archives/edgar/data/1663038/0001477932-26-007483.txt) |
+| 2026-12-09 | AI | 10-Q | REJECT_GROWTH | quarterly revenue growth, operating income, market cap USD, median daily dollar volume, prior quarterly growth, share dilution, EV / annual sales, EV / annual operating income, 20-session price runup, material risk revie | [Original](https://www.sec.gov/Archives/edgar/data/1577526/0001577526-26-000200.txt) |
+| 2026-12-09 | CHWY | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, market cap USD, median daily dollar volume, cash runway, free cash flow, share dilution, EV / annual sales, EV / annual operating income, 20-session price runup, material | [Original](https://www.sec.gov/Archives/edgar/data/1766502/0001628280-26-078022.txt) |
+| 2026-12-09 | BBTX | 10-Q | REVIEW_MISSING | fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, free cash flow, share dilution, EV / annual sales, E | [Original](https://www.sec.gov/Archives/edgar/data/2044950/0001628280-26-078025.txt) |
+| 2026-12-09 | SIF | 10-K | REVIEW_MISSING | fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, free cash flow, EV / annual sales, EV / annual opera | [Original](https://www.sec.gov/Archives/edgar/data/90168/0001628280-26-078033.txt) |
+| 2026-12-09 | JOHN WILEY & SONS, INC. (0000107140) (Filer) | 10-Q | IDENTITY_UNRESOLVED |  | [Original](https://www.sec.gov/Archives/edgar/data/107140/0001628280-26-078071.txt) |
+| 2026-12-09 | DLHC | 10-K | REVIEW_MISSING | fresh reporting period, market cap USD, median daily dollar volume, quarterly revenue, quarterly revenue growth, prior quarterly growth, cash runway, operating income, free cash flow, EV / annual sales, EV / annual opera | [Original](https://www.sec.gov/Archives/edgar/data/785557/0001628280-26-078195.txt) |
+| 2026-12-09 | DAKT | 10-Q | REJECT_GROWTH | quarterly revenue growth, prior quarterly growth, operating income, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 I | [Original](https://www.sec.gov/Archives/edgar/data/915779/0001628280-26-078198.txt) |
+| 2026-12-09 | SAIL | 10-Q | REJECT_GROWTH | quarterly revenue growth, operating income, market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability | [Original](https://www.sec.gov/Archives/edgar/data/2030781/0002030781-26-000023.txt) |
+| 2026-12-08 | Granting Pardon to Joe Louis | POLICY | POLICY_LEAD_ONLY |  | [Original](https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis) |
+| 2026-12-08 | Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act | POLICY | POLICY_LEAD_ONLY |  | [Original](https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act) |
+| 2026-11-01 | CSI AVIATION, INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_70CDCR27FC0000001_7012_70CDCR24A00000001_7012) |
+| 2026-04-24 | BARNARD CONSTRUCTION COMPANY, INCORPORATED | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_70B01C26F00000292_7014_70B01C26D00000006_7014) |
+| 2026-03-19 | ROHDE & SCHWARZ USA, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_693KA826F00088_6920_693KA826D00002_6920) |
+| 2026-03-13 | AMENTUM SERVICES, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_70CDCR26C00000016_7012_-NONE-_-NONE-) |
+| 2026-02-11 | AMI METALS, INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_70B01C26C00000006_7014_-NONE-_-NONE-) |
+| 2025-12-23 | FISHER SAND & GRAVEL CO | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_70B01C26F00000044_7014_70B01C26D00000012_7014) |
+| 2025-09-19 | SOUTHERN OHIO CLEANUP COMPANY LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_89303125FEM400428_8900_89303323DEM000089_8900) |
+| 2025-09-12 | BOOZ ALLEN HAMILTON INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA25F0033_4732_47QTCK18D0004_4732) |
+| 2025-08-01 | ACCENTURE FEDERAL SERVICES LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_91003125C0013_9100_-NONE-_-NONE-) |
+| 2025-03-13 | SCIENCE APPLICATIONS INTERNATIONAL CORPORATION | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA25F0009_4732_47QFCA22D0337_4732) |
+| 2025-02-01 | MAXIMUS FEDERAL SERVICES, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_91003125C0011_9100_-NONE-_-NONE-) |
+| 2024-10-01 | CENTRAL PLATEAU CLEANUP COMPANY, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_89303924FEM400054_8900_89303320DEM000030_8900) |
+| 2024-09-30 | LOCKHEED MARTIN CORPORATION | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_1305M224C0039_1330_-NONE-_-NONE-) |
+| 2024-09-30 | CADDELL CONSTRUCTION CO. (DE), LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_19AQMM24C0122_1900_-NONE-_-NONE-) |
+| 2024-08-16 | CLARK CONSTRUCTION GROUP LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47PM0024C0001_4740_-NONE-_-NONE-) |
+| 2024-07-19 | MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA24F0032_4732_47QTCK18D0031_4732) |
+| 2024-07-01 | LOCKHEED MARTIN CORP | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC24CA001_8000_-NONE-_-NONE-) |
+| 2024-06-27 | RAYTHEON COMPANY | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC24CA038_8000_-NONE-_-NONE-) |
+| 2024-06-13 | PANTEXAS DETERRENCE, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_89233224CNA000004_8900_-NONE-_-NONE-) |
+| 2024-05-01 | CACI, INC. - FEDERAL | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFRA24F0005_4732_47QTCK18D0009_4732) |
+| 2024-03-01 | MINBURN TECHNOLOGY GROUP, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_19AQMM24F0570_1900_NNG15SD34B_8000) |
+| 2024-02-17 | DELOITTE CONSULTING LLP | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFMA24F0013_4732_47QTCK18D0029_4732) |
+| 2023-10-01 | IDAHO ENVIRONMENTAL COALITION LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_89304223FEM400000_8900_89303321DEM000061_8900) |
+| 2023-09-28 | LMI CONSULTING, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA23F0053_4732_GS00Q14OADU141_4732) |
+| 2023-09-15 | ASRC FEDERAL FACILITIES LOGISTICS LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA052_8000_-NONE-_-NONE-) |
+| 2023-09-12 | BAE SYSTEMS SPACE & MISSION SYSTEMS INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA072_8000_-NONE-_-NONE-) |
+| 2023-09-11 | LEIDOS, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA23F0039_4732_47QTCK18D0008_4732) |
+| 2023-08-07 | CLARK CONSTRUCTION GROUP LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_15B70023C00000008_1540_-NONE-_-NONE-) |
+| 2023-05-18 | BLUE ORIGIN MANUFACTURING, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80MSFC23CA014_8000_-NONE-_-NONE-) |
+| 2023-05-17 | UNITED CLEANUP OAK RIDGE LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_89303523FEM400032_8900_89303322DEM000067_8900) |
+| 2023-04-01 | ADNET SYSTEMS INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA040_8000_-NONE-_-NONE-) |
+| 2023-03-30 | PTSI MANAGED SERVICES INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_693KA923F00076_6920_693KA923D00005_6920) |
+| 2023-03-23 | L3HARRIS TECHNOLOGIES, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA044_8000_-NONE-_-NONE-) |
+| 2023-03-01 | HII MISSION TECHNOLOGIES CORP | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA23F0016_4732_47QFCA22D0064_4732) |
+| 2023-03-01 | PERATON INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_1332KP23CNEEJ0001_1330_-NONE-_-NONE-) |
+| 2023-01-01 | RSI-QUANTITECH JV LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80MSFC23CA004_8000_-NONE-_-NONE-) |
+| 2022-10-17 | GARDAWORLD FEDERAL SERVICES LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_19AQMM22F3446_1900_19AQMM21D0008_1900) |
+| 2022-09-21 | HENSEL PHELPS CONSTRUCTION CO. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47PK0122C0005_4740_-NONE-_-NONE-) |
+| 2022-09-20 | MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA22F0056_4732_47QFCA22D0163_4732) |
+| 2022-09-19 | GOVCIO, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_36C10D22N0009_3600_36C10E19D0017_3600) |
+| 2022-09-09 | TELEDYNE BROWN ENGINEERING, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80MSFC22CA016_8000_-NONE-_-NONE-) |
+| 2022-09-06 | BOOZ ALLEN HAMILTON INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA22F0047_4732_GS00Q14OADU108_4732) |
+| 2022-07-25 | HII MISSION TECHNOLOGIES CORP | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA22F0039_4732_GS00Q14OADU109_4732) |
+| 2022-06-30 | AUSTAL USA, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_70Z02322C93220001_7008_-NONE-_-NONE-) |
+| 2022-06-03 | SALIENT CRGT, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA22F0026_4732_47QTCK18D0060_4732) |
+| 2022-05-01 | FIRST COAST SERVICE OPTIONS, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0018_7530_-NONE-_-NONE-) |
+| 2022-04-04 | GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA22F0018_4732_47QTCK18D0003_4732) |
+| 2022-03-04 | THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80MSFC22F0048_8000_80MSFC20D0004_8000) |
+| 2021-10-20 | THE MITRE CORPORATION | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_693KA822C00001_6920_-NONE-_-NONE-) |
+| 2021-09-30 | BOOZ ALLEN HAMILTON INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_36C10B21N10150057_3600_VA11816D1015_3600) |
+| 2021-04-23 | SYNERGY BUSINESS INNOVATION & SOLUTIONS INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_12314421F0279_1205_75N98119D00005_7529) |
+| 2021-04-21 | PARSONS GOVERNMENT SERVICES INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA21F0042_4732_GS00Q14OADU127_4732) |
+| 2021-02-01 | LEIDOS, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA21C0002_4732_-NONE-_-NONE-) |
+| 2020-09-30 | AT&T ENTERPRISES, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_36C10A20F0309_3600_GS00Q17NSD3000_4732) |
+| 2020-09-29 | HANFORD LABORATORY MANAGEMENT AND INTEGRATION LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_89303320CEM000075_8900_-NONE-_-NONE-) |
+| 2020-09-01 | CGS ADMINISTRATORS, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_75FCMC20C0025_7530_-NONE-_-NONE-) |
+| 2020-07-10 | PERATON INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_19AQMM20F1777_1900_HHSN316201200036W_7529) |
+| 2020-06-11 | KRATOS S2, INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA20C0019_4732_-NONE-_-NONE-) |
+| 2020-05-01 | LEIDOS, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_15A00020FAQA00189_1560_47QTCK18D0008_4732) |
+| 2020-04-01 | SCIENCE SYSTEMS AND APPLICATIONS, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC20C0044_8000_-NONE-_-NONE-) |
+| 2020-01-03 | BOOZ ALLEN HAMILTON INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFRA20F0003_4732_GS00Q09BGD0019_4735) |
+| 2019-12-18 | PERATON ENTERPRISE SOLUTIONS LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_47QFCA20F0015_4732_47QTCK18D0030_4732) |
+| 2019-11-29 | AMERESCO INC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_36E77620F0003_3600_DEAM3609GO29029_8900) |
+| 2019-10-16 | THE BOEING COMPANY | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80MSFC20C0052_8000_-NONE-_-NONE-) |
+| 2019-10-01 | PERATON INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC19C0063_8000_-NONE-_-NONE-) |
+| 2018-12-31 | LEIDOS, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_89243318CFE000003_8900_-NONE-_-NONE-) |
+| 2018-11-30 | L3HARRIS TECHNOLOGIES, INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC19C0021_8000_-NONE-_-NONE-) |
+| 2018-10-01 | CALIFORNIA INSTITUTE OF TECHNOLOGY | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80NM0018F0652_8000_80NM0018D0004_8000) |
+| 2018-06-08 | TRIAD NATIONAL SECURITY, LLC | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_89233218CNA000001_8900_-NONE-_-NONE-) |
+| 2018-05-24 | BAE SYSTEMS SPACE & MISSION SYSTEMS INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_80GSFC18C0083_8000_-NONE-_-NONE-) |
+| 2018-04-25 | CGI FEDERAL INC. | AWARD | AWARD_LEAD_ONLY |  | [Original](https://www.usaspending.gov/award/CONT_AWD_36C10B18F0278_3600_HHSN316201200011W_7529) |
+
+## Operational errors
+
+- Daily index 2026-12-10: HTTP 403
+- Daily index 2026-12-09: HTTP 403
+- Daily index 2026-12-08: HTTP 403
+- Daily index 2026-12-07: HTTP 403
+- USAspending: top 100 only; more awards exist
