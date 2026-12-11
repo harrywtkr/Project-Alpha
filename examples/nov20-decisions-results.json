@@ -1,0 +1,127 @@
+{
+  "all_equal_weight_return": -0.19425092471887484,
+  "cash_return_if_no_qualifiers": 0,
+  "decisions_sha256": "4e913d653816b75f4a3f03105c8a194685950820d6a90790ff615a09af3638dc",
+  "priced": 4,
+  "qualified": 0,
+  "qualified_equal_weight_return": null,
+  "rows": [
+    {
+      "alternative_routes": [],
+      "date": "2026-11-20",
+      "failed": [
+        "quarterly revenue growth"
+      ],
+      "missing": [
+        "market cap USD",
+        "median daily dollar volume",
+        "prior quarterly growth",
+        "cash runway",
+        "operating income",
+        "free cash flow",
+        "share dilution",
+        "EV / annual sales",
+        "EV / annual operating income",
+        "20-session price runup",
+        "material risk review",
+        "Trading 212 Invest availability"
+      ],
+      "passed": [
+        "fresh reporting period",
+        "quarterly revenue"
+      ],
+      "return": -0.11462274649454707,
+      "source": "https://www.sec.gov/Archives/edgar/data/885245/000088524526000041/bke20261120-8kexhibit.htm",
+      "ticker": "BKE",
+      "verdict": "REJECT_GROWTH"
+    },
+    {
+      "alternative_routes": [],
+      "date": "2026-11-20",
+      "failed": [
+        "quarterly revenue growth"
+      ],
+      "missing": [
+        "market cap USD",
+        "median daily dollar volume",
+        "prior quarterly growth",
+        "cash runway",
+        "operating income",
+        "free cash flow",
+        "share dilution",
+        "EV / annual sales",
+        "EV / annual operating income",
+        "20-session price runup",
+        "material risk review",
+        "Trading 212 Invest availability"
+      ],
+      "passed": [
+        "fresh reporting period",
+        "quarterly revenue"
+      ],
+      "return": -0.0714285714285714,
+      "source": "https://www.sec.gov/Archives/edgar/data/1921158/000121390026122400/ea031259601ex99-1.htm",
+      "ticker": "FUFU",
+      "verdict": "REJECT_GROWTH"
+    },
+    {
+      "alternative_routes": [],
+      "date": "2026-11-20",
+      "failed": [
+        "operating income"
+      ],
+      "missing": [
+        "market cap USD",
+        "median daily dollar volume",
+        "prior quarterly growth",
+        "cash runway",
+        "free cash flow",
+        "share dilution",
+        "EV / annual sales",
+        "EV / annual operating income",
+        "20-session price runup",
+        "material risk review",
+        "Trading 212 Invest availability"
+      ],
+      "passed": [
+        "fresh reporting period",
+        "quarterly revenue",
+        "quarterly revenue growth"
+      ],
+      "return": -0.20999999999999996,
+      "source": "https://www.sec.gov/Archives/edgar/data/1781162/000162828026075311/mnts-20260930.htm",
+      "ticker": "MNTS",
+      "verdict": "REJECT_GROWTH"
+    },
+    {
+      "alternative_routes": [],
+      "date": "2026-11-20",
+      "failed": [
+        "operating income",
+        "material risk review"
+      ],
+      "missing": [
+        "market cap USD",
+        "median daily dollar volume",
+        "prior quarterly growth",
+        "cash runway",
+        "free cash flow",
+        "share dilution",
+        "EV / annual sales",
+        "EV / annual operating income",
+        "20-session price runup",
+        "Trading 212 Invest availability"
+      ],
+      "passed": [
+        "fresh reporting period",
+        "quarterly revenue",
+        "quarterly revenue growth"
+      ],
+      "return": -0.38095238095238093,
+      "source": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000809/amass053_10q.htm",
+      "ticker": "AMSS",
+      "verdict": "REJECT_GROWTH"
+    }
+  ],
+  "sample_size": 4
+}

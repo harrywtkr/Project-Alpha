@@ -1,0 +1,22 @@
+{
+  "version": "3.0.0",
+  "market_cap_min_usd": 40000000,
+  "market_cap_max_usd": 4000000000,
+  "min_daily_dollar_volume": 500000,
+  "min_quarter_revenue_usd": 2000000,
+  "growth_min": 0.25,
+  "prior_growth_min": 0.10,
+  "runway_months": 18,
+  "max_dilution": 0.10,
+  "max_ev_sales": 8,
+  "max_ev_operating_income": 35,
+  "max_20d_runup": 0.40,
+  "turnaround_min_growth": 0.05,
+  "turnaround_max_60d_return": -0.25,
+  "catalyst_min_annual_revenue_ratio": 0.15,
+  "max_events_per_run": 45,
+  "max_price_requests_per_run": 8,
+  "max_ai_per_run": 2,
+  "price_delay_seconds": 31,
+  "price_enabled": false
+}

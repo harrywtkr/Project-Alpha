@@ -1,0 +1,7 @@
+[
+ {"ticker":"BKE","date":"2026-11-20","source":"https://www.sec.gov/Archives/edgar/data/885245/000088524526000041/bke20261120-8kexhibit.htm","metrics":{"period_age":20,"revenue":329200000,"growth":0.026}},
+ {"ticker":"FUFU","date":"2026-11-20","source":"https://www.sec.gov/Archives/edgar/data/1921158/000121390026122400/ea031259601ex99-1.htm","metrics":{"period_age":51,"revenue":37700000,"growth":-0.791}},
+ {"ticker":"MNTS","date":"2026-11-20","source":"https://www.sec.gov/Archives/edgar/data/1781162/000162828026075311/mnts-20260930.htm","metrics":{"period_age":51,"revenue":4816000,"growth":19.58119658,"op_income":-9265000}},
+ {"ticker":"AMSS","date":"2026-11-20","source":"https://www.sec.gov/Archives/edgar/data/1851491/000157587226000809/amass053_10q.htm","metrics":{"period_age":51,"revenue":5368515,"growth":0.319984,
+ "op_income":-4662174,"risk_clear":false}}
+]

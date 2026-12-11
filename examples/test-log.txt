@@ -1,0 +1,27 @@
+test_atom (test_alpha.TestData.test_atom) ... ok
+test_classify (test_alpha.TestData.test_classify) ... ok
+test_future_excluded (test_alpha.TestData.test_future_excluded) ... ok
+test_index (test_alpha.TestData.test_index) ... ok
+test_insider_options_excluded (test_alpha.TestData.test_insider_options_excluded) ... ok
+test_missing_cash_not_zero (test_alpha.TestData.test_missing_cash_not_zero) ... ok
+test_no_future_outcome (test_alpha.TestData.test_no_future_outcome) ... ok
+test_no_paid_endpoint (test_alpha.TestData.test_no_paid_endpoint) ... ok
+test_same_day_price_excluded (test_alpha.TestData.test_same_day_price_excluded) ... ok
+test_cash (test_alpha.TestRules.test_cash) ... ok
+test_complete (test_alpha.TestRules.test_complete) ... ok
+test_contract_requires_verification (test_alpha.TestRules.test_contract_requires_verification) ... ok
+test_contract_review (test_alpha.TestRules.test_contract_review) ... ok
+test_dilution (test_alpha.TestRules.test_dilution) ... ok
+test_disruptive_does_not_qualify (test_alpha.TestRules.test_disruptive_does_not_qualify) ... ok
+test_expensive (test_alpha.TestRules.test_expensive) ... ok
+test_growth (test_alpha.TestRules.test_growth) ... ok
+test_missing (test_alpha.TestRules.test_missing) ... ok
+test_negative_value (test_alpha.TestRules.test_negative_value) ... ok
+test_price (test_alpha.TestRules.test_price) ... ok
+test_risk (test_alpha.TestRules.test_risk) ... ok
+test_zero_is_not_missing (test_alpha.TestRules.test_zero_is_not_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.005s
+
+OK
