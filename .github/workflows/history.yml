@@ -1,0 +1,58 @@
+name: Project Alpha historical research
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: alpha-state
+  cancel-in-progress: false
+
+jobs:
+  historical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    env:
+      SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify privacy protection
+        run: |
+          grep -F "host.endswith('.sec.gov')" alpha.py
+
+      - name: Test software
+        run: python -m unittest discover -s tests -v
+
+      - name: Collect historical financial information
+        run: |
+          python alpha.py collect-history \
+            --start 2026-11-11 \
+            --end 2026-12-11 \
+            --limit 100 \
+            --output state/history.json
+
+      - name: Apply investment screening
+        run: |
+          python alpha.py replay \
+            --inputs state/history.json \
+            --output state/historical-decisions.json
+
+      - name: Save research
+        if: always()
+        run: |
+          git config user.name "project-alpha[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update historical research"
+            git push
+          fi
