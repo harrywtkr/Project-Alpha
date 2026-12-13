@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Project Alpha: evidence-first research scanner. No order endpoints, no paid APIs."""
 import argparse, csv, datetime as dt, hashlib, html, json, os, re, statistics, sys, time
+import math
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import urlencode, quote
+from urllib.parse import urlencode, quote, urlsplit
 from urllib.error import HTTPError
 import xml.etree.ElementTree as ET
 
@@ -20,24 +21,49 @@ def load(p, default):
 def save(p,obj):
     temp=p.with_suffix('.tmp'); temp.write_text(json.dumps(obj,indent=2,sort_keys=True,ensure_ascii=False)+'\n'); temp.replace(p)
 
+def sec_url(url):
+    parsed = urlsplit(url)
+    host = parsed.hostname or ''
+    return parsed.scheme == 'https' and (host == 'sec.gov' or host.endswith('.sec.gov'))
+
+
 def fetch(url, payload=None, headers=None):
-    from urllib.parse import urlsplit
-    host=urlsplit(url).hostname or ''
-    ua=os.environ.get('SEC_CONTACT','') if host == 'sec.gov' or host.endswith('.sec.gov') else ''
-    if 'sec.gov/' in url and ('@' not in ua): raise RuntimeError('Set SEC_CONTACT to a project name and real contact email.')
-    h={'User-Agent':ua or 'ProjectAlpha/3.0 personal research','Accept':'*/*'}; h.update(headers or {})
-    if payload is not None: h['Content-Type']='application/json'
-    if 'sec.gov/' in url: time.sleep(.25)
+    is_sec = sec_url(url)
+    contact = os.environ.get('SEC_CONTACT', '') if is_sec else ''
+    if is_sec and '@' not in contact:
+        raise RuntimeError('Set SEC_CONTACT to a project name and real contact email.')
+    request = Request(url, data=json.dumps(payload).encode() if payload is not None else None,
+                      headers={'Accept': '*/*'})
+    request.add_header('User-Agent', 'ProjectAlpha/3.0 research')
+    for name, value in (headers or {}).items():
+        # urllib forwards regular headers on redirects.
+        request.add_unredirected_header(name, value)
+    if contact:
+        request.remove_header('User-agent')
+        request.add_unredirected_header('User-Agent', contact)
+    if payload is not None:
+        request.add_header('Content-Type', 'application/json')
     for attempt in range(2):
+        if is_sec:
+            time.sleep(.25)
         try:
-            with urlopen(Request(url, data=json.dumps(payload).encode() if payload is not None else None, headers=h),timeout=20) as r:
-                raw=r.read(40_000_001)
-                if len(raw)>40_000_000:raise ValueError('response exceeds 40 MB safety cap')
-                return raw.decode('utf-8',errors='replace')
-        except HTTPError as e:
-            if e.code not in (429,500,502,503,504) or attempt: raise
+            with urlopen(request, timeout=20) as response:
+                raw = response.read(40_000_001)
+                if len(raw) > 40_000_000:
+                    raise ValueError('response exceeds 40 MB safety cap')
+                return raw.decode('utf-8', errors='replace')
+        except HTTPError as error:
+            if error.code not in (429, 500, 502, 503, 504) or attempt:
+                raise
             time.sleep(5)
     raise RuntimeError('request failed')
+
+
+def iso_date(raw):
+    if re.fullmatch(r'\d{8}', raw):
+        raw = f'{raw[:4]}-{raw[4:6]}-{raw[6:]}'
+    return dt.date.fromisoformat(raw).isoformat()
+
 
 def jget(url,**kw): return json.loads(fetch(url,**kw))
 def source(cik,path): return SEC+'/Archives/'+path.lstrip('/')
@@ -48,12 +74,42 @@ def index_events(text):
         if len(parts)!=5 or not parts[0].isdigit(): continue
         cik,name,form,date,path=parts
         if form not in FORMS: continue
-        out.append(dict(cik=int(cik),name=name,form=form,date=date,path=path,id=path.split('/')[-1].replace('.txt',''),url=source(cik,path)))
+        out.append(dict(cik=int(cik),name=name,form=form,date=iso_date(date),path=path,id=path.split('/')[-1].replace('.txt',''),url=source(cik,path)))
     return out
 
-def daily_index(day):
-    d=dt.date.fromisoformat(day); q=(d.month-1)//3+1
-    return index_events(fetch(f'{SEC}/Archives/edgar/daily-index/{d.year}/QTR{q}/master.{d:%Y%m%d}.idx'))
+def index_window(start, end):
+    """Read each quarter once using the SEC's documented full index."""
+    quarter = dt.date(start.year, (start.month - 1) // 3 * 3 + 1, 1)
+    events, indexed_days, errors = [], [], {}
+    while quarter <= end:
+        next_month = quarter.month + 3
+        following = dt.date(quarter.year + (next_month > 12), (next_month - 1) % 12 + 1, 1)
+        first, last = max(start, quarter), min(end, following - dt.timedelta(days=1))
+        quarter_id = f'{quarter.year}/QTR{(quarter.month - 1) // 3 + 1}'
+        try:
+            raw = fetch(f'{SEC}/Archives/edgar/full-index/{quarter_id}/master.idx')
+            dates = set()
+            for line in raw.splitlines():
+                fields = line.split('|')
+                if len(fields) == 5 and fields[0].isdigit():
+                    dates.add(iso_date(fields[3]))
+            if not dates:
+                raise ValueError('no index dates')
+            # A weekday inside the index range can be an exchange holiday.
+            # A trailing date beyond the newest index entry is still outstanding.
+            before = max(min(dates), first.isoformat())
+            after = min(max(dates), last.isoformat())
+            events.extend(event for event in index_events(raw) if before <= event['date'] <= after)
+            indexed_days.extend(day.isoformat() for offset in range((last - first).days + 1)
+                                if (day := first + dt.timedelta(days=offset)).weekday() < 5
+                                and before <= day.isoformat() <= after)
+        except HTTPError as error:
+            errors[quarter_id] = f'HTTP {error.code}'
+        except (ValueError, OSError, RuntimeError) as error:
+            errors[quarter_id] = type(error).__name__
+        quarter = following
+    return events, indexed_days, errors
+
 
 def atom_events(text):
     ns={'a':'http://www.w3.org/2005/Atom'}; out=[]
@@ -151,14 +207,51 @@ def price_data(ticker,asof,dated=False):
     params={'format':'csv'}
     if dated:
         params.update(start=(dt.date.fromisoformat(asof)-dt.timedelta(days=120)).isoformat(),end=asof)
-    raw=fetch(url+'?'+urlencode(params)); rows=[]
+    raw=fetch(url+'?'+urlencode(params)); bars={}
     for r in csv.DictReader(raw.splitlines()):
         date=(r.get('timestamp') or r.get('date') or '')[:10]
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}',date) or date>=asof:continue # never use same-day closing price
-        rows.append(dict(date=date,close=float(r['close']),open=float(r['open']),volume=float(r['volume'])))
-    rows.sort(key=lambda r:r['date'])
+        close, volume = float(r['close']), float(r['volume'])
+        if not (math.isfinite(close) and close > 0 and math.isfinite(volume) and volume >= 0):
+            raise ValueError('invalid price or volume')
+        bar = dict(date=iso_date(date), close=close, volume=volume)
+        if date in bars and bars[date] != bar:
+            raise ValueError('conflicting daily bars')
+        bars[date] = bar
+    rows = sorted(bars.values(), key=lambda bar: bar['date'])
     if len(rows)<21 or days(rows[-1]['date'],asof)>7:raise ValueError('missing or stale price series')
     last=rows[-1]; return dict(price=last['close'],price_date=last['date'],liquidity=statistics.median([r['close']*r['volume'] for r in rows[-20:]]),runup20=growth(last['close'],rows[-21]['close']),return60=growth(last['close'],rows[-61]['close']) if len(rows)>=61 else None)
+
+def issuer_name(name):
+    words = re.findall(r'[a-z0-9]+', html.unescape(name or '').lower())
+    suffixes = {'inc', 'incorporated', 'corp', 'corporation', 'co', 'company', 'ltd', 'limited', 'plc'}
+    while words and words[-1] in suffixes:
+        words.pop()
+    return ' '.join(words)
+
+
+def invest_listing(ticker, company_name):
+    """Verify a specific public Invest instrument without using a brokerage account."""
+    if not company_name or not re.fullmatch(r'[A-Z0-9][A-Z0-9.-]{0,11}', ticker):
+        return None
+    slug = ticker + '.US'
+    url = 'https://www.trading212.com/trading-instruments/invest/' + slug
+    data = re.search(r'<script[^>]+id="__NEXT_DATA__"[^>]*>(.*?)</script>', fetch(url), re.S)
+    if not data:
+        return None
+    page = json.loads(data[1]).get('props', {}).get('pageProps', {})
+    instrument = page.get('instrument') or {}
+    isin = instrument.get('isin') or ''
+    names = {issuer_name(instrument.get(key)) for key in ('fullName', 'description')}
+    if (page.get('tradingType') != 'invest' or page.get('instrumentLinkId') != slug
+            or instrument.get('linkId') != slug or instrument.get('shortName') != ticker
+            or instrument.get('type') != 'STOCK' or instrument.get('currency') != 'USD'
+            or (instrument.get('exchange') or {}).get('countryCode') != 'US'
+            or not re.fullmatch(r'[A-Z]{2}[A-Z0-9]{9}[0-9]', isin)
+            or not issuer_name(company_name) or issuer_name(company_name) not in names):
+        return None
+    return {'url': url, 'isin': isin, 'observed_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
+
 
 # All numerical rules use point-in-time inputs. Missing != zero. No AI override.
 def screen(m,r=RULES):
@@ -219,8 +312,10 @@ def award_events(start,end):
     events=[]
     for r in obj.get('results',[]):
         aid=r.get('generated_internal_id') or r.get('internal_id')
-        if not aid:continue
-        events.append(dict(id='AWARD-'+str(aid),name=r.get('Recipient Name'),date=r.get('Start Date') or end,form='AWARD',status='AWARD_LEAD_ONLY',url='https://www.usaspending.gov/award/'+quote(str(aid),safe=''),amount=r.get('Award Amount'),agency=r.get('Awarding Agency')))
+        start_date = r.get('Start Date')
+        if not aid or not start_date or not start <= start_date <= end:
+            continue
+        events.append(dict(id='AWARD-'+str(aid),name=r.get('Recipient Name'),date=start_date,form='AWARD',status='AWARD_LEAD_ONLY',url='https://www.usaspending.gov/award/'+quote(str(aid),safe=''),amount=r.get('Award Amount'),agency=r.get('Awarding Agency')))
     return events, bool(obj.get('page_metadata',{}).get('hasNext'))
 
 def alternative_routes(m,r=RULES):
@@ -250,28 +345,72 @@ def notify(text):
         try: jget('https://api.telegram.org/bot'+token+'/sendMessage',payload={'chat_id':chat,'text':text[:3900],'disable_web_page_preview':True})
         except Exception: raise RuntimeError('Telegram notification failed') from None
 
-def render(records,errors,stats):
-    lines=['# Project Alpha | Research dashboard','',f'Last run: {dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}', '', '**Research only. No automatic trades. Missing data is not a pass.**','',f"Processed: {stats.get('processed',0)} | Pending: {stats.get('pending',0)} | Errors: {len(errors)}",'','## Recent findings','', '| Date | Company / ticker | Form | Status | Key issues | Source |','|---|---|---|---|---|---|']
-    clean=lambda x:str(x).replace('|','/').replace('\n',' ')[:220]
-    for a in sorted(records,key=lambda z:z.get('date',''),reverse=True)[:120]:
-        decision=a.get('decision',{}); issues=', '.join(decision.get('alternative_routes',[])+decision.get('failed',[])+decision.get('missing',[])) or ', '.join(a.get('signals',{}))
-        lines.append(f"| {a.get('date')} | {clean(a.get('ticker') or a.get('name'))} | {a.get('form')} | {a.get('status')} | {clean(issues)} | [Original]({a.get('url')}) |")
-    lines+=['','## Operational errors','']+(['- '+clean(x) for x in errors[:30]] or ['None reported.'])
-    (ROOT/'DASHBOARD.md').write_text('\n'.join(lines)+'\n')
+def render(records, errors, stats):
+    def clean(value):
+        return html.escape(str(value).replace('\n', ' ')[:220]).replace('|', '&#124;')
+
+    def link(url):
+        parsed = urlsplit(url or '')
+        if parsed.scheme == 'https' and parsed.hostname and not any(char in url for char in '<>\r\n'):
+            return f'[Original source](<{url}>)'
+        return 'Source link unavailable'
+
+    latest = {record['id']: record for record in records}
+    ordered = sorted(latest.values(), key=lambda record: (iso_date(record['date']), record['id']), reverse=True)
+    counts = {}
+    for record in ordered:
+        status = record['status']
+        counts[status] = counts.get(status, 0) + 1
+    lines = [
+        '# Project Alpha research', '',
+        f"Last scan {dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}", '',
+        f"Processed this scan **{stats['processed']}** · Pending **{stats['pending']}** · Source errors **{len(errors)}**", '',
+        f"Qualified research **{counts.get('QUALIFIED_RESEARCH', 0)}** · High-priority reviews **{counts.get('HIGH_PRIORITY_REVIEW', 0)}**", '',
+        '## Research candidates', '',
+    ]
+    candidates = {'QUALIFIED_RESEARCH', 'HIGH_PRIORITY_REVIEW', 'FINANCIAL_LEAD'}
+    shortlist = [record for record in ordered if record['status'] in candidates]
+    if not shortlist:
+        lines.extend(['No qualifying research or financial leads in the ledger.', ''])
+    for record in shortlist[:12]:
+        title = clean(record.get('ticker') or record.get('name'))
+        decision = record.get('decision', {})
+        status = clean(record['status'].replace('_', ' ').capitalize())
+        missing = ', '.join(decision.get('missing', []))
+        lines.append(f"- **{title}** · {status} · {iso_date(record['date'])}. {link(record.get('url'))}.")
+        if missing:
+            lines.append(f'  Missing evidence — {clean(missing)}.')
+    discoveries = {'POLICY_LEAD_ONLY', 'AWARD_LEAD_ONLY', 'IPO_LEAD', 'CATALYST_LEAD', 'INSIDER_PURCHASE_LEAD'}
+    lines.extend(['', '## Recent discoveries', ''])
+    for record in [item for item in ordered if item['status'] in discoveries][:20]:
+        status = clean(record['status'].replace('_', ' ').capitalize())
+        title = clean(record.get('ticker') or record.get('name'))
+        lines.append(f"- **{title}** · {status} · {iso_date(record['date'])}. {link(record.get('url'))}.")
+    lines.extend(['', '## Operational errors', ''])
+    lines.extend(['- ' + clean(error) for error in errors[:30]] or ['None reported.'])
+    lines.extend(['', '[Full research ledger](state/live.json) · [Screening rules](rules.json)'])
+    (ROOT / 'DASHBOARD.md').write_text('\n'.join(lines) + '\n')
+
 
 def run(args):
     state=load(STATE/'live.json',{'done':{},'pending':{},'records':[],'indexes':[]}); errors=[]; events=[]; today=TODAY(); now=dt.datetime.now(dt.timezone.utc)
-    tickers=jget(SEC+'/files/company_tickers.json'); mapping={}
-    for row in tickers.values():mapping.setdefault(int(row['cik_str']),[]).append(row['ticker'])
+    tickers=jget(SEC+'/files/company_tickers.json'); mapping={}; issuer_titles={}
+    for row in tickers.values():
+        cik = int(row['cik_str'])
+        mapping.setdefault(cik, []).append(row['ticker'])
+        issuer_titles[cik] = row.get('title')
     current,errs=current_events(); events+=current;errors+=errs
-    # Reconcile completed days so feed truncation does not permanently lose filings.
-    for offset in range(1,8):
-        d=(now.date()-dt.timedelta(days=offset)); date=d.isoformat()
-        if d.weekday()>=5 or date in state['indexes']:continue
-        try:events+=daily_index(date);state['indexes'].append(date)
-        except HTTPError as e:
-            if e.code!=404:errors.append(f'Daily index {date}: HTTP {e.code}')
-        except Exception as e:errors.append(f'Daily index {date}: {type(e).__name__}')
+    # Reconcile truncation once per UTC day. The current feeds still run each scan.
+    if state.get('last_index_scan') != today:
+        start = now.date() - dt.timedelta(days=7)
+        end = now.date() - dt.timedelta(days=1)
+        indexed, dates, index_errors = index_window(start, end)
+        events.extend(indexed)
+        state['indexes'] = sorted(set(state['indexes']).union(dates))
+        state['last_index_scan'] = today
+        state['index_errors'] = index_errors
+    errors.extend(f'SEC index {quarter}: {error}'
+                  for quarter, error in state.get('index_errors', {}).items())
     for e in events:
         if e['id'] not in state['done'] and e['id'] not in state['pending']:state['pending'][e['id']]=e
     try:
@@ -293,9 +432,12 @@ def run(args):
         revision=hashlib.sha256(json.dumps(reviews[a['id']],sort_keys=True).encode()).hexdigest()
         if state.setdefault('review_versions',{}).get(a['id'])==revision:continue
         state['pending'][a['id']]={k:a[k] for k in ('id','cik','name','form','date','path','url')};state['review_versions'][a['id']]=revision
-    prices=ai=processed=0; new=[]; cache={}
+    prices=ai=processed=0; new=[]; cache={}; listing_cache={}
     priority={'10-Q':0,'10-K':0,'S-1':1,'F-1':1,'8-K':2,'6-K':2,'4':3}
     # oldest-first within priority; older entries never silently disappear from pending.
+    # Older ledgers include compact date strings from EDGAR's pipe-delimited indexes.
+    for event in state['pending'].values():
+        event['date'] = iso_date(event['date'])
     queue=sorted(state['pending'].values(),key=lambda e:(priority[e['form']],e['date'],e['id']))
     for e in queue[:RULES['max_events_per_run']]:
         try:
@@ -320,7 +462,22 @@ def run(args):
                         if m.get('shares') is not None:m['market_cap']=m['price']*m['shares']
                         if all(m.get(k) is not None for k in ('market_cap','cash','debt')):
                             ev=m['market_cap']+m['debt']-m['cash'];m['ev_sales']=ratio(ev,m['annual_revenue']);m['ev_op']=ratio(ev,m['annual_op_income'])
-                    except Exception as ex:errors.append(f'Price {a["ticker"]}: {type(ex).__name__}')
+                    except HTTPError as ex:
+                        errors.append(f'Price {a["ticker"]}: HTTP {ex.code}')
+                    except Exception as ex:
+                        errors.append(f'Price {a["ticker"]}: {type(ex).__name__}')
+                decision = screen(m)
+                ticker = a['ticker']
+                if m['t212'] is None and not decision['failed'] and len(decision['passed']) >= 8:
+                    if ticker not in listing_cache and len(listing_cache) < 4:
+                        listing_cache[ticker] = None
+                        try:
+                            listing_cache[ticker] = invest_listing(ticker, issuer_titles.get(e['cik']))
+                        except (OSError, ValueError, RuntimeError) as ex:
+                            errors.append(f'Trading 212 {ticker}: {type(ex).__name__}')
+                    if listing_cache.get(ticker):
+                        a['invest_listing'] = listing_cache[ticker]
+                        m['t212'] = True
                 a['decision']=screen(m);m.pop('price',None);a['metrics']=m;a['status']=a['decision']['verdict']
                 core={'fresh reporting period','quarterly revenue','quarterly revenue growth','prior quarterly growth','cash runway','operating income','free cash flow','share dilution'}
                 if not a['decision']['failed'] and core.issubset(a['decision']['passed']) and a['status']!='QUALIFIED_RESEARCH':
@@ -343,7 +500,7 @@ def run(args):
     # Keep public SEC-derived evidence; no raw third-party price series or private account data.
     save(STATE/'live.json',state); stats={'processed':processed,'pending':len(state['pending'])}; render(state['records'],errors,stats)
     qualified=[a for a in new if a['status']=='QUALIFIED_RESEARCH']
-    alerts=[a for a in new if a['status'] in ('QUALIFIED_RESEARCH','HIGH_PRIORITY_REVIEW','FINANCIAL_LEAD')]
+    alerts=[a for a in new if a['status'] in ('QUALIFIED_RESEARCH','HIGH_PRIORITY_REVIEW')]
     message='\n\n'.join(f"{a['status']} | {a['ticker']}\nMissing: {', '.join(a['decision']['missing']) or 'none'}\n{a['url']}" for a in alerts[:10])
     (ROOT/'ALERTS.md').write_text(('Project Alpha research — not a buy instruction\n\n'+message+'\n') if alerts else '')
     if alerts:notify('Project Alpha research — not a buy instruction\n\n'+message)
@@ -351,50 +508,114 @@ def run(args):
     if errs or (errors and processed==0):raise SystemExit(2)
 
 def replay(args):
-    # Outcome file is opened ONLY after decisions have been locked on disk.
-    inputs=load(Path(args.inputs),[]); decisions=[]
+    # Lock the decisions before opening the separate set of realised outcomes.
+    inputs = load(Path(args.inputs), [])
+    decisions = []
     for row in inputs:
-        d=screen(row['metrics']);decisions.append({'ticker':row['ticker'],'date':row['date'],'source':row.get('source'),**d})
-    out=Path(args.output);save(out,decisions)
-    digest=hashlib.sha256(out.read_bytes()).hexdigest();print('DECISIONS SHA256',digest)
-    if args.outcomes:
-        outcomes=load(Path(args.outcomes),{});result=[]
-        for d in decisions:
-            x=outcomes.get(d['ticker'],{});ret=growth(x.get('exit'),x.get('entry')) if x.get('entry_date','')>d['date'] else None
-            result.append({**d,'return':ret})
-        r=[d['return'] for d in result if d['return'] is not None]; qual=[d['return'] for d in result if d['verdict']=='QUALIFIED_RESEARCH' and d['return'] is not None]
-        summary={'sample_size':len(result),'priced':len(r),'qualified':sum(d['verdict']=='QUALIFIED_RESEARCH' for d in result),'all_equal_weight_return':statistics.mean(r) if r else None,'qualified_equal_weight_return':statistics.mean(qual) if qual else None,'cash_return_if_no_qualifiers':0 if not any(d['verdict']=='QUALIFIED_RESEARCH' for d in result) else None,'decisions_sha256':digest,'rows':result}
-        save(out.with_name(out.stem+'-results.json'),summary);print(json.dumps(summary,indent=2))
+        date = iso_date(row['date'])
+        metrics = dict(row['metrics'])
+        if any(iso_date(fact['filed']) > date or iso_date(fact['end']) > date
+               for fact in metrics.get('evidence', [])):
+            raise ValueError(f"Future financial evidence for {row['ticker']} on {date}")
+        if metrics.get('price_date') and iso_date(metrics['price_date']) >= date:
+            raise ValueError(f"Price evidence must precede {date} for {row['ticker']}")
+        decision = dict(ticker=row['ticker'], date=date, source=row.get('source'), **screen(metrics))
+        if row.get('accession'):
+            decision['accession'] = row['accession']
+        decisions.append(decision)
+
+    out = Path(args.output)
+    save(out, decisions)
+    digest = hashlib.sha256(out.read_bytes()).hexdigest()
+    print('DECISIONS SHA256', digest)
+    if not args.outcomes:
+        return
+
+    outcomes = load(Path(args.outcomes), {})
+    ticker_counts = {}
+    for decision in decisions:
+        ticker = decision['ticker']
+        ticker_counts[ticker] = ticker_counts.get(ticker, 0) + 1
+
+    results = []
+    for decision in decisions:
+        # Preserve the original sample format only for tickers appearing once.
+        ticker = decision['ticker']
+        key = decision.get('accession') or f"{ticker}:{decision['date']}"
+        outcome = outcomes.get(key, outcomes.get(ticker, {}) if ticker_counts[ticker] == 1 else {})
+        entry_date, exit_date = outcome.get('entry_date'), outcome.get('exit_date')
+        entry, exit_price = outcome.get('entry'), outcome.get('exit')
+        valid_dates = (entry_date and exit_date and
+                       decision['date'] < iso_date(entry_date) <= iso_date(exit_date))
+        valid_prices = (type(entry) in (int, float) and math.isfinite(entry) and entry > 0 and
+                        type(exit_price) in (int, float) and math.isfinite(exit_price) and exit_price >= 0)
+        realized = growth(exit_price, entry) if valid_dates and valid_prices else None
+        results.append({**decision, 'return': realized})
+
+    priced = [row['return'] for row in results if row['return'] is not None]
+    qualified = [row for row in results if row['verdict'] == 'QUALIFIED_RESEARCH']
+    qualified_priced = [row['return'] for row in qualified if row['return'] is not None]
+    summary = dict(
+        sample_size=len(results), priced=len(priced), qualified=len(qualified),
+        qualified_priced=len(qualified_priced),
+        all_equal_weight_return=statistics.mean(priced) if priced else None,
+        qualified_equal_weight_return=statistics.mean(qualified_priced) if qualified_priced else None,
+        cash_return_if_no_qualifiers=0 if results and not qualified else None,
+        decisions_sha256=digest, rows=results,
+    )
+    save(out.with_name(out.stem + '-results.json'), summary)
+    print(json.dumps(summary, indent=2))
+
 
 def collect_history(args):
     start=dt.date.fromisoformat(args.start); end=dt.date.fromisoformat(args.end)
     if not 0<=(end-start).days<=45:raise ValueError('Use a maximum 46-day window')
     out=Path(args.output); checkpoint=out.with_name(out.stem+'-coverage.json')
     inputs=load(out,[]); coverage=load(checkpoint,{'indexed_days':[],'events':{},'processed':[],'errors':{}})
+    window = {'start': start.isoformat(), 'end': end.isoformat()}
+    if coverage.get('window', window) != window:
+        raise ValueError('Use a different output filename for a different historical window')
+    coverage['window'] = window
+    # The inputs are persisted first. Recover safely if interrupted between the two writes.
+    coverage['processed'] = sorted({row['accession'] for row in inputs})
     tickers=jget(SEC+'/files/company_tickers.json'); mapping={}
     for r in tickers.values():mapping.setdefault(int(r['cik_str']),[]).append(r['ticker'])
-    for offset in range((end-start).days+1):
-        d=start+dt.timedelta(days=offset); ds=d.isoformat()
-        if d.weekday()>=5 or ds in coverage['indexed_days']:continue
-        try:
-            for e in daily_index(ds):
-                if e['form'] in ('10-Q','10-K'):coverage['events'][e['id']]=e
-            coverage['indexed_days'].append(ds);coverage['errors'].pop(ds,None)
-        except Exception as ex:coverage['errors'][ds]=str(ex)[:160]
-    remaining=sorted((e for k,e in coverage['events'].items() if k not in coverage['processed']),key=lambda e:(e['date'],e['id']))
+    indexed_days = set(coverage['indexed_days'])
+    required_days = {start + dt.timedelta(days=i) for i in range((end - start).days + 1)}
+    missing_days = sorted(day for day in required_days
+                          if day.weekday() < 5 and day.isoformat() not in indexed_days)
+    if missing_days:
+        events, dates, errors = index_window(missing_days[0], missing_days[-1])
+        coverage['index_errors'] = errors
+        for day in dates:
+            coverage['errors'].pop(day, None)
+        indexed_days.update(dates)
+        for event in events:
+            if event['form'] in ('10-Q', '10-K'):
+                coverage['events'][event['id']] = event
+        coverage['indexed_days'] = sorted(indexed_days)
+    coverage['outstanding_days'] = sorted(day.isoformat() for day in required_days
+                                          if day.weekday() < 5 and day.isoformat() not in indexed_days)
+    processed_ids = set(coverage['processed'])
+    remaining = sorted((e for k, e in coverage['events'].items() if k not in processed_ids),
+                       key=lambda e: (iso_date(e['date']), e['id']))
     for e in remaining[:args.limit]:
+        e['date'] = iso_date(e['date'])
         try:
             fact=jget(f'{DATA}/api/xbrl/companyfacts/CIK{e["cik"]:010d}.json'); m=financials(fact,e['date'])
             syms=mapping.get(e['cik'],[]);ticker=syms[0] if len(syms)==1 else 'CIK'+str(e['cik'])
             inputs.append({'ticker':ticker,'cik':e['cik'],'date':e['date'],'source':e['url'],'form':e['form'],'accession':e['id'],'metrics':m}); coverage['processed'].append(e['id']);coverage['errors'].pop(e['id'],None)
         except HTTPError as ex:
-            coverage['errors'][e['id']]=str(ex)[:160]
+            coverage['errors'][e['id']]=type(ex).__name__
             if ex.code==404:
                 inputs.append({'ticker':'CIK'+str(e['cik']),'date':e['date'],'source':e['url'],'accession':e['id'],'metrics':{}});coverage['processed'].append(e['id'])
-        except Exception as ex:coverage['errors'][e['id']]=str(ex)[:160]
+        except Exception as ex:coverage['errors'][e['id']]=type(ex).__name__
         save(out,inputs);save(checkpoint,coverage)
     save(out,inputs);save(checkpoint,coverage)
     print(json.dumps({'indexed_days':len(coverage['indexed_days']),'total_financial_filings':len(coverage['events']),'processed':len(coverage['processed']),'errors':len(coverage['errors']),'note':'Point-in-time financial prefilter only; current ticker mapping may omit delisted symbols; no outcomes fetched.'},indent=2))
+    if not coverage['indexed_days']:
+        raise SystemExit('No historical index days could be verified. See the coverage file.')
+
 
 def main():
     p=argparse.ArgumentParser();sub=p.add_subparsers(dest='cmd',required=True); sub.add_parser('scan'); q=sub.add_parser('replay');q.add_argument('--inputs',required=True);q.add_argument('--outcomes');q.add_argument('--output',default='decisions.json');h=sub.add_parser('collect-history');h.add_argument('--start',required=True);h.add_argument('--end',required=True);h.add_argument('--limit',type=int,default=100);h.add_argument('--output',default='state/history.json');args=p.parse_args(); {'scan':run,'replay':replay,'collect-history':collect_history}[args.cmd](args)

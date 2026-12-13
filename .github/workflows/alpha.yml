@@ -4,6 +4,14 @@ on:
   schedule:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - alpha.py
+      - rules.json
+      - 'tests/**'
+      - .github/workflows/alpha.yml
+      - reviews.json
 
 permissions:
   contents: write
@@ -18,65 +26,34 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
-    env:
-      SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-      ENABLE_PRICE: 'true'
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      GH_TOKEN: ${{ github.token }}
-
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Repair software and protect privacy
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          from zipfile import ZipFile
-          p = Path('alpha.py')
-          s = p.read_text()
-          try:
-              compile(s, str(p), 'exec')
-          except SyntaxError:
-              with ZipFile('Project-Alpha-v3.zip') as z:
-                  s = z.read('project-alpha/alpha.py').decode('utf-8')
-              print('Restored original Python from ZIP')
-          old = "    ua=os.environ.get('SEC_CONTACT','')"
-          new = "    from urllib.parse import urlsplit\n    host=urlsplit(url).hostname or ''\n    ua=os.environ.get('SEC_CONTACT','') if host == 'sec.gov' or host.endswith('.sec.gov') else ''"
-          if new not in s:
-              if old not in s:
-                  raise SystemExit('Could not locate privacy patch; no changes saved')
-              s = s.replace(old, new, 1)
-          compile(s, str(p), 'exec')
-          p.write_text(s)
-          PY
-
       - name: Tests
         run: python -m unittest discover -s tests -v
 
-      - name: Save repaired software
-        run: |
-          git config user.name 'project-alpha[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add alpha.py
-          if ! git diff --cached --quiet; then
-            git commit -m 'Repair scanner and protect privacy'
-            git push
-          fi
-
       - name: Scan
         id: scan
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+          ENABLE_PRICE: ${{ vars.ENABLE_PRICE || 'true' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python alpha.py scan
 
       - name: Persist state
-        if: steps.scan.outcome == 'success'
+        if: always() && (steps.scan.outcome == 'success' || steps.scan.outcome == 'failure')
         run: |
+          git config user.name 'project-alpha[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add state DASHBOARD.md ALERTS.md
           if ! git diff --cached --quiet; then
             git commit -m 'Update research ledger'
@@ -85,6 +62,8 @@ jobs:
 
       - name: Create research issue
         if: steps.scan.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ -s ALERTS.md ]; then
             gh issue create --title "Alpha research leads $(date -u +%Y-%m-%dT%H:%MZ)" --body-file ALERTS.md

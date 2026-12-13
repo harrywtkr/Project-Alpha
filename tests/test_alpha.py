@@ -48,4 +48,94 @@ class TestData(unittest.TestCase):
     def test_missing_cash_not_zero(self):self.assertIsNone(alpha.financials({},'2026-11-20')['runway'])
     def test_no_paid_endpoint(self):
         source=Path(alpha.__file__).read_text();self.assertNotIn('/query/v1/',source);self.assertNotIn('/equity/orders',source)
-if __name__=='__main__':unittest.main()
+
+class TestPipelineRegressions(unittest.TestCase):
+    def test_sec_contact_is_not_forwarded_to_other_hosts_or_redirects(self):
+        from urllib.request import HTTPRedirectHandler
+
+        with patch.dict('os.environ', {'SEC_CONTACT': 'Alpha research sec-test@example.invalid'}):
+            with patch('alpha.urlopen') as opener, patch('alpha.time.sleep'):
+                opener.return_value.__enter__.return_value.read.return_value = b'ok'
+                alpha.fetch('https://www.sec.gov/data')
+                initial = opener.call_args.args[0]
+                self.assertIn('@', initial.get_header('User-agent'))
+                redirected = HTTPRedirectHandler().redirect_request(
+                    initial, None, 302, '', {}, 'https://example.invalid/')
+                self.assertNotIn('@', str(redirected.header_items()))
+                alpha.fetch('https://example.invalid/?address=sec.gov/')
+                self.assertNotIn('@', str(opener.call_args.args[0].header_items()))
+
+    def test_full_index_normalizes_dates_and_reports_trailing_gap(self):
+        import datetime as dt
+
+        raw = ('123|Example|10-Q|20261207|edgar/data/123/first.txt\n'
+               '123|Example|8-K|2026-12-09|edgar/data/123/last.txt\n')
+        with patch('alpha.fetch', return_value=raw) as request:
+            events, dates, errors = alpha.index_window(dt.date(2026, 12, 7), dt.date(2026, 12, 10))
+        request.assert_called_once_with('https://www.sec.gov/Archives/edgar/full-index/2026/QTR4/master.idx')
+        self.assertEqual([event['date'] for event in events], ['2026-12-07', '2026-12-09'])
+        self.assertEqual(dates, ['2026-12-07', '2026-12-08', '2026-12-09'])
+        self.assertEqual(errors, {})
+
+    def test_award_outside_requested_window_is_not_a_current_lead(self):
+        result = {'results': [{'internal_id': 1, 'Start Date': '2025-10-01'},
+                              {'internal_id': 2, 'Start Date': '2026-12-08'}]}
+        with patch('alpha.jget', return_value=result):
+            events, _ = alpha.award_events('2026-12-01', '2026-12-11')
+        self.assertEqual([event['id'] for event in events], ['AWARD-2'])
+
+    def test_public_broker_listing_requires_matching_invest_issuer(self):
+        details = {
+            'tradingType': 'invest',
+            'instrumentLinkId': 'TEST.US',
+            'instrument': {'linkId': 'TEST.US', 'shortName': 'TEST', 'type': 'STOCK',
+                           'currency': 'USD', 'exchange': {'countryCode': 'US'},
+                           'isin': 'US1234567890', 'description': 'Example Corporation'},
+        }
+
+        def page():
+            data = {'props': {'pageProps': details}}
+            return '<script id="__NEXT_DATA__">' + json.dumps(data) + '</script>'
+
+        with patch('alpha.fetch', return_value=page()):
+            evidence = alpha.invest_listing('TEST', 'Example Inc')
+            self.assertEqual(evidence['isin'], 'US1234567890')
+            self.assertIsNone(alpha.invest_listing('TEST', 'Other Company'))
+        details['tradingType'] = 'cfd'
+        with patch('alpha.fetch', return_value=page()):
+            self.assertIsNone(alpha.invest_listing('TEST', 'Example Inc'))
+
+    def test_replay_rejects_future_input_evidence_before_writing_decisions(self):
+        from types import SimpleNamespace
+
+        row = {'ticker': 'TEST', 'date': '2026-11-20',
+               'metrics': {**GOOD, 'evidence': [{'filed': '2026-11-21', 'end': '2026-09-30'}]}}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            alpha.save(path / 'inputs.json', [row])
+            with self.assertRaisesRegex(ValueError, 'Future financial evidence'):
+                alpha.replay(SimpleNamespace(inputs=path / 'inputs.json', outcomes=None,
+                                             output=path / 'decisions.json'))
+            self.assertFalse((path / 'decisions.json').exists())
+
+    def test_replay_does_not_apply_ticker_only_return_to_multiple_events(self):
+        from types import SimpleNamespace
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            alpha.save(path / 'inputs.json', [
+                {'ticker': 'TEST', 'date': '2026-11-20', 'metrics': GOOD, 'accession': 'A'},
+                {'ticker': 'TEST', 'date': '2026-11-24', 'metrics': GOOD, 'accession': 'B'},
+            ])
+            outcome = {'entry_date': '2026-11-25', 'exit_date': '2026-12-11', 'entry': 10, 'exit': 0}
+            alpha.save(path / 'outcomes.json', {'TEST': outcome, 'B': outcome})
+            with contextlib.redirect_stdout(io.StringIO()):
+                alpha.replay(SimpleNamespace(inputs=path / 'inputs.json', outcomes=path / 'outcomes.json',
+                                             output=path / 'decisions.json'))
+            result = alpha.load(path / 'decisions-results.json', {})
+        self.assertEqual([row['return'] for row in result['rows']], [None, -1.0])
+        self.assertEqual(result['qualified_priced'], 1)
+
+
+if __name__ == '__main__':
+    unittest.main()

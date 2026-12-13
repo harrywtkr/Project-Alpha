@@ -2,6 +2,23 @@ name: Project Alpha historical research
 
 on:
   workflow_dispatch:
+    inputs:
+      start:
+        description: First filing date (YYYY-MM-DD)
+        default: '2026-11-11'
+        type: string
+      end:
+        description: Last filing date (YYYY-MM-DD)
+        default: '2026-12-11'
+        type: string
+      limit:
+        description: Maximum filings in this batch
+        default: 100
+        type: number
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/history.yml
 
 permissions:
   contents: write
@@ -15,36 +32,41 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
-    env:
-      SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
-
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Verify privacy protection
-        run: |
-          grep -F "host.endswith('.sec.gov')" alpha.py
-
       - name: Test software
         run: python -m unittest discover -s tests -v
 
-      - name: Collect historical financial information
+      - name: Collect and screen historical financial information
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+          HISTORY_START: ${{ inputs.start || '2026-11-11' }}
+          HISTORY_END: ${{ inputs.end || '2026-12-11' }}
+          HISTORY_LIMIT: ${{ inputs.limit || 100 }}
         run: |
-          python alpha.py collect-history \
-            --start 2026-11-11 \
-            --end 2026-12-11 \
-            --limit 100 \
-            --output state/history.json
-
-      - name: Apply investment screening
-        run: |
-          python alpha.py replay \
-            --inputs state/history.json \
-            --output state/historical-decisions.json
+          if [[ ! "$HISTORY_START" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ || ! "$HISTORY_END" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "Use YYYY-MM-DD for history dates."
+            exit 1
+          fi
+          if [[ ! "$HISTORY_LIMIT" =~ ^([1-9][0-9]?|100)$ ]]; then
+            echo "Use a batch size from 1 to 100."
+            exit 1
+          fi
+          output="state/history-${HISTORY_START}-${HISTORY_END}.json"
+          decisions="state/historical-decisions-${HISTORY_START}-${HISTORY_END}.json"
+          if [[ "$HISTORY_START" == 2026-11-11 && "$HISTORY_END" == 2026-12-11 ]]; then
+            output="state/history.json"
+            decisions="state/historical-decisions.json"
+          fi
+          python alpha.py collect-history --start "$HISTORY_START" --end "$HISTORY_END" --limit "$HISTORY_LIMIT" --output "$output"
+          python alpha.py replay --inputs "$output" --output "$decisions"
 
       - name: Save research
         if: always()
