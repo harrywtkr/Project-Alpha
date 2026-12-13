@@ -1,8 +1,8 @@
 # Project Alpha research
 
-Last scan 2026-12-13T15:09:41+00:00
+Last scan 2026-12-13T19:52:53+00:00
 
-Processed this scan **44** · Pending **5251** · Source errors **2**
+Processed this scan **42** · Pending **5209** · Source errors **3**
 
 Qualified research **0** · High-priority reviews **0**
 
@@ -40,7 +40,8 @@ Qualified research **0** · High-priority reviews **0**
 
 ## Operational errors
 
-- Trading 212 IOT: HTTPError
 - 0001193125-26-488910: ValueError: response exceeds 40 MB safety cap
+- 0001493152-26-056435: ValueError: response exceeds 40 MB safety cap
+- 0000216228-26-000085: ValueError: response exceeds 40 MB safety cap
 
 [Full research ledger](state/live.json) · [Screening rules](rules.json)
