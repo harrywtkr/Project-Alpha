@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-14T08:52:37+00:00**
+Last scan recorded **2026-12-14T15:12:29+00:00**
 
-**42** processed this scan · **5,167** queued · **4** source issues
+**42** processed this scan · **5,312** queued · **3** source issues
 
 ## Ready to investigate
 
@@ -12,7 +12,7 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**127** live filing decisions.
+**130** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
@@ -20,13 +20,13 @@ No fully qualified or high-priority candidates in the live ledger.
 | High-priority review | 0 |
 | Financial lead | 3 |
 | Missing evidence | 29 |
-| Failed profitable-growth screen | 95 |
+| Failed profitable-growth screen | 98 |
 
 ```mermaid
 pie showData
     "Financial lead" : 3
     "Missing evidence" : 29
-    "Failed profitable-growth screen" : 95
+    "Failed profitable-growth screen" : 98
 ```
 
 
@@ -36,26 +36,32 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 75 | 38 |
-| prior quarterly growth | 46 | 53 |
-| operating income | 38 | 38 |
-| free cash flow | 22 | 42 |
-| quarterly revenue | 12 | 32 |
-| material risk review | 0 | 127 |
-| Trading 212 Invest availability | 0 | 127 |
-| EV / annual operating income | 0 | 125 |
-| EV / annual sales | 0 | 123 |
-| market cap USD | 5 | 116 |
+| quarterly revenue growth | 76 | 40 |
+| prior quarterly growth | 47 | 55 |
+| operating income | 39 | 39 |
+| free cash flow | 22 | 44 |
+| quarterly revenue | 13 | 33 |
+| material risk review | 0 | 130 |
+| Trading 212 Invest availability | 0 | 130 |
+| EV / annual operating income | 0 | 128 |
+| EV / annual sales | 0 | 126 |
+| market cap USD | 5 | 119 |
 
 <details>
 <summary>Recent rejected filings</summary>
 
+- **BIOM** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1091326/0001493152-26-056607.txt>)
+  Failed checks — fresh reporting period, quarterly revenue, operating income
+- **IMMR** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1058811/0001193125-26-495327.txt>)
+  Failed checks — quarterly revenue growth, prior quarterly growth
 - **SLTC** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/2088221/0002088221-26-000025.txt>)
   Failed checks — quarterly revenue
 - **ODYY** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1626644/0001683168-26-009459.txt>)
   Failed checks — quarterly revenue, operating income, share dilution
 - **WLTH** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1524566/0001628280-26-078648.txt>)
   Failed checks — quarterly revenue growth, prior quarterly growth
+- **USAU** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/27093/0001493152-26-056505.txt>)
+  Failed checks — share dilution
 - **LEEN** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1230524/0001477932-26-007505.txt>)
   Failed checks — quarterly revenue, operating income
 - **REBN** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1707910/0001213900-26-128751.txt>)
@@ -64,12 +70,6 @@ A filing can appear under several checks.
   Failed checks — quarterly revenue growth, prior quarterly growth, operating income
 - **CULP** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/723603/0001193125-26-494042.txt>)
   Failed checks — quarterly revenue growth, prior quarterly growth
-- **HOFT** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1077688/0001185185-26-005971.txt>)
-  Failed checks — quarterly revenue, quarterly revenue growth, prior quarterly growth
-- **JANL** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1133062/0001140361-26-047856.txt>)
-  Failed checks — free cash flow
-- **AXR** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/6207/0001104659-26-136570.txt>)
-  Failed checks — median daily dollar volume, quarterly revenue growth, prior quarterly growth, free cash flow
 
 </details>
 
@@ -88,13 +88,13 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 - **PLTM** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1690842/0001493152-26-056354.txt>)
   patent
+- **Everli Global Holdings Inc. (0002016221) (Filer)** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2016221/0001213900-26-129058.txt>)
+  patent, patent, patent
+- **ISPC** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1558569/0001213900-26-129030.txt>)
 - **SLGB** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1987189/0001213900-26-129001.txt>)
 - **KeySavings Bancorp, Inc. (0002168935) (Filer)** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2168935/0001104659-26-136591.txt>)
 - **CITYLIFE CREATOR Ltd (0002057930) (Filer)** · 2026-12-10 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2057930/0001683168-26-009399.txt>)
   patent, Patent, patent
-- **ABVC BIOPHARMA, INC. (0001173313) (Filer)** · 2026-12-10 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1173313/0001213900-26-128390.txt>)
-  commercialization, commercialization, commercialization
-- **CPL Biopharma, Inc./NY (0002081284) (Filer)** · 2026-12-09 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2081284/0001493152-26-055860.txt>)
 
 - **Solid Power, Inc. (0001844862) (Filer)** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1844862/0001104659-26-136584.txt>)
   commercialization, commercialization
@@ -118,6 +118,11 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
+- **S. Res. 999 (ATS) - Designating the week of October 18 through 24, 2026, as &quot;National Chemistry Week&quot;.** · 2026-12-12 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres999ats>)
+- **S. Res. 998 (ATS) - Commending the Natchitoches Christmas Festival on the occasion of its 100th festival and recognizing a century of holiday tradition, community service, and cultural heritage in the State of Louisiana.** · 2026-12-12 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres998ats>)
+- **S. Res. 991 (ATS) - Recognizing 30 years of partnership between the State of Iowa and the Region of Cherkasy.** · 2026-12-12 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres991ats>)
+- **S. Res. 990 (ATS) - Designating December 6, 2026, as &quot;National Miners Day&quot;.** · 2026-12-12 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres990ats>)
+
 - **Providing an Order of Succession Within the Department of Justice** · 2026-12-14 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice>)
 - **Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne** · 2026-12-09 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john>)
 - **National Pearl Harbor Remembrance Day, 2026** · 2026-12-09 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026>)
@@ -137,7 +142,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-- USAspending: top 100 only; more awards exist
 - 0001193125-26-488910: ValueError: response exceeds 40 MB safety cap
 - 0001493152-26-056435: ValueError: response exceeds 40 MB safety cap
 - 0000216228-26-000085: ValueError: response exceeds 40 MB safety cap
