@@ -85,6 +85,43 @@
     "0001104659-26-134459": "2026-12-13",
     "0001104659-26-134523": "2026-12-13",
     "0001104659-26-134524": "2026-12-13",
+    "0001104659-26-134526": "2026-12-14",
+    "0001104659-26-134537": "2026-12-14",
+    "0001104659-26-134558": "2026-12-14",
+    "0001104659-26-134559": "2026-12-14",
+    "0001104659-26-134564": "2026-12-14",
+    "0001104659-26-134572": "2026-12-14",
+    "0001104659-26-134573": "2026-12-14",
+    "0001104659-26-134577": "2026-12-14",
+    "0001104659-26-134584": "2026-12-14",
+    "0001104659-26-134594": "2026-12-14",
+    "0001104659-26-134595": "2026-12-14",
+    "0001104659-26-134610": "2026-12-14",
+    "0001104659-26-134615": "2026-12-14",
+    "0001104659-26-134628": "2026-12-14",
+    "0001104659-26-134704": "2026-12-14",
+    "0001104659-26-134711": "2026-12-14",
+    "0001104659-26-134715": "2026-12-14",
+    "0001104659-26-134744": "2026-12-14",
+    "0001104659-26-134772": "2026-12-14",
+    "0001104659-26-134787": "2026-12-14",
+    "0001104659-26-134789": "2026-12-14",
+    "0001104659-26-134790": "2026-12-14",
+    "0001104659-26-134791": "2026-12-14",
+    "0001104659-26-134798": "2026-12-14",
+    "0001104659-26-134808": "2026-12-14",
+    "0001104659-26-134815": "2026-12-14",
+    "0001104659-26-134820": "2026-12-14",
+    "0001104659-26-134822": "2026-12-14",
+    "0001104659-26-134826": "2026-12-14",
+    "0001104659-26-134827": "2026-12-14",
+    "0001104659-26-134830": "2026-12-14",
+    "0001104659-26-134835": "2026-12-14",
+    "0001104659-26-134840": "2026-12-14",
+    "0001104659-26-134842": "2026-12-14",
+    "0001104659-26-134846": "2026-12-14",
+    "0001104659-26-134848": "2026-12-14",
+    "0001104659-26-134869": "2026-12-14",
     "0001104659-26-135593": "2026-12-13",
     "0001104659-26-135657": "2026-12-13",
     "0001104659-26-136000": "2026-12-11",
@@ -118,6 +155,11 @@
     "0001104659-26-136599": "2026-12-13",
     "0001104659-26-136601": "2026-12-13",
     "0001104659-26-136606": "2026-12-13",
+    "0001114700-26-000091": "2026-12-14",
+    "0001125345-26-000079": "2026-12-14",
+    "0001132597-26-000286": "2026-12-14",
+    "0001140361-26-047025": "2026-12-14",
+    "0001140361-26-047026": "2026-12-14",
     "0001140361-26-047847": "2026-12-13",
     "0001140361-26-047854": "2026-12-13",
     "0001140361-26-047856": "2026-12-11",
@@ -407,7 +449,8 @@
     "FR-2026-24970": "2026-12-11",
     "FR-2026-24997": "2026-12-11",
     "FR-2026-25041": "2026-12-11",
-    "FR-2026-25042": "2026-12-11"
+    "FR-2026-25042": "2026-12-11",
+    "FR-2026-25444": "2026-12-14"
   },
   "index_errors": {},
   "indexes": [
@@ -418,8 +461,8 @@
     "2026-12-10",
     "2026-12-11"
   ],
-  "last_award_scan": "2026-12-13",
-  "last_index_scan": "2026-12-13",
+  "last_award_scan": "2026-12-14",
+  "last_index_scan": "2026-12-14",
   "pending": {
     "0000002488-26-000223": {
       "cik": 2488,
@@ -6514,24 +6557,6 @@
       "path": "edgar/data/1101215/0001101215-26-000104.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1101215/0001101215-26-000104.txt"
     },
-    "0001104659-26-134526": {
-      "cik": 1533924,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134526",
-      "name": "Amplify Energy Corp.",
-      "path": "edgar/data/1533924/0001104659-26-134526.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1533924/0001104659-26-134526.txt"
-    },
-    "0001104659-26-134537": {
-      "cik": 1754581,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134537",
-      "name": "Futu Holdings Ltd",
-      "path": "edgar/data/1754581/0001104659-26-134537.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1754581/0001104659-26-134537.txt"
-    },
     "0001104659-26-134546": {
       "cik": 1625414,
       "date": "2026-12-04",
@@ -6540,87 +6565,6 @@
       "name": "Baozun Inc.",
       "path": "edgar/data/1625414/0001104659-26-134546.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1625414/0001104659-26-134546.txt"
-    },
-    "0001104659-26-134558": {
-      "cik": 1840616,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134558",
-      "name": "New Found Gold Corp.",
-      "path": "edgar/data/1840616/0001104659-26-134558.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1840616/0001104659-26-134558.txt"
-    },
-    "0001104659-26-134559": {
-      "cik": 1861737,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134559",
-      "name": "Hesai Group",
-      "path": "edgar/data/1861737/0001104659-26-134559.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1861737/0001104659-26-134559.txt"
-    },
-    "0001104659-26-134564": {
-      "cik": 1734713,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134564",
-      "name": "BrightView Holdings, Inc.",
-      "path": "edgar/data/1734713/0001104659-26-134564.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1734713/0001104659-26-134564.txt"
-    },
-    "0001104659-26-134572": {
-      "cik": 1031316,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134572",
-      "name": "FRANKLIN STREET PROPERTIES CORP /MA/",
-      "path": "edgar/data/1031316/0001104659-26-134572.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1031316/0001104659-26-134572.txt"
-    },
-    "0001104659-26-134573": {
-      "cik": 1822479,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134573",
-      "name": "Sotera Health Co",
-      "path": "edgar/data/1822479/0001104659-26-134573.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1822479/0001104659-26-134573.txt"
-    },
-    "0001104659-26-134577": {
-      "cik": 1781983,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134577",
-      "name": "Aprea Therapeutics, Inc.",
-      "path": "edgar/data/1781983/0001104659-26-134577.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1781983/0001104659-26-134577.txt"
-    },
-    "0001104659-26-134584": {
-      "cik": 1625414,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134584",
-      "name": "Baozun Inc.",
-      "path": "edgar/data/1625414/0001104659-26-134584.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1625414/0001104659-26-134584.txt"
-    },
-    "0001104659-26-134594": {
-      "cik": 2105038,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134594",
-      "name": "Cizzle Brands Corp",
-      "path": "edgar/data/2105038/0001104659-26-134594.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/2105038/0001104659-26-134594.txt"
-    },
-    "0001104659-26-134595": {
-      "cik": 1815846,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134595",
-      "name": "MINISO Group Holding Ltd",
-      "path": "edgar/data/1815846/0001104659-26-134595.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1815846/0001104659-26-134595.txt"
     },
     "0001104659-26-134601": {
       "cik": 1783464,
@@ -6631,60 +6575,6 @@
       "path": "edgar/data/1783464/0001104659-26-134601.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-134601.txt"
     },
-    "0001104659-26-134610": {
-      "cik": 1795589,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134610",
-      "name": "Kingsoft Cloud Holdings Ltd",
-      "path": "edgar/data/1795589/0001104659-26-134610.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1795589/0001104659-26-134610.txt"
-    },
-    "0001104659-26-134615": {
-      "cik": 1867729,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134615",
-      "name": "WeRide Inc.",
-      "path": "edgar/data/1867729/0001104659-26-134615.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1867729/0001104659-26-134615.txt"
-    },
-    "0001104659-26-134628": {
-      "cik": 1918102,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134628",
-      "name": "DEEP FISSION, INC.",
-      "path": "edgar/data/1918102/0001104659-26-134628.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1918102/0001104659-26-134628.txt"
-    },
-    "0001104659-26-134704": {
-      "cik": 1825384,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134704",
-      "name": "Stone Point Credit Corp",
-      "path": "edgar/data/1825384/0001104659-26-134704.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1825384/0001104659-26-134704.txt"
-    },
-    "0001104659-26-134711": {
-      "cik": 1823255,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134711",
-      "name": "MAYFAIR GOLD CORP.",
-      "path": "edgar/data/1823255/0001104659-26-134711.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1823255/0001104659-26-134711.txt"
-    },
-    "0001104659-26-134715": {
-      "cik": 1270436,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134715",
-      "name": "Cohen & Co Inc.",
-      "path": "edgar/data/1270436/0001104659-26-134715.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1270436/0001104659-26-134715.txt"
-    },
     "0001104659-26-134740": {
       "cik": 1222378,
       "date": "2026-12-04",
@@ -6693,33 +6583,6 @@
       "name": "CAMPANELLI JOSEPH P",
       "path": "edgar/data/1222378/0001104659-26-134740.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1222378/0001104659-26-134740.txt"
-    },
-    "0001104659-26-134744": {
-      "cik": 842180,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134744",
-      "name": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
-      "path": "edgar/data/842180/0001104659-26-134744.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/842180/0001104659-26-134744.txt"
-    },
-    "0001104659-26-134772": {
-      "cik": 1071321,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134772",
-      "name": "TURKCELL ILETISIM HIZMETLERI A S",
-      "path": "edgar/data/1071321/0001104659-26-134772.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1071321/0001104659-26-134772.txt"
-    },
-    "0001104659-26-134787": {
-      "cik": 1013871,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134787",
-      "name": "NRG ENERGY, INC.",
-      "path": "edgar/data/1013871/0001104659-26-134787.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1013871/0001104659-26-134787.txt"
     },
     "0001104659-26-134788": {
       "cik": 1201635,
@@ -6730,33 +6593,6 @@
       "path": "edgar/data/1201635/0001104659-26-134788.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1201635/0001104659-26-134788.txt"
     },
-    "0001104659-26-134789": {
-      "cik": 1499543,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134789",
-      "name": "NOAH HOLDINGS LTD",
-      "path": "edgar/data/1499543/0001104659-26-134789.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1499543/0001104659-26-134789.txt"
-    },
-    "0001104659-26-134790": {
-      "cik": 2094256,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134790",
-      "name": "Clywedog Therapeutics Holdings, Inc.",
-      "path": "edgar/data/2094256/0001104659-26-134790.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/2094256/0001104659-26-134790.txt"
-    },
-    "0001104659-26-134791": {
-      "cik": 1969302,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134791",
-      "name": "Pony AI Inc.",
-      "path": "edgar/data/1969302/0001104659-26-134791.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1969302/0001104659-26-134791.txt"
-    },
     "0001104659-26-134795": {
       "cik": 1650729,
       "date": "2026-12-04",
@@ -6765,42 +6601,6 @@
       "name": "SiteOne Landscape Supply, Inc.",
       "path": "edgar/data/1650729/0001104659-26-134795.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1650729/0001104659-26-134795.txt"
-    },
-    "0001104659-26-134798": {
-      "cik": 75252,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134798",
-      "name": "ACCENDRA HEALTH INC/VA/",
-      "path": "edgar/data/75252/0001104659-26-134798.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/75252/0001104659-26-134798.txt"
-    },
-    "0001104659-26-134808": {
-      "cik": 1813783,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134808",
-      "name": "Vision Marine Technologies Inc.",
-      "path": "edgar/data/1813783/0001104659-26-134808.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1813783/0001104659-26-134808.txt"
-    },
-    "0001104659-26-134815": {
-      "cik": 1756770,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134815",
-      "name": "Curaleaf Holdings, Inc.",
-      "path": "edgar/data/1756770/0001104659-26-134815.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1756770/0001104659-26-134815.txt"
-    },
-    "0001104659-26-134820": {
-      "cik": 2136387,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134820",
-      "name": "Real REMAX Group Inc.",
-      "path": "edgar/data/2136387/0001104659-26-134820.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/2136387/0001104659-26-134820.txt"
     },
     "0001104659-26-134821": {
       "cik": 1176948,
@@ -6811,15 +6611,6 @@
       "path": "edgar/data/1176948/0001104659-26-134821.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1176948/0001104659-26-134821.txt"
     },
-    "0001104659-26-134822": {
-      "cik": 1434588,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134822",
-      "name": "Grand Canyon Education, Inc.",
-      "path": "edgar/data/1434588/0001104659-26-134822.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1434588/0001104659-26-134822.txt"
-    },
     "0001104659-26-134824": {
       "cik": 1259313,
       "date": "2026-12-04",
@@ -6829,24 +6620,6 @@
       "path": "edgar/data/1259313/0001104659-26-134824.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1259313/0001104659-26-134824.txt"
     },
-    "0001104659-26-134826": {
-      "cik": 1993402,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134826",
-      "name": "Antares Strategic Credit Fund",
-      "path": "edgar/data/1993402/0001104659-26-134826.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1993402/0001104659-26-134826.txt"
-    },
-    "0001104659-26-134827": {
-      "cik": 1048911,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134827",
-      "name": "FEDEX CORP",
-      "path": "edgar/data/1048911/0001104659-26-134827.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1048911/0001104659-26-134827.txt"
-    },
     "0001104659-26-134829": {
       "cik": 1214504,
       "date": "2026-12-04",
@@ -6855,69 +6628,6 @@
       "name": "PEPIN RONALD",
       "path": "edgar/data/1214504/0001104659-26-134829.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1214504/0001104659-26-134829.txt"
-    },
-    "0001104659-26-134830": {
-      "cik": 1682149,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134830",
-      "name": "Datavault AI Inc.",
-      "path": "edgar/data/1682149/0001104659-26-134830.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1682149/0001104659-26-134830.txt"
-    },
-    "0001104659-26-134835": {
-      "cik": 1857190,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134835",
-      "name": "Nyxoah SA",
-      "path": "edgar/data/1857190/0001104659-26-134835.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1857190/0001104659-26-134835.txt"
-    },
-    "0001104659-26-134840": {
-      "cik": 1310383,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134840",
-      "name": "Summit Healthcare REIT, Inc",
-      "path": "edgar/data/1310383/0001104659-26-134840.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1310383/0001104659-26-134840.txt"
-    },
-    "0001104659-26-134842": {
-      "cik": 1637147,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134842",
-      "name": "zSpace, Inc.",
-      "path": "edgar/data/1637147/0001104659-26-134842.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1637147/0001104659-26-134842.txt"
-    },
-    "0001104659-26-134846": {
-      "cik": 1347426,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134846",
-      "name": "Macro Bank Inc.",
-      "path": "edgar/data/1347426/0001104659-26-134846.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1347426/0001104659-26-134846.txt"
-    },
-    "0001104659-26-134848": {
-      "cik": 1018724,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001104659-26-134848",
-      "name": "AMAZON COM INC",
-      "path": "edgar/data/1018724/0001104659-26-134848.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018724/0001104659-26-134848.txt"
-    },
-    "0001104659-26-134869": {
-      "cik": 1867834,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001104659-26-134869",
-      "name": "Bragg Gaming Group Inc.",
-      "path": "edgar/data/1867834/0001104659-26-134869.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1867834/0001104659-26-134869.txt"
     },
     "0001104659-26-134870": {
       "cik": 1727074,
@@ -9268,15 +8978,6 @@
       "path": "edgar/data/1111928/0001111928-26-000191.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1111928/0001111928-26-000191.txt"
     },
-    "0001114700-26-000091": {
-      "cik": 1114700,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001114700-26-000091",
-      "name": "GRUPO FINANCIERO GALICIA SA",
-      "path": "edgar/data/1114700/0001114700-26-000091.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1114700/0001114700-26-000091.txt"
-    },
     "0001122976-26-000150": {
       "cik": 1122976,
       "date": "2026-12-08",
@@ -9430,15 +9131,6 @@
       "path": "edgar/data/2011765/0001123292-26-001661.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/2011765/0001123292-26-001661.txt"
     },
-    "0001125345-26-000079": {
-      "cik": 1125345,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001125345-26-000079",
-      "name": "MACROGENICS INC",
-      "path": "edgar/data/1125345/0001125345-26-000079.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1125345/0001125345-26-000079.txt"
-    },
     "0001125376-26-000050": {
       "cik": 1125376,
       "date": "2026-12-09",
@@ -9492,15 +9184,6 @@
       "name": "SIERRA BANCORP",
       "path": "edgar/data/1130144/0001130144-26-000105.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1130144/0001130144-26-000105.txt"
-    },
-    "0001132597-26-000286": {
-      "cik": 1132597,
-      "date": "2026-12-04",
-      "form": "6-K",
-      "id": "0001132597-26-000286",
-      "name": "Itau Unibanco Holding S.A.",
-      "path": "edgar/data/1132597/0001132597-26-000286.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1132597/0001132597-26-000286.txt"
     },
     "0001132597-26-000289": {
       "cik": 1132597,
@@ -9717,24 +9400,6 @@
       "name": "Sebastian Teresa Mosley",
       "path": "edgar/data/1502941/0001140361-26-046931.txt",
       "url": "https://www.sec.gov/Archives/edgar/data/1502941/0001140361-26-046931.txt"
-    },
-    "0001140361-26-047025": {
-      "cik": 1321778,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001140361-26-047025",
-      "name": "SLM Student Loan Trust 2003-1",
-      "path": "edgar/data/1321778/0001140361-26-047025.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1321778/0001140361-26-047025.txt"
-    },
-    "0001140361-26-047026": {
-      "cik": 100517,
-      "date": "2026-12-04",
-      "form": "8-K",
-      "id": "0001140361-26-047026",
-      "name": "United Airlines Holdings, Inc.",
-      "path": "edgar/data/100517/0001140361-26-047026.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/100517/0001140361-26-047026.txt"
     },
     "0001140361-26-047030": {
       "cik": 1906287,
@@ -68230,6 +67895,607 @@
       "status": "NO_TRIGGER",
       "ticker": null,
       "url": "https://www.sec.gov/Archives/edgar/data/1577552/0001104659-26-134524.txt"
+    },
+    {
+      "date": "2026-12-14",
+      "form": "POLICY",
+      "id": "FR-2026-25444",
+      "name": "Providing an Order of Succession Within the Department of Justice",
+      "status": "POLICY_LEAD_ONLY",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice"
+    },
+    {
+      "cik": 1533924,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134526",
+      "name": "Amplify Energy Corp.",
+      "path": "edgar/data/1533924/0001104659-26-134526.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "AMPY",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/0001104659-26-134526.txt"
+    },
+    {
+      "cik": 1754581,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134537",
+      "name": "Futu Holdings Ltd",
+      "path": "edgar/data/1754581/0001104659-26-134537.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "FUTU",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/0001104659-26-134537.txt"
+    },
+    {
+      "cik": 1840616,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134558",
+      "name": "New Found Gold Corp.",
+      "path": "edgar/data/1840616/0001104659-26-134558.txt",
+      "signals": {
+        "technology": [
+          "Production Ramp"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "NFGC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1840616/0001104659-26-134558.txt"
+    },
+    {
+      "cik": 1861737,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134559",
+      "name": "Hesai Group",
+      "path": "edgar/data/1861737/0001104659-26-134559.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1861737/0001104659-26-134559.txt"
+    },
+    {
+      "cik": 1734713,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134564",
+      "name": "BrightView Holdings, Inc.",
+      "path": "edgar/data/1734713/0001104659-26-134564.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "BV",
+      "url": "https://www.sec.gov/Archives/edgar/data/1734713/0001104659-26-134564.txt"
+    },
+    {
+      "cik": 1031316,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134572",
+      "name": "FRANKLIN STREET PROPERTIES CORP /MA/",
+      "path": "edgar/data/1031316/0001104659-26-134572.txt",
+      "signals": {
+        "contract": [
+          "entered into a cooperation agreement (the “Cooperation Agreement",
+          "entered into a Cooperation Agreement",
+          "entered into a Cooperation Agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "FSP",
+      "url": "https://www.sec.gov/Archives/edgar/data/1031316/0001104659-26-134572.txt"
+    },
+    {
+      "cik": 1822479,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134573",
+      "name": "Sotera Health Co",
+      "path": "edgar/data/1822479/0001104659-26-134573.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "SHC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1822479/0001104659-26-134573.txt"
+    },
+    {
+      "cik": 1781983,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134577",
+      "name": "Aprea Therapeutics, Inc.",
+      "path": "edgar/data/1781983/0001104659-26-134577.txt",
+      "signals": {
+        "risk": [
+          "reverse stock split",
+          "Reverse Stock Split",
+          "Reverse Stock Split"
+        ]
+      },
+      "status": "NO_TRIGGER",
+      "ticker": "APRE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781983/0001104659-26-134577.txt"
+    },
+    {
+      "cik": 1625414,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134584",
+      "name": "Baozun Inc.",
+      "path": "edgar/data/1625414/0001104659-26-134584.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "BZUN",
+      "url": "https://www.sec.gov/Archives/edgar/data/1625414/0001104659-26-134584.txt"
+    },
+    {
+      "cik": 2105038,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134594",
+      "name": "Cizzle Brands Corp",
+      "path": "edgar/data/2105038/0001104659-26-134594.txt",
+      "signals": {
+        "contract": [
+          "entered into a distribution agreement"
+        ],
+        "risk": [
+          "going concern"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "CZZL",
+      "url": "https://www.sec.gov/Archives/edgar/data/2105038/0001104659-26-134594.txt"
+    },
+    {
+      "cik": 1815846,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134595",
+      "name": "MINISO Group Holding Ltd",
+      "path": "edgar/data/1815846/0001104659-26-134595.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1815846/0001104659-26-134595.txt"
+    },
+    {
+      "cik": 1795589,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134610",
+      "name": "Kingsoft Cloud Holdings Ltd",
+      "path": "edgar/data/1795589/0001104659-26-134610.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1795589/0001104659-26-134610.txt"
+    },
+    {
+      "cik": 1867729,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134615",
+      "name": "WeRide Inc.",
+      "path": "edgar/data/1867729/0001104659-26-134615.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1867729/0001104659-26-134615.txt"
+    },
+    {
+      "cik": 1918102,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134628",
+      "name": "DEEP FISSION, INC.",
+      "path": "edgar/data/1918102/0001104659-26-134628.txt",
+      "signals": {
+        "contract": [
+          "entered into a Settlement Agreement (the “Settlement Agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "FISN",
+      "url": "https://www.sec.gov/Archives/edgar/data/1918102/0001104659-26-134628.txt"
+    },
+    {
+      "cik": 1825384,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134704",
+      "name": "Stone Point Credit Corp",
+      "path": "edgar/data/1825384/0001104659-26-134704.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1825384/0001104659-26-134704.txt"
+    },
+    {
+      "cik": 1823255,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134711",
+      "name": "MAYFAIR GOLD CORP.",
+      "path": "edgar/data/1823255/0001104659-26-134711.txt",
+      "signals": {
+        "contract": [
+          "entered into an underwriting agreement (the “ Underwriting Agreement",
+          "entered into the Underwriting Agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "MINE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1823255/0001104659-26-134711.txt"
+    },
+    {
+      "cik": 1270436,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134715",
+      "name": "Cohen & Co Inc.",
+      "path": "edgar/data/1270436/0001104659-26-134715.txt",
+      "signals": {
+        "contract": [
+          "entered into a definitive business combination agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "COHN",
+      "url": "https://www.sec.gov/Archives/edgar/data/1270436/0001104659-26-134715.txt"
+    },
+    {
+      "cik": 842180,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134744",
+      "name": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+      "path": "edgar/data/842180/0001104659-26-134744.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/842180/0001104659-26-134744.txt"
+    },
+    {
+      "cik": 1071321,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134772",
+      "name": "TURKCELL ILETISIM HIZMETLERI A S",
+      "path": "edgar/data/1071321/0001104659-26-134772.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "TKC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1071321/0001104659-26-134772.txt"
+    },
+    {
+      "cik": 1013871,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134787",
+      "name": "NRG ENERGY, INC.",
+      "path": "edgar/data/1013871/0001104659-26-134787.txt",
+      "signals": {
+        "contract": [
+          "entered into a definitive agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "NRG",
+      "url": "https://www.sec.gov/Archives/edgar/data/1013871/0001104659-26-134787.txt"
+    },
+    {
+      "cik": 1499543,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134789",
+      "name": "NOAH HOLDINGS LTD",
+      "path": "edgar/data/1499543/0001104659-26-134789.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "NOAH",
+      "url": "https://www.sec.gov/Archives/edgar/data/1499543/0001104659-26-134789.txt"
+    },
+    {
+      "cik": 2094256,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134790",
+      "name": "Clywedog Therapeutics Holdings, Inc.",
+      "path": "edgar/data/2094256/0001104659-26-134790.txt",
+      "signals": {
+        "contract": [
+          "signed by a representative of the Committee. 16. GOVERNING LAW . This Agreement",
+          "signed this Agreement"
+        ],
+        "technology": [
+          "patent",
+          "patent",
+          "patent"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "CLYD",
+      "url": "https://www.sec.gov/Archives/edgar/data/2094256/0001104659-26-134790.txt"
+    },
+    {
+      "cik": 1969302,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134791",
+      "name": "Pony AI Inc.",
+      "path": "edgar/data/1969302/0001104659-26-134791.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1969302/0001104659-26-134791.txt"
+    },
+    {
+      "cik": 75252,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134798",
+      "name": "ACCENDRA HEALTH INC/VA/",
+      "path": "edgar/data/75252/0001104659-26-134798.txt",
+      "signals": {
+        "risk": [
+          "reverse stock split",
+          "reverse stock split",
+          "Reverse Stock Split"
+        ]
+      },
+      "status": "NO_TRIGGER",
+      "ticker": "ACCH",
+      "url": "https://www.sec.gov/Archives/edgar/data/75252/0001104659-26-134798.txt"
+    },
+    {
+      "cik": 1813783,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134808",
+      "name": "Vision Marine Technologies Inc.",
+      "path": "edgar/data/1813783/0001104659-26-134808.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "VMAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1813783/0001104659-26-134808.txt"
+    },
+    {
+      "cik": 1756770,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134815",
+      "name": "Curaleaf Holdings, Inc.",
+      "path": "edgar/data/1756770/0001104659-26-134815.txt",
+      "signals": {
+        "contract": [
+          "entered into a definitive agreement"
+        ],
+        "policy": [
+          "tariff"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "CURLF",
+      "url": "https://www.sec.gov/Archives/edgar/data/1756770/0001104659-26-134815.txt"
+    },
+    {
+      "cik": 2136387,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134820",
+      "name": "Real REMAX Group Inc.",
+      "path": "edgar/data/2136387/0001104659-26-134820.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "REAX",
+      "url": "https://www.sec.gov/Archives/edgar/data/2136387/0001104659-26-134820.txt"
+    },
+    {
+      "cik": 1434588,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134822",
+      "name": "Grand Canyon Education, Inc.",
+      "path": "edgar/data/1434588/0001104659-26-134822.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "LOPE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1434588/0001104659-26-134822.txt"
+    },
+    {
+      "cik": 1993402,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134826",
+      "name": "Antares Strategic Credit Fund",
+      "path": "edgar/data/1993402/0001104659-26-134826.txt",
+      "signals": {
+        "contract": [
+          "entered into the First Supplement (the “Supplement”) to the Master Note Purchase Agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1993402/0001104659-26-134826.txt"
+    },
+    {
+      "cik": 1048911,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134827",
+      "name": "FEDEX CORP",
+      "path": "edgar/data/1048911/0001104659-26-134827.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "FDX",
+      "url": "https://www.sec.gov/Archives/edgar/data/1048911/0001104659-26-134827.txt"
+    },
+    {
+      "cik": 1682149,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134830",
+      "name": "Datavault AI Inc.",
+      "path": "edgar/data/1682149/0001104659-26-134830.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "DVLT",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682149/0001104659-26-134830.txt"
+    },
+    {
+      "cik": 1857190,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134835",
+      "name": "Nyxoah SA",
+      "path": "edgar/data/1857190/0001104659-26-134835.txt",
+      "signals": {
+        "technology": [
+          "commercialization"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "NYXH",
+      "url": "https://www.sec.gov/Archives/edgar/data/1857190/0001104659-26-134835.txt"
+    },
+    {
+      "cik": 1310383,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134840",
+      "name": "Summit Healthcare REIT, Inc",
+      "path": "edgar/data/1310383/0001104659-26-134840.txt",
+      "signals": {
+        "contract": [
+          "entered into a definitive agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1310383/0001104659-26-134840.txt"
+    },
+    {
+      "cik": 1637147,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134842",
+      "name": "zSpace, Inc.",
+      "path": "edgar/data/1637147/0001104659-26-134842.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "ZSPC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1637147/0001104659-26-134842.txt"
+    },
+    {
+      "cik": 1347426,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134846",
+      "name": "Macro Bank Inc.",
+      "path": "edgar/data/1347426/0001104659-26-134846.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "BMA",
+      "url": "https://www.sec.gov/Archives/edgar/data/1347426/0001104659-26-134846.txt"
+    },
+    {
+      "cik": 1018724,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001104659-26-134848",
+      "name": "AMAZON COM INC",
+      "path": "edgar/data/1018724/0001104659-26-134848.txt",
+      "signals": {
+        "policy": [
+          "executive order",
+          "executive order",
+          "tariff"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "AMZN",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/0001104659-26-134848.txt"
+    },
+    {
+      "cik": 1867834,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001104659-26-134869",
+      "name": "Bragg Gaming Group Inc.",
+      "path": "edgar/data/1867834/0001104659-26-134869.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "BRAG",
+      "url": "https://www.sec.gov/Archives/edgar/data/1867834/0001104659-26-134869.txt"
+    },
+    {
+      "cik": 1114700,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001114700-26-000091",
+      "name": "GRUPO FINANCIERO GALICIA SA",
+      "path": "edgar/data/1114700/0001114700-26-000091.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "GGAL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1114700/0001114700-26-000091.txt"
+    },
+    {
+      "cik": 1125345,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001125345-26-000079",
+      "name": "MACROGENICS INC",
+      "path": "edgar/data/1125345/0001125345-26-000079.txt",
+      "signals": {
+        "contract": [
+          "entered into an assignment and amendment agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "MGNX",
+      "url": "https://www.sec.gov/Archives/edgar/data/1125345/0001125345-26-000079.txt"
+    },
+    {
+      "cik": 1132597,
+      "date": "2026-12-04",
+      "form": "6-K",
+      "id": "0001132597-26-000286",
+      "name": "Itau Unibanco Holding S.A.",
+      "path": "edgar/data/1132597/0001132597-26-000286.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "ITUB",
+      "url": "https://www.sec.gov/Archives/edgar/data/1132597/0001132597-26-000286.txt"
+    },
+    {
+      "cik": 1321778,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001140361-26-047025",
+      "name": "SLM Student Loan Trust 2003-1",
+      "path": "edgar/data/1321778/0001140361-26-047025.txt",
+      "signals": {
+        "contract": [
+          "entered into a separate guarantee agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1321778/0001140361-26-047025.txt"
+    },
+    {
+      "cik": 100517,
+      "date": "2026-12-04",
+      "form": "8-K",
+      "id": "0001140361-26-047026",
+      "name": "United Airlines Holdings, Inc.",
+      "path": "edgar/data/100517/0001140361-26-047026.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "UAL",
+      "url": "https://www.sec.gov/Archives/edgar/data/100517/0001140361-26-047026.txt"
     }
   ]
 }

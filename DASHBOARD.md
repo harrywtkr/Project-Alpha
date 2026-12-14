@@ -1,8 +1,8 @@
 # Project Alpha research
 
-Last scan 2026-12-13T19:52:53+00:00
+Last scan 2026-12-14T08:52:37+00:00
 
-Processed this scan **42** · Pending **5209** · Source errors **3**
+Processed this scan **42** · Pending **5167** · Source errors **4**
 
 Qualified research **0** · High-priority reviews **0**
 
@@ -17,6 +17,7 @@ Qualified research **0** · High-priority reviews **0**
 
 ## Recent discoveries
 
+- **Providing an Order of Succession Within the Department of Justice** · Policy lead only · 2026-12-14. [Original source](<https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice>).
 - **PLTM** · Ipo lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1690842/0001493152-26-056354.txt>).
 - **SLGB** · Ipo lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1987189/0001213900-26-129001.txt>).
 - **PFG** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1126328/0001104659-26-136606.txt>).
@@ -36,10 +37,10 @@ Qualified research **0** · High-priority reviews **0**
 - **IMRN** · Catalyst lead · 2026-12-10. [Original source](<https://www.sec.gov/Archives/edgar/data/1660046/0001213900-26-128523.txt>).
 - **ABVC BIOPHARMA, INC. (0001173313) (Filer)** · Ipo lead · 2026-12-10. [Original source](<https://www.sec.gov/Archives/edgar/data/1173313/0001213900-26-128390.txt>).
 - **First Phosphate Corp. (0001490078) (Filer)** · Catalyst lead · 2026-12-10. [Original source](<https://www.sec.gov/Archives/edgar/data/1490078/0001185185-26-005946.txt>).
-- **Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne** · Policy lead only · 2026-12-09. [Original source](<https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john>).
 
 ## Operational errors
 
+- USAspending: top 100 only; more awards exist
 - 0001193125-26-488910: ValueError: response exceeds 40 MB safety cap
 - 0001493152-26-056435: ValueError: response exceeds 40 MB safety cap
 - 0000216228-26-000085: ValueError: response exceeds 40 MB safety cap
