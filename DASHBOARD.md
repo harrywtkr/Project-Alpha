@@ -1,48 +1,145 @@
-# Project Alpha research
+# Project Alpha
 
-Last scan 2026-12-14T08:52:37+00:00
+[Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Processed this scan **42** · Pending **5167** · Source errors **4**
+Last scan recorded **2026-12-14T08:52:37+00:00**
 
-Qualified research **0** · High-priority reviews **0**
+**42** processed this scan · **5,167** queued · **4** source issues
 
-## Research candidates
+## Ready to investigate
 
-- **BUKS** · Financial lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt>).
-  Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability.
-- **P** · Financial lead · 2026-12-09. [Original source](<https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt>).
-  Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability.
-- **OOMA** · Financial lead · 2026-12-04. [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>).
-  Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability.
+No fully qualified or high-priority candidates in the live ledger.
 
-## Recent discoveries
+## Screening outcomes
 
-- **Providing an Order of Succession Within the Department of Justice** · Policy lead only · 2026-12-14. [Original source](<https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice>).
-- **PLTM** · Ipo lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1690842/0001493152-26-056354.txt>).
-- **SLGB** · Ipo lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1987189/0001213900-26-129001.txt>).
-- **PFG** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1126328/0001104659-26-136606.txt>).
-- **KeySavings Bancorp, Inc. (0002168935) (Filer)** · Ipo lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/2168935/0001104659-26-136591.txt>).
-- **Solid Power, Inc. (0001844862) (Filer)** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1844862/0001104659-26-136584.txt>).
-- **KXIN** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1713539/0001104659-26-136569.txt>).
-- **MUX** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/314203/0001104659-26-136559.txt>).
-- **BZ** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1842827/0001104659-26-136542.txt>).
-- **NCTY** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1296774/0001104659-26-136421.txt>).
-- **VZLA** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1796073/0001062993-26-006492.txt>).
-- **CABO** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/1632127/0000950157-26-001341.txt>).
-- **newcleo plc (0002131813) (Filer)** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/2131813/0000950103-26-019170.txt>).
-- **IART** · Catalyst lead · 2026-12-11. [Original source](<https://www.sec.gov/Archives/edgar/data/917520/0000917520-26-000081.txt>).
-- **CITYLIFE CREATOR Ltd (0002057930) (Filer)** · Ipo lead · 2026-12-10. [Original source](<https://www.sec.gov/Archives/edgar/data/2057930/0001683168-26-009399.txt>).
-- **GCDTF** · Catalyst lead · 2026-12-10. [Original source](<https://www.sec.gov/Archives/edgar/data/1926293/0001493152-26-056265.txt>).
-- **TAKEDA PHARMACEUTICAL CO LTD (0001395064) (Filer)** · Catalyst lead · 2026-12-10. [Original source](<https://www.sec.gov/Archives/edgar/data/1395064/0001395064-26-000355.txt>).
-- **IMRN** · Catalyst lead · 2026-12-10. [Original source](<https://www.sec.gov/Archives/edgar/data/1660046/0001213900-26-128523.txt>).
-- **ABVC BIOPHARMA, INC. (0001173313) (Filer)** · Ipo lead · 2026-12-10. [Original source](<https://www.sec.gov/Archives/edgar/data/1173313/0001213900-26-128390.txt>).
-- **First Phosphate Corp. (0001490078) (Filer)** · Catalyst lead · 2026-12-10. [Original source](<https://www.sec.gov/Archives/edgar/data/1490078/0001185185-26-005946.txt>).
+**127** live filing decisions.
 
-## Operational errors
+| Outcome | Filings |
+|---|---:|
+| Fully qualified | 0 |
+| High-priority review | 0 |
+| Financial lead | 3 |
+| Missing evidence | 29 |
+| Failed profitable-growth screen | 95 |
+
+```mermaid
+pie showData
+    "Financial lead" : 3
+    "Missing evidence" : 29
+    "Failed profitable-growth screen" : 95
+```
+
+
+### Why filings stopped
+
+A filing can appear under several checks.
+
+| Check | Failed | Missing evidence |
+|---|---:|---:|
+| quarterly revenue growth | 75 | 38 |
+| prior quarterly growth | 46 | 53 |
+| operating income | 38 | 38 |
+| free cash flow | 22 | 42 |
+| quarterly revenue | 12 | 32 |
+| material risk review | 0 | 127 |
+| Trading 212 Invest availability | 0 | 127 |
+| EV / annual operating income | 0 | 125 |
+| EV / annual sales | 0 | 123 |
+| market cap USD | 5 | 116 |
+
+<details>
+<summary>Recent rejected filings</summary>
+
+- **SLTC** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/2088221/0002088221-26-000025.txt>)
+  Failed checks — quarterly revenue
+- **ODYY** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1626644/0001683168-26-009459.txt>)
+  Failed checks — quarterly revenue, operating income, share dilution
+- **WLTH** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1524566/0001628280-26-078648.txt>)
+  Failed checks — quarterly revenue growth, prior quarterly growth
+- **LEEN** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1230524/0001477932-26-007505.txt>)
+  Failed checks — quarterly revenue, operating income
+- **REBN** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1707910/0001213900-26-128751.txt>)
+  Failed checks — operating income, free cash flow
+- **DLTH** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1649744/0001193125-26-494134.txt>)
+  Failed checks — quarterly revenue growth, prior quarterly growth, operating income
+- **CULP** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/723603/0001193125-26-494042.txt>)
+  Failed checks — quarterly revenue growth, prior quarterly growth
+- **HOFT** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1077688/0001185185-26-005971.txt>)
+  Failed checks — quarterly revenue, quarterly revenue growth, prior quarterly growth
+- **JANL** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1133062/0001140361-26-047856.txt>)
+  Failed checks — free cash flow
+- **AXR** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/6207/0001104659-26-136570.txt>)
+  Failed checks — median daily dollar volume, quarterly revenue growth, prior quarterly growth, free cash flow
+
+</details>
+
+### Financial watchlist
+
+- **BUKS** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt>)
+  Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability
+- **P** · 2026-12-09 · [Original source](<https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt>)
+  Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability
+- **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
+  Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability
+
+## Early companies and commercial signals
+
+IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
+
+- **PLTM** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1690842/0001493152-26-056354.txt>)
+  patent
+- **SLGB** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1987189/0001213900-26-129001.txt>)
+- **KeySavings Bancorp, Inc. (0002168935) (Filer)** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2168935/0001104659-26-136591.txt>)
+- **CITYLIFE CREATOR Ltd (0002057930) (Filer)** · 2026-12-10 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2057930/0001683168-26-009399.txt>)
+  patent, Patent, patent
+- **ABVC BIOPHARMA, INC. (0001173313) (Filer)** · 2026-12-10 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1173313/0001213900-26-128390.txt>)
+  commercialization, commercialization, commercialization
+- **CPL Biopharma, Inc./NY (0002081284) (Filer)** · 2026-12-09 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2081284/0001493152-26-055860.txt>)
+
+- **Solid Power, Inc. (0001844862) (Filer)** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1844862/0001104659-26-136584.txt>)
+  commercialization, commercialization
+- **NCTY** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1296774/0001104659-26-136421.txt>)
+  patent, patent, patent
+- **newcleo plc (0002131813) (Filer)** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2131813/0000950103-26-019170.txt>)
+  commercialization
+- **IART** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/917520/0000917520-26-000081.txt>)
+  patent, patent
+- **TAKEDA PHARMACEUTICAL CO LTD (0001395064) (Filer)** · 2026-12-10 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1395064/0001395064-26-000355.txt>)
+  commercialization
+- **IMRN** · 2026-12-10 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1660046/0001213900-26-128523.txt>)
+  commercial launch, patent
+
+### Emerging growth, turnarounds and funded catalysts
+
+- **DELL** · 2026-12-08 · [Original source](<https://www.sec.gov/Archives/edgar/data/1571996/0001571996-26-000054.txt>)
+  TURNAROUND_REVIEW: drawdown + growth + nonnegative FCF; verify cause
+
+## US legislation, executive actions and contracts
+
+Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
+
+- **Providing an Order of Succession Within the Department of Justice** · 2026-12-14 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice>)
+- **Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne** · 2026-12-09 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john>)
+- **National Pearl Harbor Remembrance Day, 2026** · 2026-12-09 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026>)
+- **Granting Pardon to Joe Louis** · 2026-12-08 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis>)
+
+- **CSI AVIATION, INC** · 2026-11-01 · Federal award · [Original source](<https://www.usaspending.gov/award/CONT_AWD_70CDCR27FC0000001_7012_70CDCR24A00000001_7012>)
+- **SOUTHWEST VALLEY CONSTRUCTORS CO** · 2026-05-11 · Federal award · [Original source](<https://www.usaspending.gov/award/CONT_AWD_70B01C26F00000345_7014_70B01C26D00000007_7014>)
+- **BARNARD CONSTRUCTION COMPANY, INCORPORATED** · 2026-04-24 · Federal award · [Original source](<https://www.usaspending.gov/award/CONT_AWD_70B01C26F00000292_7014_70B01C26D00000006_7014>)
+- **SURATECH LLC** · 2026-03-31 · Federal award · [Original source](<https://www.usaspending.gov/award/CONT_AWD_89243126CSC000213_8900_-NONE-_-NONE->)
+
+## Has the screen added value?
+
+Historical filing coverage **100 of 2,053**.
+
+The replay still needs dated returns and a benchmark comparison before it can show whether the screen added value.
+[Historical coverage](state/history-coverage.json) · [Historical decisions](state/historical-decisions.json)
+
+## Source health
 
 - USAspending: top 100 only; more awards exist
 - 0001193125-26-488910: ValueError: response exceeds 40 MB safety cap
 - 0001493152-26-056435: ValueError: response exceeds 40 MB safety cap
 - 0000216228-26-000085: ValueError: response exceeds 40 MB safety cap
 
-[Full research ledger](state/live.json) · [Screening rules](rules.json)
+[Full research ledger](state/live.json)

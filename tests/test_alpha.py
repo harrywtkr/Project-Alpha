@@ -137,5 +137,47 @@ class TestPipelineRegressions(unittest.TestCase):
         self.assertEqual(result['qualified_priced'], 1)
 
 
+class TestDiscoveryHomepage(unittest.TestCase):
+    def test_bill_is_classified_as_a_lead_from_public_feed(self):
+        xml = """<rss><channel><item><guid>BILLS-119s13is</guid>
+        <title>S.&amp;nbsp;13 - Example Bill</title><pubDate>Fri, 11 Dec 2026 03:14:00 +0000</pubDate>
+        </item></channel></rss>"""
+        with patch('alpha.fetch', return_value=xml):
+            bill, = alpha.congressional_events()
+        self.assertEqual(bill['status'], 'BILL_LEAD_ONLY')
+        self.assertEqual(bill['name'], 'S. 13 - Example Bill')
+        self.assertEqual(bill['date'], '2026-12-11')
+
+    def test_financial_backlog_keeps_ipo_and_insider_slots(self):
+        filings = [dict(id=str(i), form='10-Q', date='2026-12-01') for i in range(100)]
+        filings.extend([dict(id='ipo', form='S-1', date='2026-12-14'),
+                        dict(id='disclosure', form='8-K', date='2026-12-03'),
+                        dict(id='insider', form='4', date='2026-12-11')])
+        batch = alpha.filing_queue(filings)[:10]
+        seen = {row['id'] for row in batch}
+        self.assertTrue({'ipo', 'disclosure', 'insider'}.issubset(seen))
+        self.assertLess(batch.index(filings[-3]), batch.index(filings[-2]))
+
+    def test_commercial_discovery_does_not_require_policy_signal(self):
+        signals = alpha.classify('The company announced its first commercial shipment.')
+        self.assertIn('commercial', signals)
+        self.assertNotIn('policy', signals)
+        self.assertEqual(alpha.screen(GOOD)['verdict'], 'QUALIFIED_RESEARCH')
+
+    def test_dashboard_keeps_growth_failure_and_independent_discovery_visible(self):
+        records = [
+            dict(id='A', date='2026-12-14', ticker='LOSS', status='REJECT_GROWTH',
+                 decision=alpha.screen({**GOOD, 'op_income': -1e6})),
+            dict(id='B', date='2026-12-14', ticker='START', status='IPO_LEAD'),
+        ]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(alpha, 'ROOT', Path(tmp)):
+            alpha.render(records, [], {'processed': 2, 'pending': 8, 'scanned_at': '2026-12-14T10:00:00Z'})
+            page = (Path(tmp) / 'DASHBOARD.md').read_text()
+        self.assertIn('Failed profitable-growth screen | 1', page)
+        self.assertIn('operating income', page)
+        self.assertIn('**START**', page)
+        self.assertIn('No fully qualified or high-priority candidates', page)
+
+
 if __name__ == '__main__':
     unittest.main()

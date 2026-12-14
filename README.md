@@ -1,5 +1,7 @@
 # Project Alpha | v3.0
 
+[Open the Project Alpha home screen](DASHBOARD.md) for the latest scan, screening outcomes, early-company leads and historical coverage.
+
 A free, cloud-hosted, evidence-first US equity discovery prototype. **Not a trading bot.** It has no broker credentials or order functions. Use only public information. It is built for manual research of small speculative investments, not your core savings. It is not an investment adviser, nor a validated predictor of returns.
 
 ## Quick start — one required account
@@ -28,12 +30,13 @@ A free, cloud-hosted, evidence-first US equity discovery prototype. **Not a trad
 | SEC 8-K/6-K | Filing text keyword search | Leads only, can miss documents/terms or hit boilerplate; no automatic proof |
 | S-1/F-1 | Filing discovery | Prospectus lead only; no guarantee of IPO, price or listing |
 | SEC Form 4 | Non-derivative code P acquired shares with positive price, $100k threshold | Private purchases may qualify; currency, owner, date and transaction context require checking |
+| GovInfo | Published House and Senate bills, once daily | A bill publication does not establish enactment, a company link or a likely return |
 | Federal Register | Presidential documents, rolling three days | Not all statements or legislation; not proof of company benefit |
 | USAspending | Top 100 contracts over $5m with recent start date, once/day | Not all awards, modifications, or immediate data; awarded amount != committed revenue; may have delayed defence reporting |
 | Market History | Optional free daily bars, up to 8 requests per scan, 31s spacing | No real-time feed, unadjusted data; verify splits, dividends, currency and liquidity |
 | Trading 212 | Public Invest instrument observation for shortlisted US stocks, exact ticker and company name, ISIN recorded | Account eligibility can differ. Missing or ambiguous listings require manual verification. No historical inference. |
 
-The scanner prioritises financial reports, IPO filings, then 8-K/6-K and Form 4. 45 events/run maximum; unprocessed items stay in a queue. A burst can create backlog. Feed and source errors appear in the dashboard; gaps older than seven days require historical/manual collection. A growing ledger may need pruning/archive. SEC responses are throttled to at most four per second from this process (official maximum 10/sec across all uses); retries do not bypass restrictions.
+The scanner reserves time for financial reports, company disclosures and Form 4 even during a backlog. IPOs are prioritised within company disclosures. Company-reported product and customer milestones appear in the early-company discovery list without requiring any political signal. 45 events/run maximum; unprocessed items stay in a queue. A burst can create backlog. Feed and source errors appear in the dashboard; gaps older than seven days require historical/manual collection. A growing ledger may need pruning/archive. SEC responses are throttled to at most four per second from this process (official maximum 10/sec across all uses); retries do not bypass restrictions.
 
 ## Frozen research rules
 

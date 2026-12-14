@@ -2,6 +2,8 @@
 """Project Alpha: evidence-first research scanner. No order endpoints, no paid APIs."""
 import argparse, csv, datetime as dt, hashlib, html, json, os, re, statistics, sys, time
 import math
+from collections import Counter
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode, quote, urlsplit
@@ -283,7 +285,7 @@ def screen(m,r=RULES):
 
 def classify(text):
     text=html.unescape(re.sub(r'<[^>]+>',' ',text)); text=re.sub(r'\s+',' ',text)
-    patterns={'contract':r'\b(?:awarded|entered into|signed)\b.{0,100}\b(?:contract|purchase order|agreement)\b', 'policy':r'\b(?:tariff|executive order|department of defense|department of war|federal funding|government contract|critical minerals)\b', 'risk':r'\b(?:substantial doubt|withdraw(?:s|n|ing)? (?:its |our )?guidance|material weakness|reverse stock split|going concern|at.the.market offering)\b', 'technology':r'\b(?:patent|commercial launch|commercialization|commercialisation|production ramp)\b'}
+    patterns={'contract':r'\b(?:awarded|entered into|signed)\b.{0,100}\b(?:contract|purchase order|agreement)\b', 'policy':r'\b(?:tariff|executive order|department of defense|department of war|federal funding|government contract|critical minerals)\b', 'risk':r'\b(?:substantial doubt|withdraw(?:s|n|ing)? (?:its |our )?guidance|material weakness|reverse stock split|going concern|at.the.market offering)\b', 'technology':r'\b(?:patent|commercial launch|commercialization|commercialisation|production ramp)\b', 'commercial':r'\b(?:paid pilot|first commercial (?:shipment|sale|delivery)|commercial launch|customer deployments?|first customer|product adoption|annual recurring revenue)\b'}
     return {k:[m.group(0) for m in list(re.finditer(p,text,re.I))[:3]] for k,p in patterns.items() if re.search(p,text,re.I)}
 
 def insider_purchase(text):
@@ -304,6 +306,22 @@ def policy_events(start,end):
     q=urlencode({'conditions[publication_date][gte]':start,'conditions[publication_date][lte]':end,'conditions[type][]':'PRESDOCU','per_page':100,'order':'newest'})
     obj=jget('https://www.federalregister.gov/api/v1/documents.json?'+q)
     return [dict(id='FR-'+r['document_number'],date=r['publication_date'],name=r['title'],url=r['html_url'],form='POLICY',status='POLICY_LEAD_ONLY') for r in obj.get('results',[])]
+
+def congressional_events():
+    feed = ET.fromstring(fetch('https://www.govinfo.gov/rss/bills.xml'))
+    channel = feed.find('channel')
+    if channel is None:
+        raise ValueError('GovInfo response is missing its RSS channel')
+    for item in channel.findall('item'):
+        package = item.findtext('guid', '')
+        title = ' '.join(html.unescape(item.findtext('title', '')).split())
+        published = item.findtext('pubDate')
+        if not re.fullmatch(r'BILLS-\d{1,3}[a-z]+\d+[a-z]+', package) or not title or not published:
+            continue
+        date = parsedate_to_datetime(published).date().isoformat()
+        yield dict(id=package, date=date, name=title, form='CONGRESS', status='BILL_LEAD_ONLY',
+                   url=f'https://www.govinfo.gov/app/details/{package}')
+
 
 def award_events(start,end):
     """New-start awards, not transaction modifications; amount is total award, not guaranteed revenue."""
@@ -347,49 +365,120 @@ def notify(text):
 
 def render(records, errors, stats):
     def clean(value):
-        return html.escape(str(value).replace('\n', ' ')[:220]).replace('|', '&#124;')
+        return html.escape(str(value).replace('\n', ' ')[:300]).replace('|', '&#124;')
 
-    def link(url):
+    def source_link(url):
         parsed = urlsplit(url or '')
         if parsed.scheme == 'https' and parsed.hostname and not any(char in url for char in '<>\r\n'):
             return f'[Original source](<{url}>)'
         return 'Source link unavailable'
 
+    def add_records(items, limit, kind=None, evidence=None):
+        if not items:
+            lines.extend(['No entries recorded.', ''])
+        for record in items[:limit]:
+            name = clean(record.get('ticker') or record.get('name'))
+            label = f' · {kind(record)}' if kind else ''
+            lines.append(f"- **{name}** · {iso_date(record['date'])}{label} · {source_link(record.get('url'))}")
+            detail = evidence(record) if evidence else ''
+            if detail:
+                lines.append(f'  {clean(detail)}')
+        lines.append('')
+
     latest = {record['id']: record for record in records}
-    ordered = sorted(latest.values(), key=lambda record: (iso_date(record['date']), record['id']), reverse=True)
-    counts = {}
-    for record in ordered:
-        status = record['status']
-        counts[status] = counts.get(status, 0) + 1
+    ordered = sorted(latest.values(), key=lambda r: (iso_date(r['date']), r['id']), reverse=True)
+    decisions = [record for record in ordered if record.get('decision')]
+    counts = Counter(record['status'] for record in decisions)
+    outcomes = (
+        ('QUALIFIED_RESEARCH', 'Fully qualified'),
+        ('HIGH_PRIORITY_REVIEW', 'High-priority review'),
+        ('FINANCIAL_LEAD', 'Financial lead'),
+        ('REVIEW_MISSING', 'Missing evidence'),
+        ('REJECT_GROWTH', 'Failed profitable-growth screen'),
+    )
+    alerts = [record for record in ordered if record['status'] in ('QUALIFIED_RESEARCH', 'HIGH_PRIORITY_REVIEW')]
     lines = [
-        '# Project Alpha research', '',
-        f"Last scan {dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}", '',
-        f"Processed this scan **{stats['processed']}** · Pending **{stats['pending']}** · Source errors **{len(errors)}**", '',
-        f"Qualified research **{counts.get('QUALIFIED_RESEARCH', 0)}** · High-priority reviews **{counts.get('HIGH_PRIORITY_REVIEW', 0)}**", '',
-        '## Research candidates', '',
+        '# Project Alpha', '',
+        '[Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)', '',
+        f"Last scan recorded **{stats.get('scanned_at') or 'Unknown'}**", '',
+        f"**{stats['processed']:,}** processed this scan · **{stats['pending']:,}** queued · **{len(errors):,}** source issues", '',
+        '## Ready to investigate', '',
     ]
-    candidates = {'QUALIFIED_RESEARCH', 'HIGH_PRIORITY_REVIEW', 'FINANCIAL_LEAD'}
-    shortlist = [record for record in ordered if record['status'] in candidates]
-    if not shortlist:
-        lines.extend(['No qualifying research or financial leads in the ledger.', ''])
-    for record in shortlist[:12]:
-        title = clean(record.get('ticker') or record.get('name'))
-        decision = record.get('decision', {})
-        status = clean(record['status'].replace('_', ' ').capitalize())
-        missing = ', '.join(decision.get('missing', []))
-        lines.append(f"- **{title}** · {status} · {iso_date(record['date'])}. {link(record.get('url'))}.")
-        if missing:
-            lines.append(f'  Missing evidence — {clean(missing)}.')
-    discoveries = {'POLICY_LEAD_ONLY', 'AWARD_LEAD_ONLY', 'IPO_LEAD', 'CATALYST_LEAD', 'INSIDER_PURCHASE_LEAD'}
-    lines.extend(['', '## Recent discoveries', ''])
-    for record in [item for item in ordered if item['status'] in discoveries][:20]:
-        status = clean(record['status'].replace('_', ' ').capitalize())
-        title = clean(record.get('ticker') or record.get('name'))
-        lines.append(f"- **{title}** · {status} · {iso_date(record['date'])}. {link(record.get('url'))}.")
-    lines.extend(['', '## Operational errors', ''])
-    lines.extend(['- ' + clean(error) for error in errors[:30]] or ['None reported.'])
-    lines.extend(['', '[Full research ledger](state/live.json) · [Screening rules](rules.json)'])
+    if alerts:
+        add_records(alerts, 8, lambda r: dict(outcomes)[r['status']],
+                    lambda r: ', '.join(r['decision'].get('missing', ())))
+    else:
+        lines.extend(['No fully qualified or high-priority candidates in the live ledger.', ''])
+
+    lines.extend(['## Screening outcomes', '', f'**{len(decisions):,}** live filing decisions.', '',
+                  '| Outcome | Filings |', '|---|---:|'])
+    lines.extend(f'| {label} | {counts[status]:,} |' for status, label in outcomes)
+    if decisions:
+        lines.extend(['', '```mermaid', 'pie showData'])
+        lines.extend(f'    "{label}" : {counts[status]}' for status, label in outcomes if counts[status])
+        lines.extend(['```', ''])
+
+    failures = Counter(reason for r in decisions for reason in r['decision'].get('failed', ()))
+    gaps = Counter(reason for r in decisions for reason in r['decision'].get('missing', ()))
+    lines.extend(['', '### Why filings stopped', '', 'A filing can appear under several checks.', '',
+                  '| Check | Failed | Missing evidence |', '|---|---:|---:|'])
+    top_checks = dict.fromkeys(check for ranking in (failures, gaps) for check, _ in ranking.most_common(5))
+    for check in top_checks:
+        lines.append(f'| {clean(check)} | {failures[check]:,} | {gaps[check]:,} |')
+    rejected = [r for r in decisions if r['status'] == 'REJECT_GROWTH']
+    lines.extend(['', '<details>', '<summary>Recent rejected filings</summary>', ''])
+    add_records(rejected, 10, evidence=lambda r: 'Failed checks — ' + ', '.join(r['decision']['failed']))
+    lines.extend(['</details>', '', '### Financial watchlist', ''])
+    add_records([r for r in decisions if r['status'] == 'FINANCIAL_LEAD'], 8,
+                evidence=lambda r: 'Missing evidence — ' + ', '.join(r['decision']['missing']))
+
+    lines.extend(['## Early companies and commercial signals', '',
+                  'IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.', ''])
+    def discovery_type(record):
+        return 'IPO filing' if record['status'] == 'IPO_LEAD' else 'Company-reported milestone'
+
+    def discovery_evidence(record):
+        signals = record.get('signals', {})
+        return ', '.join(signals.get('commercial', []) + signals.get('technology', []))
+
+    ipo = [r for r in ordered if r['status'] == 'IPO_LEAD']
+    commercial = [r for r in ordered if r['status'] == 'CATALYST_LEAD' and discovery_evidence(r)]
+    add_records(ipo, 6, discovery_type, discovery_evidence)
+    add_records(commercial, 6, discovery_type, discovery_evidence)
+    alternatives = [r for r in decisions if r['decision'].get('alternative_routes')]
+    if alternatives:
+        lines.extend(['### Emerging growth, turnarounds and funded catalysts', ''])
+        add_records(alternatives, 8, evidence=lambda r: ', '.join(r['decision']['alternative_routes']))
+
+    lines.extend(['## US legislation, executive actions and contracts', '',
+                  'Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.', ''])
+    for status, title in (('BILL_LEAD_ONLY', 'Congressional bill'),
+                          ('POLICY_LEAD_ONLY', 'Executive publication'), ('AWARD_LEAD_ONLY', 'Federal award')):
+        items = [r for r in ordered if r['status'] == status]
+        if items:
+            add_records(items, 4, lambda r: title)
+
+    coverage = load(STATE / 'history-coverage.json', {})
+    lines.extend(['## Has the screen added value?', ''])
+    if coverage:
+        lines.extend([f"Historical filing coverage **{len(coverage.get('processed', ())):,} of {len(coverage.get('events', {})):,}**.", ''])
+    lines.extend(['The replay still needs dated returns and a benchmark comparison before it can show whether the screen added value.',
+                  '[Historical coverage](state/history-coverage.json) · [Historical decisions](state/historical-decisions.json)', '',
+                  '## Source health', ''])
+    lines.extend(['- ' + clean(error) for error in errors[:20]] or ['No issues reported in the last recorded scan.'])
+    lines.extend(['', '[Full research ledger](state/live.json)'])
     (ROOT / 'DASHBOARD.md').write_text('\n'.join(lines) + '\n')
+
+
+def filing_queue(pending):
+    """Reserve room for company disclosures and insider filings during a financial backlog."""
+    groups = (('10-Q', '10-K'), ('S-1', 'F-1', '8-K', '6-K'), ('4',))
+    ranked = []
+    for forms, weight in zip(groups, (3, 1, 1)):
+        events = sorted((e for e in pending if e['form'] in forms),
+                        key=lambda e: (e['form'] not in ('S-1', 'F-1'), e['date'], e['id']))
+        ranked.extend((offset / weight, -weight, event['id'], event) for offset, event in enumerate(events))
+    return [entry[-1] for entry in sorted(ranked, key=lambda entry: entry[:3])]
 
 
 def run(args):
@@ -425,6 +514,15 @@ def run(args):
             state['last_award_scan']=today
             if truncated:errors.append('USAspending: top 100 only; more awards exist')
         except Exception as e:errors.append('USAspending: '+type(e).__name__)
+    if state.get('last_congress_scan') != today:
+        try:
+            for e in congressional_events():
+                if e['id'] not in state['done']:
+                    state['records'].append(e)
+                    state['done'][e['id']] = today
+            state['last_congress_scan'] = today
+        except (OSError, ValueError, ET.ParseError) as error:
+            errors.append(f'GovInfo congressional bills: {type(error).__name__}')
     # Reprocess a prior filing when a reviewer supplies new evidence. Never erase the old record.
     reviews=load(ROOT/'reviews.json',{})
     for a in list(state['records']):
@@ -433,12 +531,10 @@ def run(args):
         if state.setdefault('review_versions',{}).get(a['id'])==revision:continue
         state['pending'][a['id']]={k:a[k] for k in ('id','cik','name','form','date','path','url')};state['review_versions'][a['id']]=revision
     prices=ai=processed=0; new=[]; cache={}; listing_cache={}
-    priority={'10-Q':0,'10-K':0,'S-1':1,'F-1':1,'8-K':2,'6-K':2,'4':3}
-    # oldest-first within priority; older entries never silently disappear from pending.
     # Older ledgers include compact date strings from EDGAR's pipe-delimited indexes.
     for event in state['pending'].values():
         event['date'] = iso_date(event['date'])
-    queue=sorted(state['pending'].values(),key=lambda e:(priority[e['form']],e['date'],e['id']))
+    queue=filing_queue(state['pending'].values())
     for e in queue[:RULES['max_events_per_run']]:
         try:
             a=dict(e); syms=mapping.get(e['cik'],[]); a['ticker']=syms[0] if len(syms)==1 else None
@@ -486,7 +582,7 @@ def run(args):
                     try:ai+=1;a['ai_review']=optional_ai(a)
                     except Exception:errors.append(f'AI review {a["ticker"]}: unavailable')
             elif e['form'] in ('8-K','6-K','S-1','F-1'):
-                a['signals']=classify(fetch(e['url'])[:1500000]); a['status']='IPO_LEAD' if e['form'] in ('S-1','F-1') else ('CATALYST_LEAD' if a['signals'].get('contract') or a['signals'].get('policy') or a['signals'].get('technology') else 'NO_TRIGGER')
+                a['signals']=classify(fetch(e['url'])[:1500000]); a['status']='IPO_LEAD' if e['form'] in ('S-1','F-1') else ('CATALYST_LEAD' if a['signals'].get('contract') or a['signals'].get('policy') or a['signals'].get('technology') or a['signals'].get('commercial') else 'NO_TRIGGER')
             elif e['form']=='4':
                 info=insider_purchase(fetch(e['url']));a['insider']=info
                 a['status']='INSIDER_PURCHASE_LEAD' if info and info['purchase_value_usd_unverified_currency']>=100000 else 'INSIDER_FILING_UNVERIFIED' if info is None else 'NO_MATERIAL_PURCHASE'
@@ -498,7 +594,11 @@ def run(args):
             if isinstance(ex,HTTPError) and ex.code==404:
                 state['records'].append({**e,'status':'SOURCE_NOT_AVAILABLE'});state['done'][e['id']]=today;state['pending'].pop(e['id'])
     # Keep public SEC-derived evidence; no raw third-party price series or private account data.
-    save(STATE/'live.json',state); stats={'processed':processed,'pending':len(state['pending'])}; render(state['records'],errors,stats)
+    stats = {'processed': processed, 'pending': len(state['pending']),
+             'scanned_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
+    state['last_scan'] = {**stats, 'errors': errors}
+    save(STATE/'live.json', state)
+    render(state['records'], errors, stats)
     qualified=[a for a in new if a['status']=='QUALIFIED_RESEARCH']
     alerts=[a for a in new if a['status'] in ('QUALIFIED_RESEARCH','HIGH_PRIORITY_REVIEW')]
     message='\n\n'.join(f"{a['status']} | {a['ticker']}\nMissing: {', '.join(a['decision']['missing']) or 'none'}\n{a['url']}" for a in alerts[:10])
