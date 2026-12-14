@@ -2848,5 +2848,2839 @@
     "source": "https://www.sec.gov/Archives/edgar/data/2123613/0001193125-26-456903.txt",
     "ticker": "KARD",
     "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-456915",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "prior quarterly growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1843973/0001193125-26-456915.txt",
+    "ticker": "CIK1843973",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-456919",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1783328/0001193125-26-456919.txt",
+    "ticker": "TCRX",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-456948",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1400118/0001193125-26-456948.txt",
+    "ticker": "SGMT",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-456949",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "prior quarterly growth",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue growth",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "cash runway"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1806310/0001193125-26-456949.txt",
+    "ticker": "TSHA",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-456950",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "operating income"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "free cash flow"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1937987/0001193125-26-456950.txt",
+    "ticker": "CIK1937987",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-456953",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2071288/0001193125-26-456953.txt",
+    "ticker": "LMRI",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-457043",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1994702/0001193125-26-457043.txt",
+    "ticker": "KYTX",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-457054",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2035832/0001193125-26-457054.txt",
+    "ticker": "AKTS",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-457071",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1540171/0001193125-26-457071.txt",
+    "ticker": "AVLN",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-457101",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "prior quarterly growth",
+      "operating income"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1502292/0001193125-26-457101.txt",
+    "ticker": "CIK1502292",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-457280",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1840229/0001193125-26-457280.txt",
+    "ticker": "INKT",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-457352",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1986395/0001193125-26-457352.txt",
+    "ticker": "CIK1986395",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-457379",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2033382/0001193125-26-457379.txt",
+    "ticker": "CIK2033382",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-457655",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1965934/0001193125-26-457655.txt",
+    "ticker": "CIK1965934",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-457735",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "operating income",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1711929/0001193125-26-457735.txt",
+    "ticker": "CIK1711929",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-457738",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1953520/0001193125-26-457738.txt",
+    "ticker": "CIK1953520",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458130",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2044820/0001193125-26-458130.txt",
+    "ticker": "CIK2044820",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458165",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1786835/0001193125-26-458165.txt",
+    "ticker": "CIK1786835",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458196",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2026738/0001193125-26-458196.txt",
+    "ticker": "CIK2026738",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458200",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1052354/0001193125-26-458200.txt",
+    "ticker": "MADL",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458223",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1641601/0001193125-26-458223.txt",
+    "ticker": "RVRF",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458250",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "cash runway",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "operating income"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2104882/0001193125-26-458250.txt",
+    "ticker": "EROK",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458289",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1761918/0001193125-26-458289.txt",
+    "ticker": "ERAS",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458296",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1779372/0001193125-26-458296.txt",
+    "ticker": "BEAT",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458298",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1308208/0001193125-26-458298.txt",
+    "ticker": "ULH",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458299",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1726548/0001193125-26-458299.txt",
+    "ticker": "CIK1726548",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458317",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1895582/0001193125-26-458317.txt",
+    "ticker": "CIK1895582",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458318",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1572616/0001193125-26-458318.txt",
+    "ticker": "GUTS",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458319",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1314102/0001193125-26-458319.txt",
+    "ticker": "EYPT",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458320",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1281895/0001193125-26-458320.txt",
+    "ticker": "RCKT",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458326",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2080216/0001193125-26-458326.txt",
+    "ticker": "CIK2080216",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458330",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1497253/0001193125-26-458330.txt",
+    "ticker": "VIVS",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458353",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway",
+      "operating income"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1887944/0001193125-26-458353.txt",
+    "ticker": "SHIM",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458365",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1976336/0001193125-26-458365.txt",
+    "ticker": "CIK1976336",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458380",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1841387/0001193125-26-458380.txt",
+    "ticker": "CADL",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458381",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1128928/0001193125-26-458381.txt",
+    "ticker": "FLO",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458385",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "prior quarterly growth",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2044725/0001193125-26-458385.txt",
+    "ticker": "EVMN",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458388",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1657677/0001193125-26-458388.txt",
+    "ticker": "PBLS",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458389",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1633858/0001193125-26-458389.txt",
+    "ticker": "CIK1633858",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458395",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2051380/0001193125-26-458395.txt",
+    "ticker": "CIK2051380",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458399",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1468748/0001193125-26-458399.txt",
+    "ticker": "KOD",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458401",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2065397/0001193125-26-458401.txt",
+    "ticker": "CIK2065397",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458404",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2028686/0001193125-26-458404.txt",
+    "ticker": "CIK2028686",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458412",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "operating income",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1469443/0001193125-26-458412.txt",
+    "ticker": "RKDA",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458414",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2130606/0001193125-26-458414.txt",
+    "ticker": "OBX",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458418",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1983514/0001193125-26-458418.txt",
+    "ticker": "CIK1983514",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458439",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "free cash flow",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/886206/0001193125-26-458439.txt",
+    "ticker": "FC",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458441",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "prior quarterly growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1426800/0001193125-26-458441.txt",
+    "ticker": "ASMB",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458442",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway",
+      "operating income",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/88000/0001193125-26-458442.txt",
+    "ticker": "HKHC",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458443",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1746466/0001193125-26-458443.txt",
+    "ticker": "EQ",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458444",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "prior quarterly growth",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "cash runway"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1802369/0001193125-26-458444.txt",
+    "ticker": "ADRX",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458448",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1850270/0001193125-26-458448.txt",
+    "ticker": "PROK",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458450",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1721484/0001193125-26-458450.txt",
+    "ticker": "LGVN",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458453",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1680581/0001193125-26-458453.txt",
+    "ticker": "FULC",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458458",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1993402/0001193125-26-458458.txt",
+    "ticker": "CIK1993402",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458471",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2093101/0001193125-26-458471.txt",
+    "ticker": "RNA",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458474",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1851961/0001193125-26-458474.txt",
+    "ticker": "CIK1851961",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458476",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2088082/0001193125-26-458476.txt",
+    "ticker": "ETRA",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458477",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1650648/0001193125-26-458477.txt",
+    "ticker": "FDMT",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458485",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1213037/0001193125-26-458485.txt",
+    "ticker": "CRDF",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458487",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/876343/0001193125-26-458487.txt",
+    "ticker": "LCTX",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458488",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1351636/0001193125-26-458488.txt",
+    "ticker": "CIK1351636",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458490",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "operating income"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1615219/0001193125-26-458490.txt",
+    "ticker": "DCOY",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458494",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "prior quarterly growth",
+      "cash runway",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "operating income",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1370053/0001193125-26-458494.txt",
+    "ticker": "ANAB",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458499",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1772918/0001193125-26-458499.txt",
+    "ticker": "CIK1772918",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458503",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "cash runway"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1853921/0001193125-26-458503.txt",
+    "ticker": "SCTX",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458515",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1643154/0001193125-26-458515.txt",
+    "ticker": "ITHUF",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458517",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1646188/0001193125-26-458517.txt",
+    "ticker": "ONDS",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458521",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2033362/0001193125-26-458521.txt",
+    "ticker": "CIK2033362",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458561",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1839970/0001193125-26-458561.txt",
+    "ticker": "BLSM",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458562",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "prior quarterly growth",
+      "cash runway",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1226616/0001193125-26-458562.txt",
+    "ticker": "MNOV",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458563",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1658678/0001193125-26-458563.txt",
+    "ticker": "BSEM",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458564",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1404281/0001193125-26-458564.txt",
+    "ticker": "ELDN",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458565",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1891856/0001193125-26-458565.txt",
+    "ticker": "GENK",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458566",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "prior quarterly growth",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/796534/0001193125-26-458566.txt",
+    "ticker": "NKSH",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458581",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1899017/0001193125-26-458581.txt",
+    "ticker": "CIK1899017",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458593",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "operating income"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1701108/0001193125-26-458593.txt",
+    "ticker": "SPRO",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458607",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1841514/0001193125-26-458607.txt",
+    "ticker": "CIK1841514",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458636",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1905824/0001193125-26-458636.txt",
+    "ticker": "CIK1905824",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458642",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1890107/0001193125-26-458642.txt",
+    "ticker": "CIK1890107",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458644",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1965052/0001193125-26-458644.txt",
+    "ticker": "CIK1965052",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458658",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "operating income"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway",
+      "free cash flow",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1873529/0001193125-26-458658.txt",
+    "ticker": "KLC",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458672",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2086438/0001193125-26-458672.txt",
+    "ticker": "CIK2086438",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458680",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "operating income"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1382101/0001193125-26-458680.txt",
+    "ticker": "STRO",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458698",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "prior quarterly growth"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "operating income"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2110029/0001193125-26-458698.txt",
+    "ticker": "EROC",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458706",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2058758/0001193125-26-458706.txt",
+    "ticker": "AVBC",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458720",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2131350/0001193125-26-458720.txt",
+    "ticker": "CIK2131350",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001193125-26-458730",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "share dilution"
+    ],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/1987221/0001193125-26-458730.txt",
+    "ticker": "CIK1987221",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001193125-26-458750",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1568385/0001193125-26-458750.txt",
+    "ticker": "BMTM",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001199835-26-000395",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "operating income"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "cash runway",
+      "free cash flow",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/838875/0001199835-26-000395.txt",
+    "ticker": "CIK838875",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001200375-26-000026",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "quarterly revenue growth"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1200375/0001200375-26-000026.txt",
+    "ticker": "CDXS",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001210708-26-000106",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue growth",
+      "operating income"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "quarterly revenue",
+      "prior quarterly growth",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1210708/0001210708-26-000106.txt",
+    "ticker": "CIK1210708",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001213900-26-118149",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2030663/0001213900-26-118149.txt",
+    "ticker": "CIK2030663",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001213900-26-118184",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2105838/0001213900-26-118184.txt",
+    "ticker": "CIK2105838",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001213900-26-118205",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2083689/0001213900-26-118205.txt",
+    "ticker": "CIK2083689",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001213900-26-118208",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2129056/0001213900-26-118208.txt",
+    "ticker": "CIK2129056",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001213900-26-118209",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2076427/0001213900-26-118209.txt",
+    "ticker": "CIK2076427",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001213900-26-118215",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "operating income"
+    ],
+    "missing": [
+      "market cap USD",
+      "median daily dollar volume",
+      "cash runway",
+      "free cash flow",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "prior quarterly growth",
+      "share dilution"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1840317/0001213900-26-118215.txt",
+    "ticker": "CIK1840317",
+    "verdict": "REJECT_GROWTH"
+  },
+  {
+    "accession": "0001213900-26-118221",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2097986/0001213900-26-118221.txt",
+    "ticker": "CIK2097986",
+    "verdict": "REVIEW_MISSING"
+  },
+  {
+    "accession": "0001213900-26-118231",
+    "alternative_routes": [],
+    "date": "2026-11-12",
+    "failed": [],
+    "missing": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [],
+    "source": "https://www.sec.gov/Archives/edgar/data/2041047/0001213900-26-118231.txt",
+    "ticker": "CIK2041047",
+    "verdict": "REVIEW_MISSING"
   }
 ]
