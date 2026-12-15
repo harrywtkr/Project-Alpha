@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-14T15:12:29+00:00**
+Last scan recorded **2026-12-15T06:00:39+00:00**
 
-**42** processed this scan · **5,312** queued · **3** source issues
+**42** processed this scan · **6,185** queued · **5** source issues
 
 ## Ready to investigate
 
@@ -12,21 +12,21 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**130** live filing decisions.
+**147** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
 | Financial lead | 3 |
-| Missing evidence | 29 |
-| Failed profitable-growth screen | 98 |
+| Missing evidence | 32 |
+| Failed profitable-growth screen | 112 |
 
 ```mermaid
 pie showData
     "Financial lead" : 3
-    "Missing evidence" : 29
-    "Failed profitable-growth screen" : 98
+    "Missing evidence" : 32
+    "Failed profitable-growth screen" : 112
 ```
 
 
@@ -36,40 +36,40 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 76 | 40 |
-| prior quarterly growth | 47 | 55 |
-| operating income | 39 | 39 |
-| free cash flow | 22 | 44 |
-| quarterly revenue | 13 | 33 |
-| material risk review | 0 | 130 |
-| Trading 212 Invest availability | 0 | 130 |
-| EV / annual operating income | 0 | 128 |
-| EV / annual sales | 0 | 126 |
-| market cap USD | 5 | 119 |
+| quarterly revenue growth | 84 | 45 |
+| prior quarterly growth | 50 | 67 |
+| operating income | 46 | 45 |
+| free cash flow | 25 | 54 |
+| quarterly revenue | 20 | 37 |
+| material risk review | 0 | 147 |
+| Trading 212 Invest availability | 0 | 147 |
+| EV / annual operating income | 0 | 145 |
+| EV / annual sales | 0 | 143 |
+| market cap USD | 5 | 135 |
 
 <details>
 <summary>Recent rejected filings</summary>
 
+- **VNYR** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/2074652/0002074652-26-000022.txt>)
+  Failed checks — quarterly revenue, share dilution
+- **CIIT** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1557798/0001683168-26-009511.txt>)
+  Failed checks — quarterly revenue, quarterly revenue growth, operating income
+- **VNOV** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1699709/0001683168-26-009510.txt>)
+  Failed checks — quarterly revenue
+- **NPLY** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1978111/0001683168-26-009489.txt>)
+  Failed checks — quarterly revenue, operating income
+- **RICK** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/935419/0001628280-26-078905.txt>)
+  Failed checks — quarterly revenue growth, prior quarterly growth
+- **PLAY** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1525769/0001525769-26-000053.txt>)
+  Failed checks — quarterly revenue growth, prior quarterly growth, cash runway, operating income, free cash flow
+- **PURE** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1006028/0001493152-26-056669.txt>)
+  Failed checks — quarterly revenue, quarterly revenue growth, operating income, share dilution
 - **BIOM** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1091326/0001493152-26-056607.txt>)
   Failed checks — fresh reporting period, quarterly revenue, operating income
-- **IMMR** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1058811/0001193125-26-495327.txt>)
-  Failed checks — quarterly revenue growth, prior quarterly growth
-- **SLTC** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/2088221/0002088221-26-000025.txt>)
-  Failed checks — quarterly revenue
-- **ODYY** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1626644/0001683168-26-009459.txt>)
-  Failed checks — quarterly revenue, operating income, share dilution
-- **WLTH** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1524566/0001628280-26-078648.txt>)
-  Failed checks — quarterly revenue growth, prior quarterly growth
-- **USAU** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/27093/0001493152-26-056505.txt>)
-  Failed checks — share dilution
-- **LEEN** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1230524/0001477932-26-007505.txt>)
-  Failed checks — quarterly revenue, operating income
-- **REBN** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1707910/0001213900-26-128751.txt>)
-  Failed checks — operating income, free cash flow
-- **DLTH** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/1649744/0001193125-26-494134.txt>)
-  Failed checks — quarterly revenue growth, prior quarterly growth, operating income
-- **CULP** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/723603/0001193125-26-494042.txt>)
-  Failed checks — quarterly revenue growth, prior quarterly growth
+- **RFL** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1713863/0001213900-26-129343.txt>)
+  Failed checks — quarterly revenue, quarterly revenue growth, cash runway, operating income, free cash flow
+- **ZDGE** · 2026-12-14 · [Original source](<https://www.sec.gov/Archives/edgar/data/1667313/0001213900-26-129314.txt>)
+  Failed checks — quarterly revenue growth, operating income
 
 </details>
 
@@ -86,15 +86,17 @@ A filing can appear under several checks.
 
 IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
 
+- **Game Foundry Ai Inc (0002152849) (Filer)** · 2026-12-14 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2152849/0001520138-26-000577.txt>)
+  patent, patent, patent
+- **Energia Acquisition Corp (0002108275) (Filer)** · 2026-12-14 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2108275/0001477932-26-007542.txt>)
+- **BDRX** · 2026-12-14 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1643918/0001214659-26-015434.txt>)
+  commercialization, commercialization, Commercialization
+- **BDRX** · 2026-12-14 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1643918/0001214659-26-015433.txt>)
+  commercialization, commercialization
 - **PLTM** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1690842/0001493152-26-056354.txt>)
   patent
 - **Everli Global Holdings Inc. (0002016221) (Filer)** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2016221/0001213900-26-129058.txt>)
   patent, patent, patent
-- **ISPC** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1558569/0001213900-26-129030.txt>)
-- **SLGB** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1987189/0001213900-26-129001.txt>)
-- **KeySavings Bancorp, Inc. (0002168935) (Filer)** · 2026-12-11 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2168935/0001104659-26-136591.txt>)
-- **CITYLIFE CREATOR Ltd (0002057930) (Filer)** · 2026-12-10 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2057930/0001683168-26-009399.txt>)
-  patent, Patent, patent
 
 - **Solid Power, Inc. (0001844862) (Filer)** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1844862/0001104659-26-136584.txt>)
   commercialization, commercialization
@@ -118,10 +120,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
+- **H.R. 11270 (RDS) - Farm, Food, and National Security Act of 2026** · 2026-12-14 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr11270rds>)
+- **H.R. 2257 (IH) - Guard and Reservists Education Improvement Act** · 2026-12-14 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-115hr2257ih>)
+- **H.R. 2252 (IH) - Coastal Economies Protection Act** · 2026-12-14 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-115hr2252ih>)
 - **S. Res. 999 (ATS) - Designating the week of October 18 through 24, 2026, as &quot;National Chemistry Week&quot;.** · 2026-12-12 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres999ats>)
-- **S. Res. 998 (ATS) - Commending the Natchitoches Christmas Festival on the occasion of its 100th festival and recognizing a century of holiday tradition, community service, and cultural heritage in the State of Louisiana.** · 2026-12-12 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres998ats>)
-- **S. Res. 991 (ATS) - Recognizing 30 years of partnership between the State of Iowa and the Region of Cherkasy.** · 2026-12-12 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres991ats>)
-- **S. Res. 990 (ATS) - Designating December 6, 2026, as &quot;National Miners Day&quot;.** · 2026-12-12 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres990ats>)
 
 - **Providing an Order of Succession Within the Department of Justice** · 2026-12-14 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice>)
 - **Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne** · 2026-12-09 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john>)
@@ -135,15 +137,17 @@ Both chambers are included. A bill publication is a research lead. Verify its le
 
 ## Has the screen added value?
 
-Historical filing coverage **100 of 2,053**.
+Historical filing coverage **200 of 2,053**.
 
 The replay still needs dated returns and a benchmark comparison before it can show whether the screen added value.
 [Historical coverage](state/history-coverage.json) · [Historical decisions](state/historical-decisions.json)
 
 ## Source health
 
+- USAspending: top 100 only; more awards exist
 - 0001193125-26-488910: ValueError: response exceeds 40 MB safety cap
 - 0001493152-26-056435: ValueError: response exceeds 40 MB safety cap
+- Price VNOV: HTTP 404
 - 0000216228-26-000085: ValueError: response exceeds 40 MB safety cap
 
 [Full research ledger](state/live.json)
