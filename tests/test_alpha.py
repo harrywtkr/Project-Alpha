@@ -179,5 +179,26 @@ class TestDiscoveryHomepage(unittest.TestCase):
         self.assertIn('No fully qualified or high-priority candidates', page)
 
 
+class TestQueueRecovery(unittest.TestCase):
+    def test_old_and_recent_filings_get_slots_and_retries_wait(self):
+        import datetime as dt
+
+        now = dt.datetime(2026, 12, 15, tzinfo=dt.timezone.utc)
+        filings = [dict(id=str(day), form='10-Q', date=f'2026-12-{day:02d}') for day in range(1, 15)]
+        filings[0]['retry_after'] = '2026-12-16T00:00:00+00:00'
+        batch = alpha.filing_queue(filings, now)
+        self.assertEqual([e['id'] for e in batch[:4]], ['2', '3', '4', '14'])
+        self.assertEqual(len(batch), 13)
+        self.assertEqual(len({e['id'] for e in batch}), len(batch))
+
+    def test_disclosure_can_read_a_prefix_of_a_large_submission(self):
+        with patch('alpha.urlopen') as opener:
+            response = opener.return_value.__enter__.return_value
+            response.read.return_value = b'first commercial shipment'
+            self.assertEqual(alpha.fetch('https://example.invalid/filing', prefix_bytes=1024),
+                             'first commercial shipment')
+            response.read.assert_called_once_with(1024)
+
+
 if __name__ == '__main__':
     unittest.main()

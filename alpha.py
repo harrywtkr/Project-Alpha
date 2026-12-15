@@ -29,7 +29,7 @@ def sec_url(url):
     return parsed.scheme == 'https' and (host == 'sec.gov' or host.endswith('.sec.gov'))
 
 
-def fetch(url, payload=None, headers=None):
+def fetch(url, payload=None, headers=None, *, prefix_bytes=None):
     is_sec = sec_url(url)
     contact = os.environ.get('SEC_CONTACT', '') if is_sec else ''
     if is_sec and '@' not in contact:
@@ -50,8 +50,8 @@ def fetch(url, payload=None, headers=None):
             time.sleep(.25)
         try:
             with urlopen(request, timeout=20) as response:
-                raw = response.read(40_000_001)
-                if len(raw) > 40_000_000:
+                raw = response.read(prefix_bytes if prefix_bytes is not None else 40_000_001)
+                if prefix_bytes is None and len(raw) > 40_000_000:
                     raise ValueError('response exceeds 40 MB safety cap')
                 return raw.decode('utf-8', errors='replace')
         except HTTPError as error:
@@ -402,6 +402,7 @@ def render(records, errors, stats):
         '[Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)', '',
         f"Last scan recorded **{stats.get('scanned_at') or 'Unknown'}**", '',
         f"**{stats['processed']:,}** processed this scan · **{stats['pending']:,}** queued · **{len(errors):,}** source issues", '',
+        f"**{stats.get('deferred', 0):,}** queued filings waiting for a retry after a source failure.", '',
         '## Ready to investigate', '',
     ]
     if alerts:
@@ -470,18 +471,32 @@ def render(records, errors, stats):
     (ROOT / 'DASHBOARD.md').write_text('\n'.join(lines) + '\n')
 
 
-def filing_queue(pending):
+def filing_queue(pending, now=None):
     """Reserve room for company disclosures and insider filings during a financial backlog."""
+    if now is not None:
+        pending = [event for event in pending if event.get('retry_after', '') <= now.isoformat()]
     groups = (('10-Q', '10-K'), ('S-1', 'F-1', '8-K', '6-K'), ('4',))
     ranked = []
     for forms, weight in zip(groups, (3, 1, 1)):
         events = sorted((e for e in pending if e['form'] in forms),
                         key=lambda e: (e['form'] not in ('S-1', 'F-1'), e['date'], e['id']))
-        ranked.extend((offset / weight, -weight, event['id'], event) for offset, event in enumerate(events))
+        # Spend most slots on the backlog while preserving capacity for fresh filings.
+        recent = sorted(events, key=lambda e: (e['date'], e['id']), reverse=True)
+        interleaved = {}
+        oldest = iter(events)
+        newest = iter(recent)
+        while len(interleaved) < len(events):
+            for source in (oldest, oldest, oldest, newest):
+                event = next((item for item in source if item['id'] not in interleaved), None)
+                if event is not None:
+                    interleaved[event['id']] = event
+        ranked.extend((offset / weight, -weight, event['id'], event)
+                      for offset, event in enumerate(interleaved.values()))
     return [entry[-1] for entry in sorted(ranked, key=lambda entry: entry[:3])]
 
 
 def run(args):
+    deadline = time.monotonic() + 10 * 60
     state=load(STATE/'live.json',{'done':{},'pending':{},'records':[],'indexes':[]}); errors=[]; events=[]; today=TODAY(); now=dt.datetime.now(dt.timezone.utc)
     tickers=jget(SEC+'/files/company_tickers.json'); mapping={}; issuer_titles={}
     for row in tickers.values():
@@ -534,8 +549,11 @@ def run(args):
     # Older ledgers include compact date strings from EDGAR's pipe-delimited indexes.
     for event in state['pending'].values():
         event['date'] = iso_date(event['date'])
-    queue=filing_queue(state['pending'].values())
+    queue = filing_queue(state['pending'].values(), now)
+    deferred = len(state['pending']) - len(queue)
     for e in queue[:RULES['max_events_per_run']]:
+        if time.monotonic() >= deadline:
+            break
         try:
             a=dict(e); syms=mapping.get(e['cik'],[]); a['ticker']=syms[0] if len(syms)==1 else None
             if e['form'] in ('10-Q','10-K') and a['ticker']:
@@ -582,7 +600,7 @@ def run(args):
                     try:ai+=1;a['ai_review']=optional_ai(a)
                     except Exception:errors.append(f'AI review {a["ticker"]}: unavailable')
             elif e['form'] in ('8-K','6-K','S-1','F-1'):
-                a['signals']=classify(fetch(e['url'])[:1500000]); a['status']='IPO_LEAD' if e['form'] in ('S-1','F-1') else ('CATALYST_LEAD' if a['signals'].get('contract') or a['signals'].get('policy') or a['signals'].get('technology') or a['signals'].get('commercial') else 'NO_TRIGGER')
+                a['signals']=classify(fetch(e['url'], prefix_bytes=1_500_000)); a['status']='IPO_LEAD' if e['form'] in ('S-1','F-1') else ('CATALYST_LEAD' if a['signals'].get('contract') or a['signals'].get('policy') or a['signals'].get('technology') or a['signals'].get('commercial') else 'NO_TRIGGER')
             elif e['form']=='4':
                 info=insider_purchase(fetch(e['url']));a['insider']=info
                 a['status']='INSIDER_PURCHASE_LEAD' if info and info['purchase_value_usd_unverified_currency']>=100000 else 'INSIDER_FILING_UNVERIFIED' if info is None else 'NO_MATERIAL_PURCHASE'
@@ -593,8 +611,14 @@ def run(args):
             errors.append(f'{e["id"]}: {type(ex).__name__}: {str(ex)[:100]}')
             if isinstance(ex,HTTPError) and ex.code==404:
                 state['records'].append({**e,'status':'SOURCE_NOT_AVAILABLE'});state['done'][e['id']]=today;state['pending'].pop(e['id'])
+            else:
+                attempts = e.get('retry_attempts', 0) + 1
+                e['retry_attempts'] = attempts
+                retry_at = now + dt.timedelta(hours=min(168, 2 ** min(attempts - 1, 8)))
+                e['retry_after'] = retry_at.isoformat()
+                deferred += 1
     # Keep public SEC-derived evidence; no raw third-party price series or private account data.
-    stats = {'processed': processed, 'pending': len(state['pending']),
+    stats = {'processed': processed, 'pending': len(state['pending']), 'deferred': deferred,
              'scanned_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
     state['last_scan'] = {**stats, 'errors': errors}
     save(STATE/'live.json', state)

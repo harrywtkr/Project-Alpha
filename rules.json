@@ -14,7 +14,7 @@
   "turnaround_min_growth": 0.05,
   "turnaround_max_60d_return": -0.25,
   "catalyst_min_annual_revenue_ratio": 0.15,
-  "max_events_per_run": 45,
+  "max_events_per_run": 180,
   "max_price_requests_per_run": 8,
   "max_ai_per_run": 2,
   "price_delay_seconds": 31,
