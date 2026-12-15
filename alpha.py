@@ -187,7 +187,17 @@ def financials(facts,asof):
     op=pick(rs['op_income'],'quarter',end) if end else None
     ca=pick(rs['cash'],target=end) if end else None
     dc=pick(rs['debt_current'],target=end) if end else None; dl=pick(rs['debt_long'],target=end) if end else None
-    sh=pick(rs['shares']); shold=pick(rs['shares'],target=prior(sh['end'])) if sh else None
+    reporting_end = end or (latest_annual['end'] if latest_annual else None)
+    share_rows = [row for row in rs['shares']
+                  if row['val'] > 0 and days(row['end'], asof) <= 150
+                  and (reporting_end is None or row['end'] >= reporting_end)]
+    sh = pick(share_rows)
+    if sh:
+        comparable = [row['val'] for row in share_rows
+                      if row.get('accn') == sh.get('accn') and abs(days(row['end'], sh['end'])) <= 30]
+        if max(comparable) >= 2 * min(comparable):
+            sh = None
+    shold = pick(rs['shares'], target=prior(sh['end'])) if sh else None
     oc=pick(rs['ocf'],'annual'); cp=pick(rs['capex'],'annual'); annual=pick(rs['revenue'],'annual'); ai=pick(rs['op_income'],'annual')
     # Prefer latest YTD operating cash flow and capex if matched and >= 70 days, annual otherwise.
     def ytd(rows):
@@ -200,7 +210,7 @@ def financials(facts,asof):
     months=days(oc['start'],oc['end'])/30.4375 if aligned else None
     cash=value(ca); runway=(cash/(-fcf/months) if fcf<0 else 999) if fcf is not None and cash is not None else None
     return dict(revenue=value(q),growth=growth(value(q),value(old)),prior_growth=growth(value(prev),value(prevold)),op_income=value(op),cash=cash,
-      debt=(value(dc)+value(dl)) if dc and dl and dl['tag']!='LongTermDebt' else None,shares=value(sh),dilution=growth(value(sh),value(shold)),fcf=fcf,runway=runway,
+      debt=(value(dc)+value(dl)) if dc and dl and dl['tag']!='LongTermDebt' else None,shares=value(sh),share_count_date=sh['end'] if sh else None,dilution=growth(value(sh),value(shold)),fcf=fcf,runway=runway,
       annual_revenue=value(annual),annual_op_income=value(ai),period_end=end,period_age=days(end,asof) if end else None,
       evidence=[{k:r.get(k) for k in ('tag','start','end','filed','accn','val')} for r in (q,old,prev,prevold,op,ca,dc,dl,sh,shold,oc,cp,annual,ai) if r])
 
@@ -540,6 +550,13 @@ def run(args):
             errors.append(f'GovInfo congressional bills: {type(error).__name__}')
     # Reprocess a prior filing when a reviewer supplies new evidence. Never erase the old record.
     reviews=load(ROOT/'reviews.json',{})
+    price_enabled = RULES['price_enabled'] or os.getenv('ENABLE_PRICE') == 'true'
+    if price_enabled and not state.get('requeued_unpriced_leads_v1'):
+        for record in {r['id']: r for r in state['records']}.values():
+            if record['status'] == 'FINANCIAL_LEAD' and not record.get('metrics', {}).get('price_date'):
+                event = {k: record[k] for k in ('id', 'cik', 'name', 'form', 'date', 'path', 'url')}
+                state['pending'].setdefault(record['id'], event)
+        state['requeued_unpriced_leads_v1'] = True
     for a in list(state['records']):
         if a.get('form') not in ('10-Q','10-K') or a['id'] not in reviews:continue
         revision=hashlib.sha256(json.dumps(reviews[a['id']],sort_keys=True).encode()).hexdigest()
@@ -560,7 +577,7 @@ def run(args):
                 if e['cik'] not in cache:cache[e['cik']]=jget(f'{DATA}/api/xbrl/companyfacts/CIK{e["cik"]:010d}.json')
                 m=financials(cache[e['cik']],e['date']); m['risk_clear']=None;m['t212']=None
                 # Require explicit human review from a local file, never an AI assertion.
-                review=load(ROOT/'reviews.json',{}).get(e['id'],{}); m['risk_clear']=review.get('risk_clear') if review.get('risk_source') else None;m['t212']=review.get('t212') if review.get('t212_source') else None
+                review=reviews.get(e['id'],{}); m['risk_clear']=review.get('risk_clear') if review.get('risk_source') else None;m['t212']=review.get('t212') if review.get('t212_source') else None
                 if review.get('contract_source') and review.get('funded_contract_verified') is True and m.get('annual_revenue'):
                     m['contract_ratio']=ratio(review.get('funded_contract_usd'),m['annual_revenue']);m['funded_contract_verified']=True
                 if e['form']=='10-K':
@@ -569,7 +586,14 @@ def run(args):
                     if annual and m.get('period_end')!=annual[-1]['end']:
                         for k in ('revenue','growth','prior_growth','op_income','period_age'):m[k]=None
                 prelim=screen(m); hard=[x for x in prelim['failed'] if x not in ('Trading 212 Invest availability','material risk review')]
-                if (not hard or (m.get('growth') or 0)>=RULES['turnaround_min_growth']) and len(prelim['passed'])>=5 and (RULES['price_enabled'] or os.getenv('ENABLE_PRICE')=='true') and prices<RULES['max_price_requests_per_run']:
+                needs_price = (price_enabled and len(prelim['passed']) >= 5 and
+                               (not hard or (m.get('growth') or 0) >= RULES['turnaround_min_growth']))
+                if needs_price and prices >= RULES['max_price_requests_per_run'] and not hard:
+                    # An exhausted feed budget leaves viable candidates eligible next run.
+                    e['retry_after'] = (now + dt.timedelta(minutes=1)).isoformat()
+                    deferred += 1
+                    continue
+                if needs_price and prices < RULES['max_price_requests_per_run']:
                     try:
                         time.sleep(RULES['price_delay_seconds'])
                         prices+=1;m.update(price_data(a['ticker'],e['date'],dated=True))
@@ -643,6 +667,13 @@ def replay(args):
             raise ValueError(f"Future financial evidence for {row['ticker']} on {date}")
         if metrics.get('price_date') and iso_date(metrics['price_date']) >= date:
             raise ValueError(f"Price evidence must precede {date} for {row['ticker']}")
+        # Old snapshots can contain share counts from before the financial period.
+        share_dates = [fact['end'] for fact in metrics.get('evidence', ())
+                       if fact.get('tag') in TAGS['shares']]
+        share_date = metrics.get('share_count_date') or max(share_dates, default=None)
+        if share_date and metrics.get('period_end') and share_date < metrics['period_end']:
+            for key in ('shares', 'dilution', 'market_cap', 'ev_sales', 'ev_op'):
+                metrics[key] = None
         decision = dict(ticker=row['ticker'], date=date, source=row.get('source'), **screen(metrics))
         if row.get('accession'):
             decision['accession'] = row['accession']
@@ -721,8 +752,16 @@ def collect_history(args):
     coverage['outstanding_days'] = sorted(day.isoformat() for day in required_days
                                           if day.weekday() < 5 and day.isoformat() not in indexed_days)
     processed_ids = set(coverage['processed'])
-    remaining = sorted((e for k, e in coverage['events'].items() if k not in processed_ids),
-                       key=lambda e: (iso_date(e['date']), e['id']))
+    # Keep the full cohort, but spread each partial batch across filing days.
+    daily_count = Counter(iso_date(row['date']) for row in inputs)
+    ranked = []
+    for event in sorted(coverage['events'].values(), key=lambda e: (iso_date(e['date']), e['id'])):
+        if event['id'] in processed_ids:
+            continue
+        day = iso_date(event['date'])
+        ranked.append((daily_count[day], day, event['id'], event))
+        daily_count[day] += 1
+    remaining = [entry[-1] for entry in sorted(ranked, key=lambda entry: entry[:3])]
     for e in remaining[:args.limit]:
         e['date'] = iso_date(e['date'])
         try:

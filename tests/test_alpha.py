@@ -200,5 +200,36 @@ class TestQueueRecovery(unittest.TestCase):
             response.read.assert_called_once_with(1024)
 
 
+class TestShareCountDates(unittest.TestCase):
+    def test_pre_ipo_share_count_cannot_price_a_later_reporting_period(self):
+        revenue = {'start': '2026-07-01', 'end': '2026-09-30',
+                   'filed': '2026-11-12', 'form': '10-Q', 'val': 10000000}
+        old_share = {'end': '2026-03-31', 'filed': '2026-06-02', 'form': '10-Q', 'val': 100}
+        facts = {'facts': {'us-gaap': {
+            'Revenues': {'units': {'USD': [revenue]}},
+            'CommonStockSharesOutstanding': {'units': {'shares': [old_share]}},
+        }}}
+        result = alpha.financials(facts, '2026-11-12')
+        self.assertEqual(result['period_end'], '2026-09-30')
+        self.assertIsNone(result['shares'])
+
+    def test_replay_treats_legacy_stale_valuation_as_missing(self):
+        from types import SimpleNamespace
+
+        row = {'date': '2026-11-12', 'ticker': 'TEST',
+               'metrics': {**GOOD, 'market_cap': 2500, 'period_end': '2026-09-30',
+                           'evidence': [{'tag': 'CommonStockSharesOutstanding',
+                                         'filed': '2026-06-02', 'end': '2026-03-31', 'val': 100}]}}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp)
+            alpha.save(path / 'input.json', [row])
+            with contextlib.redirect_stdout(io.StringIO()):
+                alpha.replay(SimpleNamespace(inputs=path / 'input.json', outcomes=None,
+                                             output=path / 'decisions.json'))
+            decision, = alpha.load(path / 'decisions.json', [])
+        self.assertIn('market cap USD', decision['missing'])
+        self.assertNotIn('market cap USD', decision['failed'])
+
+
 if __name__ == '__main__':
     unittest.main()
