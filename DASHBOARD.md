@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-15T23:49:15+00:00**
+Last scan recorded **2026-12-15T23:51:26+00:00**
 
-**180** processed this scan · **6,098** queued · **3** source issues
+**180** processed this scan · **5,920** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -104,12 +104,12 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercialisation
 - **TRIB** · 2026-12-15 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/888721/0001554855-26-002498.txt>)
   commercialisation, commercialisation
+- **CVI** · 2026-12-15 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1376139/0001376139-26-000054.txt>)
+  Patent, Patent, Patent
 - **Solid Power, Inc. (0001844862) (Filer)** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1844862/0001104659-26-136584.txt>)
   commercialization, commercialization
 - **NCTY** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1296774/0001104659-26-136421.txt>)
   patent, patent, patent
-- **newcleo plc (0002131813) (Filer)** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2131813/0000950103-26-019170.txt>)
-  commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -144,8 +144,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-- Trading 212 OOMA: HTTPError
-- Price BUKS: HTTP 404
-- Trading 212 BUKS: HTTPError
+No issues reported in the last recorded scan.
 
 [Full research ledger](state/live.json)
