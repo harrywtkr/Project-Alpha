@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-15T23:51:26+00:00**
+Last scan recorded **2026-12-15T23:53:08+00:00**
 
-**180** processed this scan · **5,920** queued · **0** source issues
+**180** processed this scan · **5,741** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -106,10 +106,10 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercialisation, commercialisation
 - **CVI** · 2026-12-15 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1376139/0001376139-26-000054.txt>)
   Patent, Patent, Patent
-- **Solid Power, Inc. (0001844862) (Filer)** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1844862/0001104659-26-136584.txt>)
+- **BTQ** · 2026-12-15 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1821866/0001279569-26-001159.txt>)
+  commercialization, patent
+- **DEFSEC Technologies Inc. (0001889823) (Filer)** · 2026-12-15 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1889823/0001279569-26-001152.txt>)
   commercialization, commercialization
-- **NCTY** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1296774/0001104659-26-136421.txt>)
-  patent, patent, patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
