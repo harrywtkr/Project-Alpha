@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-15T23:42:00+00:00**
+Last scan recorded **2026-12-15T23:49:15+00:00**
 
-**180** processed this scan · **6,273** queued · **1** source issues
+**180** processed this scan · **6,098** queued · **3** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -20,15 +20,15 @@ No fully qualified or high-priority candidates in the live ledger.
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
-| Financial lead | 3 |
+| Financial lead | 2 |
 | Missing evidence | 37 |
-| Failed profitable-growth screen | 131 |
+| Failed profitable-growth screen | 132 |
 
 ```mermaid
 pie showData
-    "Financial lead" : 3
+    "Financial lead" : 2
     "Missing evidence" : 37
-    "Failed profitable-growth screen" : 131
+    "Failed profitable-growth screen" : 132
 ```
 
 
@@ -47,7 +47,7 @@ A filing can appear under several checks.
 | Trading 212 Invest availability | 0 | 171 |
 | EV / annual operating income | 0 | 169 |
 | EV / annual sales | 0 | 167 |
-| market cap USD | 5 | 157 |
+| market cap USD | 6 | 155 |
 
 <details>
 <summary>Recent rejected filings</summary>
@@ -79,10 +79,8 @@ A filing can appear under several checks.
 
 - **BUKS** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt>)
   Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability
-- **P** · 2026-12-09 · [Original source](<https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt>)
-  Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability
 - **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
-  Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability
+  Missing evidence — EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability
 
 ## Early companies and commercial signals
 
@@ -102,15 +100,15 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 - **SWRD** · 2026-12-15 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1795851/0001663577-26-000416.txt>)
   patent, patent
+- **AZN** · 2026-12-15 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/901832/0001654954-26-010534.txt>)
+  commercialisation
+- **TRIB** · 2026-12-15 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/888721/0001554855-26-002498.txt>)
+  commercialisation, commercialisation
 - **Solid Power, Inc. (0001844862) (Filer)** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1844862/0001104659-26-136584.txt>)
   commercialization, commercialization
 - **NCTY** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1296774/0001104659-26-136421.txt>)
   patent, patent, patent
 - **newcleo plc (0002131813) (Filer)** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2131813/0000950103-26-019170.txt>)
-  commercialization
-- **IART** · 2026-12-11 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/917520/0000917520-26-000081.txt>)
-  patent, patent
-- **TAKEDA PHARMACEUTICAL CO LTD (0001395064) (Filer)** · 2026-12-10 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1395064/0001395064-26-000355.txt>)
   commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
@@ -146,6 +144,8 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-- Price RSKIA: HTTP 404
+- Trading 212 OOMA: HTTPError
+- Price BUKS: HTTP 404
+- Trading 212 BUKS: HTTPError
 
 [Full research ledger](state/live.json)
