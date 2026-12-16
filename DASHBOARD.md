@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-16T22:01:58+00:00**
+Last scan recorded **2026-12-16T22:04:01+00:00**
 
-**179** processed this scan · **2,373** queued · **1** source issues
+**180** processed this scan · **2,204** queued · **0** source issues
 
 **1** queued filings waiting for a retry after a source failure.
 
@@ -143,6 +143,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-- 0001193125-26-499516: HTTPError: HTTP Error 502: Bad Gateway
+No issues reported in the last recorded scan.
 
 [Full research ledger](state/live.json)
