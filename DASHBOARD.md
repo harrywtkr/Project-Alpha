@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-16T21:57:54+00:00**
+Last scan recorded **2026-12-16T22:00:16+00:00**
 
-**180** processed this scan · **2,705** queued · **0** source issues
+**180** processed this scan · **2,536** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -14,20 +14,20 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**179** live filing decisions.
+**180** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
 | Financial lead | 2 |
-| Missing evidence | 39 |
+| Missing evidence | 40 |
 | Failed profitable-growth screen | 138 |
 
 ```mermaid
 pie showData
     "Financial lead" : 2
-    "Missing evidence" : 39
+    "Missing evidence" : 40
     "Failed profitable-growth screen" : 138
 ```
 
@@ -38,16 +38,16 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 92 | 64 |
-| operating income | 55 | 63 |
-| prior quarterly growth | 54 | 90 |
+| quarterly revenue growth | 92 | 65 |
+| operating income | 55 | 64 |
+| prior quarterly growth | 54 | 91 |
 | free cash flow | 31 | 73 |
-| quarterly revenue | 28 | 52 |
-| material risk review | 0 | 179 |
-| Trading 212 Invest availability | 0 | 179 |
-| EV / annual operating income | 1 | 176 |
-| EV / annual sales | 0 | 174 |
-| market cap USD | 7 | 162 |
+| quarterly revenue | 28 | 53 |
+| material risk review | 0 | 180 |
+| Trading 212 Invest availability | 0 | 180 |
+| EV / annual operating income | 1 | 177 |
+| EV / annual sales | 0 | 175 |
+| market cap USD | 7 | 163 |
 
 <details>
 <summary>Recent rejected filings</summary>
