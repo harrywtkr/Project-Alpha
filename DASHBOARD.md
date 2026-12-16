@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-16T22:06:13+00:00**
+Last scan recorded **2026-12-16T22:07:57+00:00**
 
-**180** processed this scan · **2,030** queued · **0** source issues
+**180** processed this scan · **1,857** queued · **0** source issues
 
 **1** queued filings waiting for a retry after a source failure.
 
@@ -107,8 +107,8 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercialization, commercialization, commercialization
 - **KRYS** · 2026-12-16 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1711279/0001711279-26-000076.txt>)
   commercialization
-- **GLOH** · 2026-12-16 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1114859/0001683168-26-009584.txt>)
-  Commercialization, patent, commercialization
+- **RPDL** · 2026-12-16 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1910975/0001683168-26-009588.txt>)
+  patent, patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
