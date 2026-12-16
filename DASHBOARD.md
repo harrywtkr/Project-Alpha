@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-16T00:00:24+00:00**
+Last scan recorded **2026-12-16T02:14:27+00:00**
 
-**180** processed this scan · **5,028** queued · **0** source issues
+**180** processed this scan · **4,895** queued · **1** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -120,10 +120,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **H.R. 11270 (RDS) - Farm, Food, and National Security Act of 2026** · 2026-12-14 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr11270rds>)
-- **H.R. 2257 (IH) - Guard and Reservists Education Improvement Act** · 2026-12-14 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-115hr2257ih>)
-- **H.R. 2252 (IH) - Coastal Economies Protection Act** · 2026-12-14 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-115hr2252ih>)
-- **S. Res. 999 (ATS) - Designating the week of October 18 through 24, 2026, as &quot;National Chemistry Week&quot;.** · 2026-12-12 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres999ats>)
+- **S. Res. 997 (IS) - Expressing support for the designation of November 20, 2026, through December 20, 2026, as &quot;National Survivors of Homicide Victims Awareness Month&quot;.** · 2026-12-15 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres997is>)
+- **S. Res. 994 (IS) - Expressing the sense of the Senate that the United States should support women and girls around the world whose work promotes a safer, more just, and more equal world through the International Women of Courage Award.** · 2026-12-15 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres994is>)
+- **S. Res. 992 (IS) - Restoring historical norms on cloture.** · 2026-12-15 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres992is>)
+- **S. 5892 (IS) - Dismantle Scam Compounds through Accountability and Mobilization against crime Syndicates Act** · 2026-12-15 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5892is>)
 
 - **Protecting Americans From Foreign Extremism** · 2026-12-15 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism>)
 - **Providing an Order of Succession Within the Department of Justice** · 2026-12-14 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice>)
@@ -144,6 +144,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- USAspending: top 100 only; more awards exist
 
 [Full research ledger](state/live.json)
