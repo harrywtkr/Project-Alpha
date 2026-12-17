@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-17T15:28:10+00:00**
+Last scan recorded **2026-12-17T19:57:15+00:00**
 
-**180** processed this scan · **45** queued · **0** source issues
+**114** processed this scan · **0** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -14,21 +14,21 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**182** live filing decisions.
+**186** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
 | Financial lead | 2 |
-| Missing evidence | 40 |
-| Failed profitable-growth screen | 140 |
+| Missing evidence | 43 |
+| Failed profitable-growth screen | 141 |
 
 ```mermaid
 pie showData
     "Financial lead" : 2
-    "Missing evidence" : 40
-    "Failed profitable-growth screen" : 140
+    "Missing evidence" : 43
+    "Failed profitable-growth screen" : 141
 ```
 
 
@@ -38,22 +38,24 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 93 | 66 |
-| prior quarterly growth | 55 | 92 |
-| operating income | 55 | 65 |
-| free cash flow | 32 | 73 |
-| quarterly revenue | 28 | 54 |
-| material risk review | 0 | 182 |
-| Trading 212 Invest availability | 0 | 182 |
-| EV / annual operating income | 1 | 179 |
-| EV / annual sales | 0 | 177 |
-| market cap USD | 7 | 165 |
+| quarterly revenue growth | 93 | 70 |
+| prior quarterly growth | 55 | 96 |
+| operating income | 55 | 69 |
+| free cash flow | 33 | 73 |
+| quarterly revenue | 28 | 58 |
+| material risk review | 0 | 186 |
+| Trading 212 Invest availability | 0 | 186 |
+| EV / annual operating income | 1 | 183 |
+| EV / annual sales | 0 | 181 |
+| market cap USD | 7 | 169 |
 
 <details>
 <summary>Recent rejected filings</summary>
 
 - **ACN** · 2026-12-17 · [Original source](<https://www.sec.gov/Archives/edgar/data/1467373/0001467373-26-000057.txt>)
   Failed checks — quarterly revenue growth, prior quarterly growth
+- **OCC** · 2026-12-17 · [Original source](<https://www.sec.gov/Archives/edgar/data/1000230/0001437749-26-040129.txt>)
+  Failed checks — cash runway, free cash flow
 - **NMTC** · 2026-12-17 · [Original source](<https://www.sec.gov/Archives/edgar/data/1500198/0001213900-26-130265.txt>)
   Failed checks — free cash flow
 - **NTCS** · 2026-12-16 · [Original source](<https://www.sec.gov/Archives/edgar/data/1933359/0001683168-26-009582.txt>)
@@ -70,8 +72,6 @@ A filing can appear under several checks.
   Failed checks — quarterly revenue, operating income
 - **AERA** · 2026-12-15 · [Original source](<https://www.sec.gov/Archives/edgar/data/1605331/0001663577-26-000414.txt>)
   Failed checks — share dilution
-- **HUCK** · 2026-12-15 · [Original source](<https://www.sec.gov/Archives/edgar/data/1505952/0001628280-26-079360.txt>)
-  Failed checks — quarterly revenue growth, prior quarterly growth, operating income, free cash flow
 
 </details>
 
@@ -86,6 +86,8 @@ A filing can appear under several checks.
 
 IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
 
+- **MNDR** · 2026-12-17 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1976695/0001493152-26-057175.txt>)
+  patent, patent
 - **ConsumerDirect, Inc (0001569744) (Filer)** · 2026-12-17 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1569744/0001493152-26-057132.txt>)
   patent, patent, commercialization
 - **POM** · 2026-12-17 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1877971/0001213900-26-130216.txt>)
@@ -94,21 +96,19 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercial launch, commercial launch, commercialization, patent, patent
 - **Rainier Acquisition Corp II (0002163655) (Filer)** · 2026-12-16 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2163655/0001104659-26-137717.txt>)
 - **AMERICAN REBEL HOLDINGS INC (0001648087) (Filer)** · 2026-12-15 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1648087/0001493152-26-056909.txt>)
-- **OBAI** · 2026-12-15 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1756064/0001493152-26-056865.txt>)
-  annual recurring revenue, annual recurring revenue, commercialization, commercialization, patent
 
 - **CLRO** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002442.txt>)
   patent, patent, patent
+- **BHST** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1723464/0001723464-26-000066.txt>)
+  commercialization, commercialization
 - **CITR** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/894556/0001683168-26-009601.txt>)
   patent
 - **MVIS** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/65770/0001493152-26-057156.txt>)
   commercialization
 - **ZOAR** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2078148/0001493152-26-057135.txt>)
   commercialization
-- **Avere Therapeutics, Inc. (0001661059) (Filer)** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1661059/0001193125-26-500385.txt>)
-  commercialization, commercialization, commercialization
-- **CLYM** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1768446/0001193125-26-500304.txt>)
-  patent, patent
+- **AITX** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1498148/0001493152-26-057106.txt>)
+  commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
 
