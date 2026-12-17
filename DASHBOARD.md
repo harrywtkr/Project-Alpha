@@ -2,11 +2,11 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-16T22:09:27+00:00**
+Last scan recorded **2026-12-17T02:18:48+00:00**
 
-**180** processed this scan · **1,684** queued · **0** source issues
+**180** processed this scan · **2,355** queued · **1** source issues
 
-**1** queued filings waiting for a retry after a source failure.
+**0** queued filings waiting for a retry after a source failure.
 
 ## Ready to investigate
 
@@ -107,8 +107,8 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercialization, commercialization, commercialization
 - **KRYS** · 2026-12-16 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1711279/0001711279-26-000076.txt>)
   commercialization
-- **RPDL** · 2026-12-16 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1910975/0001683168-26-009588.txt>)
-  patent, patent
+- **AUUD** · 2026-12-16 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1554818/0001683168-26-009590.txt>)
+  patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -119,10 +119,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **S. Res. 997 (IS) - Expressing support for the designation of November 20, 2026, through December 20, 2026, as &quot;National Survivors of Homicide Victims Awareness Month&quot;.** · 2026-12-15 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres997is>)
-- **S. Res. 994 (IS) - Expressing the sense of the Senate that the United States should support women and girls around the world whose work promotes a safer, more just, and more equal world through the International Women of Courage Award.** · 2026-12-15 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres994is>)
-- **S. Res. 992 (IS) - Restoring historical norms on cloture.** · 2026-12-15 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres992is>)
-- **S. 5892 (IS) - Dismantle Scam Compounds through Accountability and Mobilization against crime Syndicates Act** · 2026-12-15 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5892is>)
+- **S. Res. 996 (IS) - Condemning the persecution of Christians worldwide.** · 2026-12-16 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres996is>)
+- **S. Res. 993 (IS) - Amending the Standing Rules of the Senate to provide for special procedures relating to consideration of bipartisan bills.** · 2026-12-16 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres993is>)
+- **S. 5889 (IS) - Moratorium on AI Data Centers Act** · 2026-12-16 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5889is>)
+- **S. 4802 (ES) - Hurricane Hunter Aircraft Recapitalization Act** · 2026-12-16 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s4802es>)
 
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
 - **Establishing the National Compact To Defeat Violent Crime** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime>)
@@ -143,6 +143,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- USAspending: top 100 only; more awards exist
 
 [Full research ledger](state/live.json)
