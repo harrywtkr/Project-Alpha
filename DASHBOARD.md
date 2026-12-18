@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-18T08:54:32+00:00**
+Last scan recorded **2026-12-18T15:43:51+00:00**
 
-**38** processed this scan · **0** queued · **0** source issues
+**129** processed this scan · **0** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -14,20 +14,20 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**193** live filing decisions.
+**194** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
 | Financial lead | 2 |
-| Missing evidence | 47 |
+| Missing evidence | 48 |
 | Failed profitable-growth screen | 144 |
 
 ```mermaid
 pie showData
     "Financial lead" : 2
-    "Missing evidence" : 47
+    "Missing evidence" : 48
     "Failed profitable-growth screen" : 144
 ```
 
@@ -38,16 +38,16 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 94 | 76 |
-| operating income | 56 | 74 |
-| prior quarterly growth | 56 | 101 |
+| quarterly revenue growth | 94 | 77 |
+| operating income | 56 | 75 |
+| prior quarterly growth | 56 | 102 |
 | free cash flow | 33 | 74 |
-| quarterly revenue | 29 | 63 |
-| material risk review | 0 | 193 |
-| Trading 212 Invest availability | 0 | 193 |
-| EV / annual operating income | 1 | 190 |
-| EV / annual sales | 0 | 188 |
-| market cap USD | 7 | 176 |
+| quarterly revenue | 29 | 64 |
+| material risk review | 0 | 194 |
+| Trading 212 Invest availability | 0 | 194 |
+| EV / annual operating income | 1 | 191 |
+| EV / annual sales | 0 | 189 |
+| market cap USD | 7 | 177 |
 
 <details>
 <summary>Recent rejected filings</summary>
@@ -94,22 +94,23 @@ IPOs and company-reported product or customer milestones can appear here before 
   patent, patent, commercialization
 - **POM** · 2026-12-17 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1877971/0001213900-26-130216.txt>)
   patent, patent, patent
+- **RMTX** · 2026-12-17 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1787297/0001193125-26-501706.txt>)
+  commercial launch, commercialization, commercialization, patent
 - **60 DEGREES PHARMACEUTICALS, INC. (0001946563) (Filer)** · 2026-12-16 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1946563/0001213900-26-129951.txt>)
   commercial launch, commercial launch, commercialization, patent, patent
-- **Rainier Acquisition Corp II (0002163655) (Filer)** · 2026-12-16 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2163655/0001104659-26-137717.txt>)
 
-- **CLRO** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002442.txt>)
+- **LFS** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2030277/0001829126-26-013592.txt>)
+  commercialization
+- **WISeQey Corp. (0001738699) (Filer)** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1738699/0001213900-26-130722.txt>)
+  patent, commercialization
+- **Alpha Tau Medical Ltd. (0001871321) (Filer)** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1871321/0001213900-26-130685.txt>)
+  commercialization, commercialization, commercialization
+- **ASPI** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1921865/0001193125-26-502185.txt>)
+  patent, Patent, Patent
+- **DMRA** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1800315/0001193125-26-502133.txt>)
   patent, patent, patent
-- **BHST** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1723464/0001723464-26-000066.txt>)
-  commercialization, commercialization
-- **Exyn Technologies, Inc. (0001960355) (Filer)** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1960355/0001683168-26-009615.txt>)
+- **SMHI** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1690334/0001193125-26-501998.txt>)
   patent, patent
-- **CITR** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/894556/0001683168-26-009601.txt>)
-  patent
-- **Green Brick Partners, Inc. (0001373670) (Filer)** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1373670/0001628280-26-080060.txt>)
-  patent
-- **PTN** · 2026-12-17 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/911216/0001493152-26-057235.txt>)
-  patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
