@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-17T23:35:23+00:00**
+Last scan recorded **2026-12-18T02:43:52+00:00**
 
-**179** processed this scan · **0** queued · **0** source issues
+**180** processed this scan · **553** queued · **1** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -120,10 +120,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **S. Res. 996 (IS) - Condemning the persecution of Christians worldwide.** · 2026-12-16 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres996is>)
-- **S. Res. 993 (IS) - Amending the Standing Rules of the Senate to provide for special procedures relating to consideration of bipartisan bills.** · 2026-12-16 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres993is>)
-- **S. 5889 (IS) - Moratorium on AI Data Centers Act** · 2026-12-16 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5889is>)
-- **S. 4802 (ES) - Hurricane Hunter Aircraft Recapitalization Act** · 2026-12-16 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s4802es>)
+- **H.R. 9611 (RH) - Less Bureaucracy, Better Higher Education Act** · 2026-12-18 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr9611rh>)
+- **H.R. 9602 (RH) - Less Bureaucracy, Better Foreign Gift Transparency Act** · 2026-12-18 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr9602rh>)
+- **H.R. 9250 (RH) - America the Beautiful Act** · 2026-12-18 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr9250rh>)
+- **H.R. 7273 (RH) - NASA Reauthorization Act of 2026** · 2026-12-18 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr7273rh>)
 
 - **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026** · 2026-12-17 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on>)
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
@@ -144,6 +144,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- USAspending: top 100 only; more awards exist
 
 [Full research ledger](state/live.json)
