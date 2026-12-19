@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-19T02:47:08+00:00**
+Last scan recorded **2026-12-19T02:48:37+00:00**
 
-**180** processed this scan · **830** queued · **1** source issues
+**180** processed this scan · **651** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -145,6 +145,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-- USAspending: top 100 only; more awards exist
+No issues reported in the last recorded scan.
 
 [Full research ledger](state/live.json)
