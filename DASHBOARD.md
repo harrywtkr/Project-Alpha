@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-19T22:01:48+00:00**
+Last scan recorded **2026-12-20T00:52:27+00:00**
 
-**0** processed this scan · **0** queued · **0** source issues
+**180** processed this scan · **447** queued · **1** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -107,10 +107,10 @@ IPOs and company-reported product or customer milestones can appear here before 
   patent
 - **PLBY** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1803914/0001628280-26-080488.txt>)
   patent, Patent, Patent
+- **GRAL** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1699031/0001628280-26-080381.txt>)
+  Patent
 - **BHLL** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1407583/0001493152-26-057499.txt>)
   commercialization, patent, patent
-- **LIS** · 2026-12-18 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1973276/0001493152-26-057491.txt>)
-  Patent, Patent, patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -121,10 +121,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **S. 5967 (IS) - Keep Innovators in America Act** · 2026-12-18 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5967is>)
-- **S. 5964 (IS) - Disease X Act of 2026** · 2026-12-18 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5964is>)
-- **S. 5962 (IS) - Tax AI Data Centers Act** · 2026-12-18 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5962is>)
-- **S. 5961 (IS) - Strengthening Holding Foreign Companies Accountable Act** · 2026-12-18 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5961is>)
+- **S. 6085 (ES) - NDO Fairness Act** · 2026-12-19 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6085es>)
+- **S. 6084 (ES) - Space Ready Let&#x27;s Go Act** · 2026-12-19 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6084es>)
+- **S. 6019 (CPS) - James T. Woods Act** · 2026-12-19 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6019cps>)
+- **S. 5985 (CPS) - To extend the authority of the Export-Import Bank of the United States, and for other purposes.** · 2026-12-19 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5985cps>)
 
 - **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026** · 2026-12-17 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on>)
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
@@ -145,6 +145,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- USAspending: top 100 only; more awards exist
 
 [Full research ledger](state/live.json)
