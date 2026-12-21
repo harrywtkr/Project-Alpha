@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-20T23:43:03+00:00**
+Last scan recorded **2026-12-21T02:44:47+00:00**
 
-**0** processed this scan · **0** queued · **0** source issues
+**0** processed this scan · **0** queued · **1** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -121,10 +121,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **S. 6085 (ES) - NDO Fairness Act** · 2026-12-19 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6085es>)
-- **S. 6084 (ES) - Space Ready Let&#x27;s Go Act** · 2026-12-19 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6084es>)
-- **S. 6019 (CPS) - James T. Woods Act** · 2026-12-19 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6019cps>)
-- **S. 5985 (CPS) - To extend the authority of the Export-Import Bank of the United States, and for other purposes.** · 2026-12-19 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5985cps>)
+- **S. Res. 1003 (IS) - Recognizing Sakada Day and commemorating the 120th anniversary of the arrival of the first Filipino plantation workers in Hawaii.** · 2026-12-20 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres1003is>)
+- **S. Res. 1002 (IS) - Congratulating the Oregon State University men’s soccer team for winning its first National Collegiate Athletic Association Division I Men’s Soccer National Championship.** · 2026-12-20 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres1002is>)
+- **S.J. Res. 222 (CPS) - Providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O’Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution.** · 2026-12-20 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sjres222cps>)
+- **S. 8 (ES) - American Glove Act of 2026** · 2026-12-20 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s8es>)
 
 - **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026** · 2026-12-17 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on>)
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
@@ -145,6 +145,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- USAspending: top 100 only; more awards exist
 
 [Full research ledger](state/live.json)

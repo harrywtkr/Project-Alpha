@@ -11625,6 +11625,9 @@
     "BILLS-119hr11506ih": "2026-12-19",
     "BILLS-119hr11509ih": "2026-12-19",
     "BILLS-119hr11510ih": "2026-12-19",
+    "BILLS-119hr11515ih": "2026-12-21",
+    "BILLS-119hr11519ih": "2026-12-21",
+    "BILLS-119hr11521ih": "2026-12-21",
     "BILLS-119hr11540ih": "2026-12-19",
     "BILLS-119hr11551ih": "2026-12-19",
     "BILLS-119hr11555ih": "2026-12-19",
@@ -11642,23 +11645,30 @@
     "BILLS-119hr255rfs": "2026-12-18",
     "BILLS-119hr2785rds": "2026-12-18",
     "BILLS-119hr2805eh": "2026-12-17",
+    "BILLS-119hr2805rds": "2026-12-21",
     "BILLS-119hr3307eh": "2026-12-18",
     "BILLS-119hr3334eh": "2026-12-19",
+    "BILLS-119hr3334rfs": "2026-12-21",
     "BILLS-119hr3937eas": "2026-12-20",
     "BILLS-119hr5584eh": "2026-12-17",
     "BILLS-119hr5584rfs": "2026-12-18",
     "BILLS-119hr5584rh": "2026-12-16",
     "BILLS-119hr5645rfs": "2026-12-17",
     "BILLS-119hr6207eh": "2026-12-17",
+    "BILLS-119hr6207rds": "2026-12-21",
     "BILLS-119hr6504eas": "2026-12-14",
     "BILLS-119hr6685rfs": "2026-12-14",
     "BILLS-119hr6703eas": "2026-12-17",
     "BILLS-119hr6869rds": "2026-12-18",
+    "BILLS-119hr7031rds": "2026-12-21",
+    "BILLS-119hr7254rds": "2026-12-21",
     "BILLS-119hr7273eh": "2026-12-19",
     "BILLS-119hr7273rh": "2026-12-18",
     "BILLS-119hr7613eas": "2026-12-14",
     "BILLS-119hr7934rds": "2026-12-18",
     "BILLS-119hr7954rds": "2026-12-18",
+    "BILLS-119hr831rds": "2026-12-21",
+    "BILLS-119hr8409rfs": "2026-12-21",
     "BILLS-119hr8546rfs": "2026-12-17",
     "BILLS-119hr8597pcs": "2026-12-14",
     "BILLS-119hr8658rds": "2026-12-18",
@@ -11673,9 +11683,11 @@
     "BILLS-119hr9416eh": "2026-12-14",
     "BILLS-119hr9416rds": "2026-12-18",
     "BILLS-119hr9489rds": "2026-12-18",
+    "BILLS-119hr9600eas": "2026-12-21",
     "BILLS-119hr9602rh": "2026-12-18",
     "BILLS-119hr9606rh": "2026-12-19",
     "BILLS-119hr9611rh": "2026-12-18",
+    "BILLS-119hr9785rds": "2026-12-21",
     "BILLS-119hres1690ih": "2026-12-16",
     "BILLS-119hres1693eh": "2026-12-14",
     "BILLS-119hres1694ih": "2026-12-14",
@@ -11694,7 +11706,9 @@
     "BILLS-119hres1707ih": "2026-12-19",
     "BILLS-119hres1708ih": "2026-12-19",
     "BILLS-119s1052es": "2026-12-20",
+    "BILLS-119s1116rs": "2026-12-21",
     "BILLS-119s1262es": "2026-12-14",
+    "BILLS-119s1316es": "2026-12-21",
     "BILLS-119s1350es": "2026-12-17",
     "BILLS-119s13is": "2026-12-14",
     "BILLS-119s14is": "2026-12-14",
@@ -11704,12 +11718,16 @@
     "BILLS-119s1759es": "2026-12-14",
     "BILLS-119s1784es": "2026-12-19",
     "BILLS-119s1787es": "2026-12-20",
+    "BILLS-119s1874es": "2026-12-21",
     "BILLS-119s1876es": "2026-12-17",
     "BILLS-119s1924es": "2026-12-19",
     "BILLS-119s1954es": "2026-12-14",
+    "BILLS-119s2019es": "2026-12-21",
     "BILLS-119s20is": "2026-12-14",
     "BILLS-119s2184es": "2026-12-17",
     "BILLS-119s2220rs": "2026-12-20",
+    "BILLS-119s2309rs": "2026-12-21",
+    "BILLS-119s2333rs": "2026-12-21",
     "BILLS-119s2378es": "2026-12-14",
     "BILLS-119s2440es": "2026-12-18",
     "BILLS-119s2511es": "2026-12-18",
@@ -11827,11 +11845,16 @@
     "BILLS-119s6019es": "2026-12-18",
     "BILLS-119s6084es": "2026-12-20",
     "BILLS-119s6085es": "2026-12-20",
+    "BILLS-119s6088es": "2026-12-21",
     "BILLS-119s638es": "2026-12-18",
     "BILLS-119s855es": "2026-12-18",
+    "BILLS-119s8es": "2026-12-21",
+    "BILLS-119sjres222cps": "2026-12-21",
     "BILLS-119sjres222es": "2026-12-18",
     "BILLS-119sres1000ats": "2026-12-18",
     "BILLS-119sres1001ats": "2026-12-18",
+    "BILLS-119sres1002is": "2026-12-21",
+    "BILLS-119sres1003is": "2026-12-21",
     "BILLS-119sres954ats": "2026-12-18",
     "BILLS-119sres989is": "2026-12-14",
     "BILLS-119sres990ats": "2026-12-14",
@@ -11868,15 +11891,17 @@
     "2026-12-17",
     "2026-12-18"
   ],
-  "last_award_scan": "2026-12-20",
-  "last_congress_scan": "2026-12-20",
-  "last_index_scan": "2026-12-20",
+  "last_award_scan": "2026-12-21",
+  "last_congress_scan": "2026-12-21",
+  "last_index_scan": "2026-12-21",
   "last_scan": {
     "deferred": 0,
-    "errors": [],
+    "errors": [
+      "USAspending: top 100 only; more awards exist"
+    ],
     "pending": 0,
     "processed": 0,
-    "scanned_at": "2026-12-20T23:43:03+00:00"
+    "scanned_at": "2026-12-21T02:44:47+00:00"
   },
   "pending": {},
   "records": [
@@ -225290,6 +225315,190 @@
       "status": "NO_MATERIAL_PURCHASE",
       "ticker": "CRDO",
       "url": "https://www.sec.gov/Archives/edgar/data/1807794/0001628280-26-080372.txt"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119s2309rs",
+      "name": "S. 2309 (RS) - Veteran Burial Timeliness and Death Certificate Accountability Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s2309rs"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr8409rfs",
+      "name": "H.R. 8409 (RFS) - Post-Disaster Protection Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr8409rfs"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119sres1003is",
+      "name": "S. Res. 1003 (IS) - Recognizing Sakada Day and commemorating the 120th anniversary of the arrival of the first Filipino plantation workers in Hawaii.",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119sres1003is"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119sres1002is",
+      "name": "S. Res. 1002 (IS) - Congratulating the Oregon State University men’s soccer team for winning its first National Collegiate Athletic Association Division I Men’s Soccer National Championship.",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119sres1002is"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr3334rfs",
+      "name": "H.R. 3334 (RFS) - USCP Empowerment Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr3334rfs"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr7254rds",
+      "name": "H.R. 7254 (RDS) - An Act To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr7254rds"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119sjres222cps",
+      "name": "S.J. Res. 222 (CPS) - Providing for the appointment of Rachel Brand, James F. Dicke II, Hope Eccles, and Christine Udvar-Hazy, and the reappointment of Denise O’Leary and Franklin D. Raines, as citizen regents of the Board of Regents of the Smithsonian Institution.",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119sjres222cps"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr2805rds",
+      "name": "H.R. 2805 (RDS) - Proper Leadership to Align Networks for Broadband Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2805rds"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119s2333rs",
+      "name": "S. 2333 (RS) - Health Records Enhancement Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s2333rs"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119s1116rs",
+      "name": "S. 1116 (RS) - Ensuring Veterans’ Final Resting Place Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s1116rs"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr6207rds",
+      "name": "H.R. 6207 (RDS) - Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr6207rds"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr7031rds",
+      "name": "H.R. 7031 (RDS) - Making National Parks Safer Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr7031rds"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr831rds",
+      "name": "H.R. 831 (RDS) - Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr831rds"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11521ih",
+      "name": "H.R. 11521 (IH) - Alternative Education Opportunity Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11521ih"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11515ih",
+      "name": "H.R. 11515 (IH) - ICE and CBP Offices of Professional Responsibility Transparency Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11515ih"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr9785rds",
+      "name": "H.R. 9785 (RDS) - South Dakota Water Feasibility Studies Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9785rds"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11519ih",
+      "name": "H.R. 11519 (IH) - Tax Credit for Student Parents Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11519ih"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119s1874es",
+      "name": "S. 1874 (ES) - Title VIII Nursing Workforce Reauthorization Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s1874es"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119s6088es",
+      "name": "S. 6088 (ES) - Export Controls Modernization Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s6088es"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119s8es",
+      "name": "S. 8 (ES) - American Glove Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s8es"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr9600eas",
+      "name": "H.R. 9600 (EAS) - An Act to approve the location of a commemorative work for Thomas Paine, America’s indispensable and unsung Founding Father.",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9600eas"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119s1316es",
+      "name": "S. 1316 (ES) - Strong Communities Act of 2025",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s1316es"
+    },
+    {
+      "date": "2026-12-20",
+      "form": "CONGRESS",
+      "id": "BILLS-119s2019es",
+      "name": "S. 2019 (ES) - Taskforce for Recognizing and Averting Payment Scams Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s2019es"
     }
   ],
   "requeued_unpriced_leads_v1": true
