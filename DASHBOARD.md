@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-22T01:53:22+00:00**
+Last scan recorded **2026-12-22T08:14:02+00:00**
 
-**180** processed this scan · **35** queued · **1** source issues
+**59** processed this scan · **0** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -109,8 +109,8 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercialization
 - **SAEN** · 2026-12-21 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1838716/0001493152-26-057695.txt>)
   commercialization
-- **RFIL** · 2026-12-21 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/740664/0001437749-26-040448.txt>)
-  customer deployments
+- **YAAS** · 2026-12-21 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1964946/0001493152-26-057603.txt>)
+  patent, patent, patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -145,6 +145,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-- USAspending: top 100 only; more awards exist
+No issues reported in the last recorded scan.
 
 [Full research ledger](state/live.json)
