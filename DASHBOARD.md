@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-23T15:44:59+00:00**
+Last scan recorded **2026-12-23T20:57:16+00:00**
 
-**122** processed this scan · **0** queued · **0** source issues
+**47** processed this scan · **0** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -14,7 +14,7 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**229** live filing decisions.
+**230** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
@@ -22,13 +22,13 @@ No fully qualified or high-priority candidates in the live ledger.
 | High-priority review | 0 |
 | Financial lead | 2 |
 | Missing evidence | 59 |
-| Failed profitable-growth screen | 168 |
+| Failed profitable-growth screen | 169 |
 
 ```mermaid
 pie showData
     "Financial lead" : 2
     "Missing evidence" : 59
-    "Failed profitable-growth screen" : 168
+    "Failed profitable-growth screen" : 169
 ```
 
 
@@ -38,20 +38,22 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 105 | 98 |
-| operating income | 67 | 93 |
-| prior quarterly growth | 64 | 126 |
-| quarterly revenue | 37 | 79 |
+| quarterly revenue growth | 106 | 98 |
+| operating income | 68 | 93 |
+| prior quarterly growth | 64 | 127 |
+| quarterly revenue | 38 | 79 |
 | free cash flow | 37 | 96 |
-| material risk review | 0 | 229 |
-| Trading 212 Invest availability | 0 | 229 |
-| EV / annual operating income | 1 | 226 |
-| EV / annual sales | 0 | 224 |
-| market cap USD | 11 | 208 |
+| material risk review | 0 | 230 |
+| Trading 212 Invest availability | 0 | 230 |
+| EV / annual operating income | 1 | 227 |
+| EV / annual sales | 0 | 225 |
+| market cap USD | 11 | 209 |
 
 <details>
 <summary>Recent rejected filings</summary>
 
+- **CLEV** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1414382/0001477932-26-007705.txt>)
+  Failed checks — quarterly revenue, quarterly revenue growth, operating income
 - **AREC** · 2026-12-22 · [Original source](<https://www.sec.gov/Archives/edgar/data/1590715/0001477932-26-007697.txt>)
   Failed checks — fresh reporting period, quarterly revenue, operating income
 - **TRCK** · 2026-12-22 · [Original source](<https://www.sec.gov/Archives/edgar/data/1045942/0001437749-26-040556.txt>)
@@ -70,8 +72,6 @@ A filing can appear under several checks.
   Failed checks — quarterly revenue, quarterly revenue growth
 - **VSBC** · 2026-12-21 · [Original source](<https://www.sec.gov/Archives/edgar/data/1697884/0001640334-26-001930.txt>)
   Failed checks — quarterly revenue, operating income
-- **PLCEQ** · 2026-12-21 · [Original source](<https://www.sec.gov/Archives/edgar/data/1041859/0001628280-26-080630.txt>)
-  Failed checks — quarterly revenue growth, prior quarterly growth, cash runway, operating income, free cash flow
 
 </details>
 
@@ -86,6 +86,7 @@ A filing can appear under several checks.
 
 IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
 
+- **ReadySpaces Industrial Growth Partners, Inc. (0002107094) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2107094/0001213900-26-132380.txt>)
 - **YIJIA HOLDINGS INC. (0002171217) (Filer)** · 2026-12-22 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2171217/0002171217-26-000002.txt>)
 - **EDVA** · 2026-12-22 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1553788/0001731122-26-001541.txt>)
   commercial launch, commercialization, commercialization, commercialization
@@ -95,21 +96,19 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercialization, commercialization, commercialization
 - **TLWR** · 2026-12-22 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2140859/0001193125-26-506235.txt>)
   commercial launch, commercialization, commercialization, commercialization
-- **DTCKF** · 2026-12-21 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1949478/0001683168-26-009695.txt>)
-  commercialization, patent
 
+- **INFINITE GROUP INC (0000884650) (Filer)** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/884650/0001829126-26-013760.txt>)
+  annual recurring revenue, Patent
 - **CLRO** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002494.txt>)
   patent, Patent, patent
 - **VisionWave Holdings, Inc. (0002038439) (Filer)** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2038439/0001731122-26-001545.txt>)
+  commercialization
+- **GLOH** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1114859/0001683168-26-009751.txt>)
   commercialization
 - **ADBT** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2084227/0001493152-26-058025.txt>)
   patent
 - **Alps Group Inc (0002025774) (Filer)** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2025774/0001493152-26-058020.txt>)
   commercialization
-- **MBOT** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/883975/0001493152-26-058010.txt>)
-  commercialization, commercialization, commercialization
-- **MTNB** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1582554/0001493152-26-058007.txt>)
-  patent, patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
