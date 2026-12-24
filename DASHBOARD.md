@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-23T20:57:16+00:00**
+Last scan recorded **2026-12-24T01:24:59+00:00**
 
-**47** processed this scan · **0** queued · **0** source issues
+**180** processed this scan · **499** queued · **1** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -14,21 +14,21 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**230** live filing decisions.
+**240** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
 | Financial lead | 2 |
-| Missing evidence | 59 |
-| Failed profitable-growth screen | 169 |
+| Missing evidence | 63 |
+| Failed profitable-growth screen | 175 |
 
 ```mermaid
 pie showData
     "Financial lead" : 2
-    "Missing evidence" : 59
-    "Failed profitable-growth screen" : 169
+    "Missing evidence" : 63
+    "Failed profitable-growth screen" : 175
 ```
 
 
@@ -38,40 +38,40 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 106 | 98 |
-| operating income | 68 | 93 |
-| prior quarterly growth | 64 | 127 |
-| quarterly revenue | 38 | 79 |
-| free cash flow | 37 | 96 |
-| material risk review | 0 | 230 |
-| Trading 212 Invest availability | 0 | 230 |
-| EV / annual operating income | 1 | 227 |
-| EV / annual sales | 0 | 225 |
-| market cap USD | 11 | 209 |
+| quarterly revenue growth | 108 | 105 |
+| operating income | 71 | 99 |
+| prior quarterly growth | 65 | 134 |
+| quarterly revenue | 40 | 85 |
+| free cash flow | 40 | 100 |
+| material risk review | 0 | 240 |
+| Trading 212 Invest availability | 0 | 240 |
+| EV / annual operating income | 1 | 237 |
+| EV / annual sales | 0 | 235 |
+| market cap USD | 11 | 219 |
 
 <details>
 <summary>Recent rejected filings</summary>
 
+- **GSHD** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1726978/0001726978-26-000101.txt>)
+  Failed checks — quarterly revenue growth
+- **SRCO** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/318299/0001493152-26-058237.txt>)
+  Failed checks — quarterly revenue, quarterly revenue growth, prior quarterly growth, operating income, share dilution
+- **OPTT** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1378140/0001493152-26-058232.txt>)
+  Failed checks — quarterly revenue, cash runway, operating income, free cash flow
+- **AIAI** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/2096362/0001493152-26-058213.txt>)
+  Failed checks — operating income, free cash flow
 - **CLEV** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1414382/0001477932-26-007705.txt>)
   Failed checks — quarterly revenue, quarterly revenue growth, operating income
+- **BLIN** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1378590/0001437749-26-040685.txt>)
+  Failed checks — free cash flow
+- **CTXR** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1506251/0001213900-26-132574.txt>)
+  Failed checks — share dilution
 - **AREC** · 2026-12-22 · [Original source](<https://www.sec.gov/Archives/edgar/data/1590715/0001477932-26-007697.txt>)
   Failed checks — fresh reporting period, quarterly revenue, operating income
 - **TRCK** · 2026-12-22 · [Original source](<https://www.sec.gov/Archives/edgar/data/1045942/0001437749-26-040556.txt>)
   Failed checks — share dilution
 - **ITP** · 2026-12-22 · [Original source](<https://www.sec.gov/Archives/edgar/data/1358190/0001213900-26-131941.txt>)
   Failed checks — fresh reporting period, quarterly revenue growth, prior quarterly growth, operating income, share dilution
-- **MDXR** · 2026-12-22 · [Original source](<https://www.sec.gov/Archives/edgar/data/2001249/0001213900-26-131781.txt>)
-  Failed checks — quarterly revenue, operating income
-- **KMX** · 2026-12-22 · [Original source](<https://www.sec.gov/Archives/edgar/data/1170010/0001170010-26-000116.txt>)
-  Failed checks — market cap USD, quarterly revenue growth
-- **PAYX** · 2026-12-22 · [Original source](<https://www.sec.gov/Archives/edgar/data/723531/0000723531-26-000013.txt>)
-  Failed checks — quarterly revenue growth, prior quarterly growth
-- **RPDL** · 2026-12-21 · [Original source](<https://www.sec.gov/Archives/edgar/data/1910975/0001683168-26-009717.txt>)
-  Failed checks — quarterly revenue
-- **GAFC** · 2026-12-21 · [Original source](<https://www.sec.gov/Archives/edgar/data/1989788/0001683168-26-009701.txt>)
-  Failed checks — quarterly revenue, quarterly revenue growth
-- **VSBC** · 2026-12-21 · [Original source](<https://www.sec.gov/Archives/edgar/data/1697884/0001640334-26-001930.txt>)
-  Failed checks — quarterly revenue, operating income
 
 </details>
 
@@ -86,16 +86,15 @@ A filing can appear under several checks.
 
 IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
 
-- **ReadySpaces Industrial Growth Partners, Inc. (0002107094) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2107094/0001213900-26-132380.txt>)
-- **YIJIA HOLDINGS INC. (0002171217) (Filer)** · 2026-12-22 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2171217/0002171217-26-000002.txt>)
-- **EDVA** · 2026-12-22 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1553788/0001731122-26-001541.txt>)
-  commercial launch, commercialization, commercialization, commercialization
-- **Forest One Network Enterprise Sdn. Bhd. (0002110730) (Filer)** · 2026-12-22 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2110730/0001539497-26-003407.txt>)
+- **LTRN** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1763950/0001493152-26-058221.txt>)
   patent, patent, patent
-- **MDRN** · 2026-12-22 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1898722/0001213900-26-131957.txt>)
-  commercialization, commercialization, commercialization
-- **TLWR** · 2026-12-22 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2140859/0001193125-26-506235.txt>)
-  commercial launch, commercialization, commercialization, commercialization
+- **SOAR AI, Inc. (0001853070) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1853070/0001493152-26-058184.txt>)
+- **IntelliCloud Warehouse Holdings Ltd. (0002151855) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2151855/0001213900-26-132543.txt>)
+- **ReadySpaces Industrial Growth Partners, Inc. (0002107094) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2107094/0001213900-26-132380.txt>)
+- **RACC** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2118032/0001193125-26-508731.txt>)
+  commercial launch, commercial launch, commercial launch, commercialization, commercialization, patent
+- **WTF** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1987363/0001140361-26-049474.txt>)
+  patent
 
 - **INFINITE GROUP INC (0000884650) (Filer)** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/884650/0001829126-26-013760.txt>)
   annual recurring revenue, Patent
@@ -103,11 +102,11 @@ IPOs and company-reported product or customer milestones can appear here before 
   patent, Patent, patent
 - **VisionWave Holdings, Inc. (0002038439) (Filer)** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2038439/0001731122-26-001545.txt>)
   commercialization
+- **MINR** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1854816/0001683168-26-009776.txt>)
+  patent, commercialization
+- **CNSP** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1729427/0001683168-26-009769.txt>)
+  First Commercial Sale, First Commercial Sale, First Commercial Sale, commercialization, commercialization, patent
 - **GLOH** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1114859/0001683168-26-009751.txt>)
-  commercialization
-- **ADBT** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2084227/0001493152-26-058025.txt>)
-  patent
-- **Alps Group Inc (0002025774) (Filer)** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2025774/0001493152-26-058020.txt>)
   commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
@@ -119,10 +118,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **S. 6085 (CPS) - NDO Fairness Act** · 2026-12-22 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6085cps>)
-- **S. 5972 (IS) - Know What We Make Act of 2026** · 2026-12-22 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5972is>)
-- **S. 5952 (IS) - Community Bank Regulatory Tailoring Act** · 2026-12-22 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5952is>)
-- **S. 5949 (IS) - Ensuring Patient Access to Critical Breakthrough Products Act of 2026** · 2026-12-22 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s5949is>)
+- **S. 6021 (IS) - To amend the Food, Agriculture, Conservation, and Trade Act of 1990 to manage and eradicate invasive species.** · 2026-12-23 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6021is>)
+- **S. 6020 (IS) - Pet and Women Safety Reauthorization Act of 2026** · 2026-12-23 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6020is>)
+- **S. 6018 (IS) - Taxpayer Advocate Participation Act** · 2026-12-23 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6018is>)
+- **S. 6013 (IS) - Fair Future Act** · 2026-12-23 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6013is>)
 
 - **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026** · 2026-12-17 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on>)
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
@@ -143,6 +142,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- USAspending: top 100 only; more awards exist
 
 [Full research ledger](state/live.json)
