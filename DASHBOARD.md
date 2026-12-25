@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-24T20:43:48+00:00**
+Last scan recorded **2026-12-25T00:56:21+00:00**
 
-**0** processed this scan · **0** queued · **0** source issues
+**180** processed this scan · **216** queued · **1** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -96,6 +96,8 @@ IPOs and company-reported product or customer milestones can appear here before 
 - **WTF** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1987363/0001140361-26-049474.txt>)
   patent
 
+- **SBGI** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1971213/0001971213-26-000056.txt>)
+  patent, patent, patent
 - **INFINITE GROUP INC (0000884650) (Filer)** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/884650/0001829126-26-013760.txt>)
   annual recurring revenue, Patent
 - **CLRO** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002494.txt>)
@@ -106,8 +108,6 @@ IPOs and company-reported product or customer milestones can appear here before 
   patent, commercialization
 - **CNSP** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1729427/0001683168-26-009769.txt>)
   First Commercial Sale, First Commercial Sale, First Commercial Sale, commercialization, commercialization, patent
-- **GLOH** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1114859/0001683168-26-009751.txt>)
-  commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -118,10 +118,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **S. 6021 (IS) - To amend the Food, Agriculture, Conservation, and Trade Act of 1990 to manage and eradicate invasive species.** · 2026-12-23 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6021is>)
-- **S. 6020 (IS) - Pet and Women Safety Reauthorization Act of 2026** · 2026-12-23 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6020is>)
-- **S. 6018 (IS) - Taxpayer Advocate Participation Act** · 2026-12-23 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6018is>)
-- **S. 6013 (IS) - Fair Future Act** · 2026-12-23 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6013is>)
+- **S. Res. 763 (ATS) - Recognizing the strategic importance of the Arctic region and supporting continued congressional engagement with Arctic allies and partners.** · 2026-12-24 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres763ats>)
+- **S. Res. 1013 (IS) - Commending the unwavering service and commitment of the South Carolina Air National Guard.** · 2026-12-24 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres1013is>)
+- **S. Res. 1010 (IS) - Commemorating the 150th anniversary of the American Library Association.** · 2026-12-24 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres1010is>)
+- **S. Res. 1009 (IS) - Recognizing December 15, 2026, as a &quot;Congressional Day of Prayer and Fasting&quot; and calling on believers across the United States to pray and fast for the United States.** · 2026-12-24 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres1009is>)
 
 - **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026** · 2026-12-17 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on>)
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
@@ -142,6 +142,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- USAspending: top 100 only; more awards exist
 
 [Full research ledger](state/live.json)
