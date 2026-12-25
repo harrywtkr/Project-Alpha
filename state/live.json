@@ -9732,6 +9732,7 @@
     "0001565687-26-000188": "2026-12-18",
     "0001565687-26-000189": "2026-12-18",
     "0001565687-26-000192": "2026-12-25",
+    "0001565687-26-000193": "2026-12-25",
     "0001566226-26-000002": "2026-12-20",
     "0001566232-26-000008": "2026-12-20",
     "0001566345-26-000012": "2026-12-16",
@@ -9770,6 +9771,7 @@
     "0001573338-26-000023": "2026-12-23",
     "0001573516-26-000203": "2026-12-16",
     "0001573516-26-000205": "2026-12-17",
+    "0001573553-26-000007": "2026-12-25",
     "0001573610-26-000009": "2026-12-19",
     "0001574085-26-000196": "2026-12-22",
     "0001574085-26-000199": "2026-12-25",
@@ -9967,11 +9969,13 @@
     "0001607969-26-000006": "2026-12-18",
     "0001608347-26-000022": "2026-12-17",
     "0001608347-26-000024": "2026-12-23",
+    "0001608425-26-000004": "2026-12-25",
     "0001608511-26-000023": "2026-12-16",
     "0001608511-26-000026": "2026-12-17",
     "0001608936-26-000006": "2026-12-19",
     "0001609077-26-000012": "2026-12-23",
     "0001609239-26-000004": "2026-12-16",
+    "0001609284-26-000006": "2026-12-25",
     "0001609711-26-000141": "2026-12-16",
     "0001610669-26-000008": "2026-12-17",
     "0001610717-26-000479": "2026-12-15",
@@ -11009,17 +11013,49 @@
     "0001628280-26-081030": "2026-12-23",
     "0001628280-26-081032": "2026-12-23",
     "0001628280-26-081038": "2026-12-23",
+    "0001628280-26-081042": "2026-12-25",
     "0001628280-26-081044": "2026-12-23",
+    "0001628280-26-081076": "2026-12-25",
+    "0001628280-26-081077": "2026-12-25",
+    "0001628280-26-081078": "2026-12-25",
+    "0001628280-26-081079": "2026-12-25",
+    "0001628280-26-081080": "2026-12-25",
+    "0001628280-26-081081": "2026-12-25",
+    "0001628280-26-081082": "2026-12-25",
+    "0001628280-26-081083": "2026-12-25",
+    "0001628280-26-081084": "2026-12-25",
+    "0001628280-26-081091": "2026-12-25",
+    "0001628280-26-081094": "2026-12-25",
     "0001628280-26-081108": "2026-12-23",
     "0001628280-26-081111": "2026-12-23",
     "0001628280-26-081115": "2026-12-25",
+    "0001628280-26-081118": "2026-12-25",
+    "0001628280-26-081120": "2026-12-25",
     "0001628280-26-081123": "2026-12-25",
     "0001628280-26-081127": "2026-12-25",
+    "0001628280-26-081128": "2026-12-25",
+    "0001628280-26-081130": "2026-12-25",
+    "0001628280-26-081134": "2026-12-25",
+    "0001628280-26-081137": "2026-12-25",
+    "0001628280-26-081139": "2026-12-25",
+    "0001628280-26-081140": "2026-12-25",
     "0001628280-26-081141": "2026-12-24",
     "0001628280-26-081143": "2026-12-24",
+    "0001628280-26-081148": "2026-12-25",
+    "0001628280-26-081151": "2026-12-25",
+    "0001628280-26-081152": "2026-12-25",
+    "0001628280-26-081153": "2026-12-25",
     "0001628280-26-081155": "2026-12-24",
     "0001628280-26-081156": "2026-12-24",
+    "0001628280-26-081159": "2026-12-25",
+    "0001628280-26-081161": "2026-12-25",
+    "0001628280-26-081163": "2026-12-25",
+    "0001628280-26-081164": "2026-12-25",
+    "0001628280-26-081166": "2026-12-25",
+    "0001628280-26-081169": "2026-12-25",
+    "0001628280-26-081172": "2026-12-25",
     "0001628280-26-081173": "2026-12-24",
+    "0001628280-26-081175": "2026-12-25",
     "0001628280-26-081177": "2026-12-25",
     "0001628280-26-081178": "2026-12-25",
     "0001628280-26-081179": "2026-12-25",
@@ -14767,336 +14803,11 @@
   "last_scan": {
     "deferred": 0,
     "errors": [],
-    "pending": 36,
-    "processed": 180,
-    "scanned_at": "2026-12-25T00:58:07+00:00"
+    "pending": 0,
+    "processed": 36,
+    "scanned_at": "2026-12-25T07:37:27+00:00"
   },
-  "pending": {
-    "0001565687-26-000193": {
-      "cik": 1106566,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001565687-26-000193",
-      "name": "HALL JOHN T",
-      "path": "edgar/data/1106566/0001565687-26-000193.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1106566/0001565687-26-000193.txt"
-    },
-    "0001573553-26-000007": {
-      "cik": 1175680,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001573553-26-000007",
-      "name": "CytoDyn Inc.",
-      "path": "edgar/data/1175680/0001573553-26-000007.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1175680/0001573553-26-000007.txt"
-    },
-    "0001608425-26-000004": {
-      "cik": 1608425,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001608425-26-000004",
-      "name": "Kawwas Charlie B",
-      "path": "edgar/data/1608425/0001608425-26-000004.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1608425/0001608425-26-000004.txt"
-    },
-    "0001609284-26-000006": {
-      "cik": 1609284,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001609284-26-000006",
-      "name": "Saccomano Nicholas A",
-      "path": "edgar/data/1609284/0001609284-26-000006.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1609284/0001609284-26-000006.txt"
-    },
-    "0001628280-26-081042": {
-      "cik": 1310268,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081042",
-      "name": "Madaus Martin D",
-      "path": "edgar/data/1310268/0001628280-26-081042.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1310268/0001628280-26-081042.txt"
-    },
-    "0001628280-26-081076": {
-      "cik": 1545408,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081076",
-      "name": "Olson Richard M",
-      "path": "edgar/data/1545408/0001628280-26-081076.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1545408/0001628280-26-081076.txt"
-    },
-    "0001628280-26-081077": {
-      "cik": 1581944,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081077",
-      "name": "Svendsen Kurt D",
-      "path": "edgar/data/1581944/0001628280-26-081077.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1581944/0001628280-26-081077.txt"
-    },
-    "0001628280-26-081078": {
-      "cik": 2161759,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081078",
-      "name": "Lackritz Neal Matthew",
-      "path": "edgar/data/2161759/0001628280-26-081078.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/2161759/0001628280-26-081078.txt"
-    },
-    "0001628280-26-081079": {
-      "cik": 1796513,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081079",
-      "name": "MOELLER PETER D",
-      "path": "edgar/data/1796513/0001628280-26-081079.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1796513/0001628280-26-081079.txt"
-    },
-    "0001628280-26-081080": {
-      "cik": 2094434,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081080",
-      "name": "Young Grant",
-      "path": "edgar/data/2094434/0001628280-26-081080.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/2094434/0001628280-26-081080.txt"
-    },
-    "0001628280-26-081081": {
-      "cik": 1780696,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081081",
-      "name": "Totsky Joanna M.",
-      "path": "edgar/data/1780696/0001628280-26-081081.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780696/0001628280-26-081081.txt"
-    },
-    "0001628280-26-081082": {
-      "cik": 1757076,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081082",
-      "name": "Riley Lori",
-      "path": "edgar/data/1757076/0001628280-26-081082.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1757076/0001628280-26-081082.txt"
-    },
-    "0001628280-26-081083": {
-      "cik": 1807854,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081083",
-      "name": "Drake Angela C",
-      "path": "edgar/data/1807854/0001628280-26-081083.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1807854/0001628280-26-081083.txt"
-    },
-    "0001628280-26-081084": {
-      "cik": 1952093,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081084",
-      "name": "Funk Edric C",
-      "path": "edgar/data/1952093/0001628280-26-081084.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1952093/0001628280-26-081084.txt"
-    },
-    "0001628280-26-081091": {
-      "cik": 1796389,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081091",
-      "name": "JANEY GREGORY S",
-      "path": "edgar/data/1796389/0001628280-26-081091.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1796389/0001628280-26-081091.txt"
-    },
-    "0001628280-26-081094": {
-      "cik": 2048951,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081094",
-      "name": "Teamshares Inc",
-      "path": "edgar/data/2048951/0001628280-26-081094.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/2048951/0001628280-26-081094.txt"
-    },
-    "0001628280-26-081118": {
-      "cik": 1911779,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081118",
-      "name": "Hotz Lauren D",
-      "path": "edgar/data/1911779/0001628280-26-081118.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1911779/0001628280-26-081118.txt"
-    },
-    "0001628280-26-081120": {
-      "cik": 1447362,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081120",
-      "name": "CASTLE BIOSCIENCES INC",
-      "path": "edgar/data/1447362/0001628280-26-081120.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1447362/0001628280-26-081120.txt"
-    },
-    "0001628280-26-081128": {
-      "cik": 1538379,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081128",
-      "name": "Ibotta, Inc.",
-      "path": "edgar/data/1538379/0001628280-26-081128.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-081128.txt"
-    },
-    "0001628280-26-081130": {
-      "cik": 1909747,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081130",
-      "name": "Jushi Holdings Inc.",
-      "path": "edgar/data/1909747/0001628280-26-081130.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1909747/0001628280-26-081130.txt"
-    },
-    "0001628280-26-081134": {
-      "cik": 1020975,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081134",
-      "name": "HAHN MARINA",
-      "path": "edgar/data/1020975/0001628280-26-081134.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1020975/0001628280-26-081134.txt"
-    },
-    "0001628280-26-081137": {
-      "cik": 1724667,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081137",
-      "name": "Wafford Bill",
-      "path": "edgar/data/1724667/0001628280-26-081137.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1724667/0001628280-26-081137.txt"
-    },
-    "0001628280-26-081139": {
-      "cik": 1909747,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081139",
-      "name": "Jushi Holdings Inc.",
-      "path": "edgar/data/1909747/0001628280-26-081139.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1909747/0001628280-26-081139.txt"
-    },
-    "0001628280-26-081140": {
-      "cik": 1538379,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081140",
-      "name": "Ibotta, Inc.",
-      "path": "edgar/data/1538379/0001628280-26-081140.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-081140.txt"
-    },
-    "0001628280-26-081148": {
-      "cik": 1701758,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081148",
-      "name": "Lovesac Co",
-      "path": "edgar/data/1701758/0001628280-26-081148.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1701758/0001628280-26-081148.txt"
-    },
-    "0001628280-26-081151": {
-      "cik": 1701758,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081151",
-      "name": "Lovesac Co",
-      "path": "edgar/data/1701758/0001628280-26-081151.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1701758/0001628280-26-081151.txt"
-    },
-    "0001628280-26-081152": {
-      "cik": 1195908,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081152",
-      "name": "KRAMER RONALD J",
-      "path": "edgar/data/1195908/0001628280-26-081152.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1195908/0001628280-26-081152.txt"
-    },
-    "0001628280-26-081153": {
-      "cik": 1491551,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081153",
-      "name": "Kaplan Seth L.",
-      "path": "edgar/data/1491551/0001628280-26-081153.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1491551/0001628280-26-081153.txt"
-    },
-    "0001628280-26-081159": {
-      "cik": 1710340,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081159",
-      "name": "Eton Pharmaceuticals, Inc.",
-      "path": "edgar/data/1710340/0001628280-26-081159.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1710340/0001628280-26-081159.txt"
-    },
-    "0001628280-26-081161": {
-      "cik": 1640147,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081161",
-      "name": "Snowflake Inc.",
-      "path": "edgar/data/1640147/0001628280-26-081161.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081161.txt"
-    },
-    "0001628280-26-081163": {
-      "cik": 1640147,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081163",
-      "name": "Snowflake Inc.",
-      "path": "edgar/data/1640147/0001628280-26-081163.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081163.txt"
-    },
-    "0001628280-26-081164": {
-      "cik": 1589791,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081164",
-      "name": "Vautrinot Suzanne M",
-      "path": "edgar/data/1589791/0001628280-26-081164.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1589791/0001628280-26-081164.txt"
-    },
-    "0001628280-26-081166": {
-      "cik": 1640147,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081166",
-      "name": "Snowflake Inc.",
-      "path": "edgar/data/1640147/0001628280-26-081166.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081166.txt"
-    },
-    "0001628280-26-081169": {
-      "cik": 1640147,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081169",
-      "name": "Snowflake Inc.",
-      "path": "edgar/data/1640147/0001628280-26-081169.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081169.txt"
-    },
-    "0001628280-26-081172": {
-      "cik": 1640147,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081172",
-      "name": "Snowflake Inc.",
-      "path": "edgar/data/1640147/0001628280-26-081172.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081172.txt"
-    },
-    "0001628280-26-081175": {
-      "cik": 1640147,
-      "date": "2026-12-23",
-      "form": "4",
-      "id": "0001628280-26-081175",
-      "name": "Snowflake Inc.",
-      "path": "edgar/data/1640147/0001628280-26-081175.txt",
-      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081175.txt"
-    }
-  },
+  "pending": {},
   "records": [
     {
       "date": "2026-12-09",
@@ -277604,6 +277315,618 @@
       "status": "NO_MATERIAL_PURCHASE",
       "ticker": "IQV",
       "url": "https://www.sec.gov/Archives/edgar/data/1478242/0001628280-26-081177.txt"
+    },
+    {
+      "cik": 1106566,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001565687-26-000193",
+      "insider": {
+        "issuer_cik": "0001565687",
+        "issuer_ticker": "INTA",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "HALL JOHN T",
+      "path": "edgar/data/1106566/0001565687-26-000193.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "INTA",
+      "url": "https://www.sec.gov/Archives/edgar/data/1106566/0001565687-26-000193.txt"
+    },
+    {
+      "cik": 1175680,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001573553-26-000007",
+      "insider": {
+        "issuer_cik": "0001175680",
+        "issuer_ticker": "CYDY",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "CytoDyn Inc.",
+      "path": "edgar/data/1175680/0001573553-26-000007.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "CYDY",
+      "url": "https://www.sec.gov/Archives/edgar/data/1175680/0001573553-26-000007.txt"
+    },
+    {
+      "cik": 1608425,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001608425-26-000004",
+      "insider": {
+        "issuer_cik": "0001730168",
+        "issuer_ticker": "AVGO",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Kawwas Charlie B",
+      "path": "edgar/data/1608425/0001608425-26-000004.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "AVGO",
+      "url": "https://www.sec.gov/Archives/edgar/data/1608425/0001608425-26-000004.txt"
+    },
+    {
+      "cik": 1640147,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081175",
+      "insider": {
+        "issuer_cik": "0001640147",
+        "issuer_ticker": "SNOW",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Snowflake Inc.",
+      "path": "edgar/data/1640147/0001628280-26-081175.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "SNOW",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081175.txt"
+    },
+    {
+      "cik": 1609284,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001609284-26-000006",
+      "insider": {
+        "issuer_cik": "0001637715",
+        "issuer_ticker": "OKUR",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Saccomano Nicholas A",
+      "path": "edgar/data/1609284/0001609284-26-000006.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "OKUR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609284/0001609284-26-000006.txt"
+    },
+    {
+      "cik": 1310268,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081042",
+      "insider": {
+        "issuer_cik": "0000933974",
+        "issuer_ticker": "AZTA",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Madaus Martin D",
+      "path": "edgar/data/1310268/0001628280-26-081042.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "AZTA",
+      "url": "https://www.sec.gov/Archives/edgar/data/1310268/0001628280-26-081042.txt"
+    },
+    {
+      "cik": 1545408,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081076",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Olson Richard M",
+      "path": "edgar/data/1545408/0001628280-26-081076.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1545408/0001628280-26-081076.txt"
+    },
+    {
+      "cik": 1640147,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081172",
+      "insider": {
+        "issuer_cik": "0001640147",
+        "issuer_ticker": "SNOW",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Snowflake Inc.",
+      "path": "edgar/data/1640147/0001628280-26-081172.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "SNOW",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081172.txt"
+    },
+    {
+      "cik": 1581944,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081077",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Svendsen Kurt D",
+      "path": "edgar/data/1581944/0001628280-26-081077.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1581944/0001628280-26-081077.txt"
+    },
+    {
+      "cik": 2161759,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081078",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Lackritz Neal Matthew",
+      "path": "edgar/data/2161759/0001628280-26-081078.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2161759/0001628280-26-081078.txt"
+    },
+    {
+      "cik": 1796513,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081079",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "MOELLER PETER D",
+      "path": "edgar/data/1796513/0001628280-26-081079.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1796513/0001628280-26-081079.txt"
+    },
+    {
+      "cik": 1640147,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081169",
+      "insider": {
+        "issuer_cik": "0001640147",
+        "issuer_ticker": "SNOW",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Snowflake Inc.",
+      "path": "edgar/data/1640147/0001628280-26-081169.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "SNOW",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081169.txt"
+    },
+    {
+      "cik": 2094434,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081080",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Young Grant",
+      "path": "edgar/data/2094434/0001628280-26-081080.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2094434/0001628280-26-081080.txt"
+    },
+    {
+      "cik": 1780696,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081081",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Totsky Joanna M.",
+      "path": "edgar/data/1780696/0001628280-26-081081.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780696/0001628280-26-081081.txt"
+    },
+    {
+      "cik": 1757076,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081082",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Riley Lori",
+      "path": "edgar/data/1757076/0001628280-26-081082.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1757076/0001628280-26-081082.txt"
+    },
+    {
+      "cik": 1640147,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081166",
+      "insider": {
+        "issuer_cik": "0001640147",
+        "issuer_ticker": "SNOW",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Snowflake Inc.",
+      "path": "edgar/data/1640147/0001628280-26-081166.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "SNOW",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081166.txt"
+    },
+    {
+      "cik": 1807854,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081083",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Drake Angela C",
+      "path": "edgar/data/1807854/0001628280-26-081083.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1807854/0001628280-26-081083.txt"
+    },
+    {
+      "cik": 1952093,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081084",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Funk Edric C",
+      "path": "edgar/data/1952093/0001628280-26-081084.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1952093/0001628280-26-081084.txt"
+    },
+    {
+      "cik": 1796389,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081091",
+      "insider": {
+        "issuer_cik": "0000737758",
+        "issuer_ticker": "TTC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "JANEY GREGORY S",
+      "path": "edgar/data/1796389/0001628280-26-081091.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TTC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1796389/0001628280-26-081091.txt"
+    },
+    {
+      "cik": 1589791,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081164",
+      "insider": {
+        "issuer_cik": "0000031462",
+        "issuer_ticker": "ECL",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Vautrinot Suzanne M",
+      "path": "edgar/data/1589791/0001628280-26-081164.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "ECL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1589791/0001628280-26-081164.txt"
+    },
+    {
+      "cik": 2048951,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081094",
+      "insider": {
+        "issuer_cik": "0002048951",
+        "issuer_ticker": "TMS",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Teamshares Inc",
+      "path": "edgar/data/2048951/0001628280-26-081094.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "TMS",
+      "url": "https://www.sec.gov/Archives/edgar/data/2048951/0001628280-26-081094.txt"
+    },
+    {
+      "cik": 1911779,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081118",
+      "insider": {
+        "issuer_cik": "0000896878",
+        "issuer_ticker": "INTU",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Hotz Lauren D",
+      "path": "edgar/data/1911779/0001628280-26-081118.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "INTU",
+      "url": "https://www.sec.gov/Archives/edgar/data/1911779/0001628280-26-081118.txt"
+    },
+    {
+      "cik": 1447362,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081120",
+      "insider": {
+        "issuer_cik": "0001447362",
+        "issuer_ticker": "CSTL",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "CASTLE BIOSCIENCES INC",
+      "path": "edgar/data/1447362/0001628280-26-081120.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "CSTL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1447362/0001628280-26-081120.txt"
+    },
+    {
+      "cik": 1640147,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081163",
+      "insider": {
+        "issuer_cik": "0001640147",
+        "issuer_ticker": "SNOW",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Snowflake Inc.",
+      "path": "edgar/data/1640147/0001628280-26-081163.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "SNOW",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081163.txt"
+    },
+    {
+      "cik": 1538379,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081128",
+      "insider": {
+        "issuer_cik": "0001538379",
+        "issuer_ticker": "IBTA",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Ibotta, Inc.",
+      "path": "edgar/data/1538379/0001628280-26-081128.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "IBTA",
+      "url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-081128.txt"
+    },
+    {
+      "cik": 1909747,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081130",
+      "insider": {
+        "issuer_cik": "0001909747",
+        "issuer_ticker": "JUSH",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Jushi Holdings Inc.",
+      "path": "edgar/data/1909747/0001628280-26-081130.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "JUSH",
+      "url": "https://www.sec.gov/Archives/edgar/data/1909747/0001628280-26-081130.txt"
+    },
+    {
+      "cik": 1020975,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081134",
+      "insider": {
+        "issuer_cik": "0001909747",
+        "issuer_ticker": "JUSH",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "HAHN MARINA",
+      "path": "edgar/data/1020975/0001628280-26-081134.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "JUSH",
+      "url": "https://www.sec.gov/Archives/edgar/data/1020975/0001628280-26-081134.txt"
+    },
+    {
+      "cik": 1640147,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081161",
+      "insider": {
+        "issuer_cik": "0001640147",
+        "issuer_ticker": "SNOW",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Snowflake Inc.",
+      "path": "edgar/data/1640147/0001628280-26-081161.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "SNOW",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/0001628280-26-081161.txt"
+    },
+    {
+      "cik": 1724667,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081137",
+      "insider": {
+        "issuer_cik": "0001909747",
+        "issuer_ticker": "JUSH",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Wafford Bill",
+      "path": "edgar/data/1724667/0001628280-26-081137.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "JUSH",
+      "url": "https://www.sec.gov/Archives/edgar/data/1724667/0001628280-26-081137.txt"
+    },
+    {
+      "cik": 1909747,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081139",
+      "insider": {
+        "issuer_cik": "0001909747",
+        "issuer_ticker": "JUSH",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Jushi Holdings Inc.",
+      "path": "edgar/data/1909747/0001628280-26-081139.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "JUSH",
+      "url": "https://www.sec.gov/Archives/edgar/data/1909747/0001628280-26-081139.txt"
+    },
+    {
+      "cik": 1538379,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081140",
+      "insider": {
+        "issuer_cik": "0001538379",
+        "issuer_ticker": "IBTA",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Ibotta, Inc.",
+      "path": "edgar/data/1538379/0001628280-26-081140.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "IBTA",
+      "url": "https://www.sec.gov/Archives/edgar/data/1538379/0001628280-26-081140.txt"
+    },
+    {
+      "cik": 1710340,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081159",
+      "insider": {
+        "issuer_cik": "0001710340",
+        "issuer_ticker": "ETON",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Eton Pharmaceuticals, Inc.",
+      "path": "edgar/data/1710340/0001628280-26-081159.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "ETON",
+      "url": "https://www.sec.gov/Archives/edgar/data/1710340/0001628280-26-081159.txt"
+    },
+    {
+      "cik": 1701758,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081148",
+      "insider": {
+        "issuer_cik": "0001701758",
+        "issuer_ticker": "LOVE",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Lovesac Co",
+      "path": "edgar/data/1701758/0001628280-26-081148.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "LOVE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1701758/0001628280-26-081148.txt"
+    },
+    {
+      "cik": 1701758,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081151",
+      "insider": {
+        "issuer_cik": "0001701758",
+        "issuer_ticker": "LOVE",
+        "purchase_value_usd_unverified_currency": 24640.0,
+        "transactions": 1
+      },
+      "name": "Lovesac Co",
+      "path": "edgar/data/1701758/0001628280-26-081151.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "LOVE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1701758/0001628280-26-081151.txt"
+    },
+    {
+      "cik": 1195908,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081152",
+      "insider": {
+        "issuer_cik": "0000050725",
+        "issuer_ticker": "GFF",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "KRAMER RONALD J",
+      "path": "edgar/data/1195908/0001628280-26-081152.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "GFF",
+      "url": "https://www.sec.gov/Archives/edgar/data/1195908/0001628280-26-081152.txt"
+    },
+    {
+      "cik": 1491551,
+      "date": "2026-12-23",
+      "form": "4",
+      "id": "0001628280-26-081153",
+      "insider": {
+        "issuer_cik": "0000050725",
+        "issuer_ticker": "GFF",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Kaplan Seth L.",
+      "path": "edgar/data/1491551/0001628280-26-081153.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "GFF",
+      "url": "https://www.sec.gov/Archives/edgar/data/1491551/0001628280-26-081153.txt"
     }
   ],
   "requeued_unpriced_leads_v1": true
