@@ -14171,6 +14171,7 @@
     "BILLS-119hjres223eh": "2026-12-19",
     "BILLS-119hjres223rds": "2026-12-24",
     "BILLS-119hjres224eh": "2026-12-19",
+    "BILLS-119hjres224rds": "2026-12-26",
     "BILLS-119hjres225eh": "2026-12-19",
     "BILLS-119hjres225rds": "2026-12-24",
     "BILLS-119hjres226eh": "2026-12-19",
@@ -14183,6 +14184,7 @@
     "BILLS-119hjres230ih": "2026-12-14",
     "BILLS-119hjres231ih": "2026-12-14",
     "BILLS-119hr10305rh": "2026-12-14",
+    "BILLS-119hr10334rh": "2026-12-26",
     "BILLS-119hr10443rfs": "2026-12-14",
     "BILLS-119hr10963ih": "2026-12-24",
     "BILLS-119hr11032ih": "2026-12-24",
@@ -14325,7 +14327,10 @@
     "BILLS-119hr11396ih": "2026-12-23",
     "BILLS-119hr11397ih": "2026-12-23",
     "BILLS-119hr11398ih": "2026-12-23",
+    "BILLS-119hr11399ih": "2026-12-26",
+    "BILLS-119hr11400ih": "2026-12-26",
     "BILLS-119hr11401ih": "2026-12-25",
+    "BILLS-119hr11402ih": "2026-12-26",
     "BILLS-119hr11404ih": "2026-12-16",
     "BILLS-119hr11405ih": "2026-12-24",
     "BILLS-119hr11406ih": "2026-12-24",
@@ -14339,6 +14344,7 @@
     "BILLS-119hr11414ih": "2026-12-25",
     "BILLS-119hr11415ih": "2026-12-25",
     "BILLS-119hr11419ih": "2026-12-25",
+    "BILLS-119hr11420ih": "2026-12-26",
     "BILLS-119hr11421ih": "2026-12-18",
     "BILLS-119hr11422ih": "2026-12-18",
     "BILLS-119hr11424eh": "2026-12-19",
@@ -14389,9 +14395,21 @@
     "BILLS-119hr11466ih": "2026-12-24",
     "BILLS-119hr11467ih": "2026-12-19",
     "BILLS-119hr11468ih": "2026-12-19",
+    "BILLS-119hr11469ih": "2026-12-26",
+    "BILLS-119hr11470ih": "2026-12-26",
+    "BILLS-119hr11472ih": "2026-12-26",
+    "BILLS-119hr11473ih": "2026-12-26",
+    "BILLS-119hr11476ih": "2026-12-26",
     "BILLS-119hr11477ih": "2026-12-19",
+    "BILLS-119hr11480ih": "2026-12-26",
+    "BILLS-119hr11481ih": "2026-12-26",
     "BILLS-119hr11482ih": "2026-12-19",
+    "BILLS-119hr11483ih": "2026-12-26",
+    "BILLS-119hr11484ih": "2026-12-26",
     "BILLS-119hr11485ih": "2026-12-24",
+    "BILLS-119hr11486ih": "2026-12-26",
+    "BILLS-119hr11488ih": "2026-12-26",
+    "BILLS-119hr11489ih": "2026-12-26",
     "BILLS-119hr11491ih": "2026-12-19",
     "BILLS-119hr11492ih": "2026-12-19",
     "BILLS-119hr11493ih": "2026-12-19",
@@ -14400,6 +14418,7 @@
     "BILLS-119hr11497ih": "2026-12-24",
     "BILLS-119hr11498ih": "2026-12-24",
     "BILLS-119hr11499ih": "2026-12-24",
+    "BILLS-119hr11500ih": "2026-12-26",
     "BILLS-119hr11501ih": "2026-12-23",
     "BILLS-119hr11502ih": "2026-12-23",
     "BILLS-119hr11503ih": "2026-12-23",
@@ -14411,10 +14430,12 @@
     "BILLS-119hr11509ih": "2026-12-19",
     "BILLS-119hr11510ih": "2026-12-19",
     "BILLS-119hr11511ih": "2026-12-23",
+    "BILLS-119hr11512ih": "2026-12-26",
     "BILLS-119hr11513ih": "2026-12-24",
     "BILLS-119hr11514ih": "2026-12-24",
     "BILLS-119hr11515ih": "2026-12-21",
     "BILLS-119hr11516ih": "2026-12-23",
+    "BILLS-119hr11517ih": "2026-12-26",
     "BILLS-119hr11518ih": "2026-12-24",
     "BILLS-119hr11519ih": "2026-12-21",
     "BILLS-119hr11520ih": "2026-12-24",
@@ -14425,10 +14446,12 @@
     "BILLS-119hr11525ih": "2026-12-24",
     "BILLS-119hr11526ih": "2026-12-24",
     "BILLS-119hr11527ih": "2026-12-24",
+    "BILLS-119hr11528ih": "2026-12-26",
     "BILLS-119hr11529ih": "2026-12-24",
     "BILLS-119hr11530ih": "2026-12-24",
     "BILLS-119hr11531ih": "2026-12-24",
     "BILLS-119hr11533ih": "2026-12-25",
+    "BILLS-119hr11534ih": "2026-12-26",
     "BILLS-119hr11535ih": "2026-12-23",
     "BILLS-119hr11536ih": "2026-12-23",
     "BILLS-119hr11537ih": "2026-12-23",
@@ -14439,6 +14462,7 @@
     "BILLS-119hr11542ih": "2026-12-23",
     "BILLS-119hr11543ih": "2026-12-23",
     "BILLS-119hr11544ih": "2026-12-23",
+    "BILLS-119hr11545ih": "2026-12-26",
     "BILLS-119hr11546ih": "2026-12-23",
     "BILLS-119hr11547ih": "2026-12-23",
     "BILLS-119hr11549ih": "2026-12-23",
@@ -14468,11 +14492,19 @@
     "BILLS-119hr11574ih": "2026-12-25",
     "BILLS-119hr11575ih": "2026-12-25",
     "BILLS-119hr11576ih": "2026-12-25",
+    "BILLS-119hr11577ih": "2026-12-26",
     "BILLS-119hr11578ih": "2026-12-25",
+    "BILLS-119hr11579ih": "2026-12-26",
+    "BILLS-119hr11592ih": "2026-12-26",
     "BILLS-119hr11598ih": "2026-12-23",
     "BILLS-119hr11599ih": "2026-12-23",
     "BILLS-119hr11600ih": "2026-12-23",
     "BILLS-119hr11602ih": "2026-12-23",
+    "BILLS-119hr11616ih": "2026-12-26",
+    "BILLS-119hr11617ih": "2026-12-26",
+    "BILLS-119hr11618ih": "2026-12-26",
+    "BILLS-119hr11619ih": "2026-12-26",
+    "BILLS-119hr11622ih": "2026-12-26",
     "BILLS-119hr1829eas": "2026-12-20",
     "BILLS-119hr1919rfs": "2026-12-23",
     "BILLS-119hr2252eas": "2026-12-20",
@@ -14488,7 +14520,9 @@
     "BILLS-119hr2785rds": "2026-12-18",
     "BILLS-119hr2805eh": "2026-12-17",
     "BILLS-119hr2805rds": "2026-12-21",
+    "BILLS-119hr3286rds": "2026-12-26",
     "BILLS-119hr3307eh": "2026-12-18",
+    "BILLS-119hr3307rds": "2026-12-26",
     "BILLS-119hr3334eh": "2026-12-19",
     "BILLS-119hr3334rfs": "2026-12-21",
     "BILLS-119hr3937eas": "2026-12-20",
@@ -14565,6 +14599,7 @@
     "BILLS-119hres1708ih": "2026-12-19",
     "BILLS-119hres1709ih": "2026-12-23",
     "BILLS-119hres1710ih": "2026-12-24",
+    "BILLS-119hres1711ih": "2026-12-26",
     "BILLS-119s1052es": "2026-12-20",
     "BILLS-119s1116rs": "2026-12-21",
     "BILLS-119s1262es": "2026-12-14",
@@ -14797,15 +14832,17 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "last_award_scan": "2026-12-25",
-  "last_congress_scan": "2026-12-25",
-  "last_index_scan": "2026-12-25",
+  "last_award_scan": "2026-12-26",
+  "last_congress_scan": "2026-12-26",
+  "last_index_scan": "2026-12-26",
   "last_scan": {
     "deferred": 0,
-    "errors": [],
+    "errors": [
+      "USAspending: top 100 only; more awards exist"
+    ],
     "pending": 0,
     "processed": 0,
-    "scanned_at": "2026-12-25T20:41:12+00:00"
+    "scanned_at": "2026-12-26T00:41:36+00:00"
   },
   "pending": {},
   "records": [
@@ -277927,6 +277964,286 @@
       "status": "NO_MATERIAL_PURCHASE",
       "ticker": "GFF",
       "url": "https://www.sec.gov/Archives/edgar/data/1491551/0001628280-26-081153.txt"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hjres224rds",
+      "name": "H.J. Res. 224 (RDS) - Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hjres224rds"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11486ih",
+      "name": "H.R. 11486 (IH) - Federal Underwriting and Energy Lending Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11486ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11469ih",
+      "name": "H.R. 11469 (IH) - Improving Social Determinants of Health Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11469ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11400ih",
+      "name": "H.R. 11400 (IH) - Five and Dime Wealth Tax Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11400ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11483ih",
+      "name": "H.R. 11483 (IH) - Curtis Creek Navigational Certainty Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11483ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11517ih",
+      "name": "H.R. 11517 (IH) - Linking Investors and Nursing Home Quality Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11517ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hres1711ih",
+      "name": "H. Res. 1711 (IH) - Original Resolution urging the President of the United States and the United Nations to give peace a chance by recognizing the Palestinian nation’s right to exist as a sovereign nation-state, with borders to be negotiated, and to support Palestine’s admission to the United Nations as a full member state with voting rights.",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hres1711ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11619ih",
+      "name": "H.R. 11619 (IH) - Paying Accrued Interest of Deposits Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11619ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11488ih",
+      "name": "H.R. 11488 (IH) - Strengthening Access to Contraceptive Care Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11488ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11618ih",
+      "name": "H.R. 11618 (IH) - Preventing License Plate And Tracking Exploitation Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11618ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11481ih",
+      "name": "H.R. 11481 (IH) - Money Follows the Person Permanency Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11481ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11534ih",
+      "name": "H.R. 11534 (IH) - Combating Loneliness Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11534ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11473ih",
+      "name": "H.R. 11473 (IH) - Eid Days Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11473ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11577ih",
+      "name": "H.R. 11577 (IH) - AI Wage Insurance and Worker Transition Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11577ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11622ih",
+      "name": "H.R. 11622 (IH) - Identifying Vulnerabilities in Surveillance Technologies Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11622ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11592ih",
+      "name": "H.R. 11592 (IH) - Transparency and Quality in Pharmaceuticals Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11592ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11617ih",
+      "name": "H.R. 11617 (IH) - Mandatory Groundstop Transparency Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11617ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11528ih",
+      "name": "H.R. 11528 (IH) - Global Climate Displaced Persons Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11528ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11399ih",
+      "name": "H.R. 11399 (IH) - Marijuana Misdemeanor Expungement Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11399ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11616ih",
+      "name": "H.R. 11616 (IH) - Drive Down Your Bill Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11616ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11402ih",
+      "name": "H.R. 11402 (IH) - To amend the Internal Revenue Code of 1986 to establish the gun safe credit, and for other purposes.",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11402ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11480ih",
+      "name": "H.R. 11480 (IH) - Protecting Married Seniors from Impoverishment Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11480ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr3307rds",
+      "name": "H.R. 3307 (RDS) - Eastern Mediterranean Gateway Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr3307rds"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr10334rh",
+      "name": "H.R. 10334 (RH) - EFIN Verification Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr10334rh"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11470ih",
+      "name": "H.R. 11470 (IH) - IMF 16th Quota Increase Authorization Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11470ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11512ih",
+      "name": "H.R. 11512 (IH) - EXIM Risk-Sharing Program Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11512ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11500ih",
+      "name": "H.R. 11500 (IH) - Ukraine Satellite Communications Accountability Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11500ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11579ih",
+      "name": "H.R. 11579 (IH) - Epstein Files Victim and Witness Protection Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11579ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11545ih",
+      "name": "H.R. 11545 (IH) - Future Framework for Nuclear Risk Reduction and Strategic Stability Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11545ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11420ih",
+      "name": "H.R. 11420 (IH) - Gold-Spotted Oak Borer Eradication and Control Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11420ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11484ih",
+      "name": "H.R. 11484 (IH) - Developing a Workforce and Capacity Coordination Plan for the Navy and Coast Guard Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11484ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11489ih",
+      "name": "H.R. 11489 (IH) - Better Utilizing Investments to Leverage Development and Generating Renewable Energy to Electrify the Nation’s Infrastructure and Jobs Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11489ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11472ih",
+      "name": "H.R. 11472 (IH) - Rare disease Advancement, surveillance Research, and Education Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11472ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr11476ih",
+      "name": "H.R. 11476 (IH) - Technological Innovation and Development for the Environment Act",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11476ih"
+    },
+    {
+      "date": "2026-12-25",
+      "form": "CONGRESS",
+      "id": "BILLS-119hr3286rds",
+      "name": "H.R. 3286 (RDS) - Mammoth Cave National Park Boundary Adjustment Act of 2026",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr3286rds"
     }
   ],
   "requeued_unpriced_leads_v1": true
