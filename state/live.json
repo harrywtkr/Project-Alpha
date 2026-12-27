@@ -14832,15 +14832,17 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "last_award_scan": "2026-12-26",
-  "last_congress_scan": "2026-12-26",
-  "last_index_scan": "2026-12-26",
+  "last_award_scan": "2026-12-27",
+  "last_congress_scan": "2026-12-27",
+  "last_index_scan": "2026-12-27",
   "last_scan": {
     "deferred": 0,
-    "errors": [],
+    "errors": [
+      "USAspending: top 100 only; more awards exist"
+    ],
     "pending": 0,
     "processed": 0,
-    "scanned_at": "2026-12-26T22:23:22+00:00"
+    "scanned_at": "2026-12-27T01:52:55+00:00"
   },
   "pending": {},
   "records": [
