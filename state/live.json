@@ -14838,12 +14838,10 @@
   "last_index_scan": "2026-12-28",
   "last_scan": {
     "deferred": 0,
-    "errors": [
-      "USAspending: top 100 only; more awards exist"
-    ],
+    "errors": [],
     "pending": 0,
     "processed": 0,
-    "scanned_at": "2026-12-28T00:02:40+00:00"
+    "scanned_at": "2026-12-28T06:06:31+00:00"
   },
   "pending": {},
   "records": [
