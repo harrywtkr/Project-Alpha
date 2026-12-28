@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-28T06:06:31+00:00**
+Last scan recorded **2026-12-28T16:28:47+00:00**
 
-**0** processed this scan · **0** queued · **0** source issues
+**162** processed this scan · **0** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -14,20 +14,20 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**240** live filing decisions.
+**241** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
 | Financial lead | 2 |
-| Missing evidence | 63 |
+| Missing evidence | 64 |
 | Failed profitable-growth screen | 175 |
 
 ```mermaid
 pie showData
     "Financial lead" : 2
-    "Missing evidence" : 63
+    "Missing evidence" : 64
     "Failed profitable-growth screen" : 175
 ```
 
@@ -38,16 +38,16 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 108 | 105 |
-| operating income | 71 | 99 |
-| prior quarterly growth | 65 | 134 |
-| quarterly revenue | 40 | 85 |
-| free cash flow | 40 | 100 |
-| material risk review | 0 | 240 |
-| Trading 212 Invest availability | 0 | 240 |
-| EV / annual operating income | 1 | 237 |
-| EV / annual sales | 0 | 235 |
-| market cap USD | 11 | 219 |
+| quarterly revenue growth | 108 | 106 |
+| operating income | 71 | 100 |
+| prior quarterly growth | 65 | 135 |
+| quarterly revenue | 40 | 86 |
+| free cash flow | 40 | 101 |
+| material risk review | 0 | 241 |
+| Trading 212 Invest availability | 0 | 241 |
+| EV / annual operating income | 1 | 238 |
+| EV / annual sales | 0 | 236 |
+| market cap USD | 11 | 220 |
 
 <details>
 <summary>Recent rejected filings</summary>
@@ -86,28 +86,29 @@ A filing can appear under several checks.
 
 IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
 
+- **AMSS** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1851491/0001575872-26-000858.txt>)
+  commercialization, commercialization, commercialization
+- **APVO** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1671584/0001193125-26-509266.txt>)
+  commercialization, commercialization
+- **T3 Defense Inc. (0001787518) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1787518/0001185185-26-006243.txt>)
+  patent, commercialization, patent
 - **LTRN** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1763950/0001493152-26-058221.txt>)
   patent, patent, patent
 - **SOAR AI, Inc. (0001853070) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1853070/0001493152-26-058184.txt>)
 - **IntelliCloud Warehouse Holdings Ltd. (0002151855) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2151855/0001213900-26-132543.txt>)
-- **ReadySpaces Industrial Growth Partners, Inc. (0002107094) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2107094/0001213900-26-132380.txt>)
-- **RACC** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2118032/0001193125-26-508731.txt>)
-  commercial launch, commercial launch, commercial launch, commercialization, commercialization, patent
-- **WTF** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1987363/0001140361-26-049474.txt>)
-  patent
 
-- **SBGI** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1971213/0001971213-26-000056.txt>)
+- **MEDS** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2030763/0001493152-26-058358.txt>)
+  patent
+- **BOF** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1962481/0001493152-26-058354.txt>)
+  patent, patent
+- **RIME** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/923601/0001493152-26-058349.txt>)
   patent, patent, patent
-- **INFINITE GROUP INC (0000884650) (Filer)** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/884650/0001829126-26-013760.txt>)
-  annual recurring revenue, Patent
-- **CLRO** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002494.txt>)
-  patent, Patent, patent
-- **VisionWave Holdings, Inc. (0002038439) (Filer)** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2038439/0001731122-26-001545.txt>)
-  commercialization
-- **MINR** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1854816/0001683168-26-009776.txt>)
-  patent, commercialization
-- **CNSP** · 2026-12-23 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1729427/0001683168-26-009769.txt>)
-  First Commercial Sale, First Commercial Sale, First Commercial Sale, commercialization, commercialization, patent
+- **NSPR** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1433607/0001493152-26-058330.txt>)
+  commercial launch, commercialization, commercialization, commercial launch
+- **MIRA** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1904286/0001493152-26-058327.txt>)
+  commercialization, patent, patent
+- **TNXP** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1430306/0001493152-26-058301.txt>)
+  Patent, Patent, Patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
