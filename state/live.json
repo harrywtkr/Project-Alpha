@@ -14157,6 +14157,7 @@
     "AWARD-CONT_AWD_NNM16AA12C_8000_-NONE-_-NONE-": "2026-12-11",
     "AWARD-CONT_AWD_SAQMMA17C0079_1900_-NONE-_-NONE-": "2026-12-13",
     "AWARD-CONT_AWD_SAQMMA17C0178_1900_-NONE-_-NONE-": "2026-12-12",
+    "BILLS-109hr4912rh": "2026-12-28",
     "BILLS-109sres124is": "2026-12-17",
     "BILLS-115hr2252ih": "2026-12-15",
     "BILLS-115hr2257ih": "2026-12-15",
@@ -14832,15 +14833,17 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "last_award_scan": "2026-12-27",
-  "last_congress_scan": "2026-12-27",
-  "last_index_scan": "2026-12-27",
+  "last_award_scan": "2026-12-28",
+  "last_congress_scan": "2026-12-28",
+  "last_index_scan": "2026-12-28",
   "last_scan": {
     "deferred": 0,
-    "errors": [],
+    "errors": [
+      "USAspending: top 100 only; more awards exist"
+    ],
     "pending": 0,
     "processed": 0,
-    "scanned_at": "2026-12-27T20:12:52+00:00"
+    "scanned_at": "2026-12-28T00:02:40+00:00"
   },
   "pending": {},
   "records": [
@@ -278242,6 +278245,14 @@
       "name": "H.R. 3286 (RDS) - Mammoth Cave National Park Boundary Adjustment Act of 2026",
       "status": "BILL_LEAD_ONLY",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr3286rds"
+    },
+    {
+      "date": "2026-12-27",
+      "form": "CONGRESS",
+      "id": "BILLS-109hr4912rh",
+      "name": "H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006",
+      "status": "BILL_LEAD_ONLY",
+      "url": "https://www.govinfo.gov/app/details/BILLS-109hr4912rh"
     }
   ],
   "requeued_unpriced_leads_v1": true

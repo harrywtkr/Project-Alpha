@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-27T20:12:52+00:00**
+Last scan recorded **2026-12-28T00:02:40+00:00**
 
-**0** processed this scan · **0** queued · **0** source issues
+**0** processed this scan · **0** queued · **1** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -118,10 +118,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
+- **H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006** · 2026-12-27 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-109hr4912rh>)
 - **H. Res. 1711 (IH) - Original Resolution urging the President of the United States and the United Nations to give peace a chance by recognizing the Palestinian nation’s right to exist as a sovereign nation-state, with borders to be negotiated, and to support Palestine’s admission to the United Nation** · 2026-12-25 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hres1711ih>)
 - **H.R. 3307 (RDS) - Eastern Mediterranean Gateway Act** · 2026-12-25 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr3307rds>)
 - **H.R. 3286 (RDS) - Mammoth Cave National Park Boundary Adjustment Act of 2026** · 2026-12-25 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr3286rds>)
-- **H.R. 11622 (IH) - Identifying Vulnerabilities in Surveillance Technologies Act** · 2026-12-25 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr11622ih>)
 
 - **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026** · 2026-12-17 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on>)
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
@@ -142,6 +142,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- USAspending: top 100 only; more awards exist
 
 [Full research ledger](state/live.json)
