@@ -2,9 +2,11 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-29T13:36:44+00:00**
+Last scan recorded **2026-12-29T13:52:28+00:00**
 
-**7** processed this scan · **0** queued · **0** source issues
+**4** processed this scan · **0** queued · **1** source issues
+
+**1** existing filings rechecked with newer closing prices.
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -22,15 +24,15 @@ No fully qualified or high-priority candidates in the live ledger.
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
-| Financial lead | 2 |
+| Financial lead | 1 |
 | Missing evidence | 67 |
-| Failed profitable-growth screen | 175 |
+| Failed profitable-growth screen | 176 |
 
 ```mermaid
 pie showData
-    "Financial lead" : 2
+    "Financial lead" : 1
     "Missing evidence" : 67
-    "Failed profitable-growth screen" : 175
+    "Failed profitable-growth screen" : 176
 ```
 
 
@@ -81,8 +83,6 @@ A filing can appear under several checks.
 
 - **BUKS** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt>)
   Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability
-- **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
-  Missing evidence — EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability
 
 ## Early companies and commercial signals
 
@@ -146,6 +146,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- Valuation recheck BUKS: HTTPError
 
 [Full research ledger](state/live.json)

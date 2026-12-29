@@ -6939,6 +6939,8 @@
     "0001213900-26-133346": "2026-12-29",
     "0001213900-26-133348": "2026-12-29",
     "0001213900-26-133349": "2026-12-29",
+    "0001213900-26-133351": "2026-12-29",
+    "0001213900-26-133353": "2026-12-29",
     "0001214659-26-015090": "2026-12-15",
     "0001214659-26-015106": "2026-12-15",
     "0001214659-26-015109": "2026-12-12",
@@ -7741,6 +7743,7 @@
     "0001331754-26-000253": "2026-12-17",
     "0001331754-26-000255": "2026-12-22",
     "0001331754-26-000258": "2026-12-28",
+    "0001331754-26-000260": "2026-12-29",
     "0001331757-26-000217": "2026-12-16",
     "0001331757-26-000221": "2026-12-16",
     "0001331757-26-000223": "2026-12-17",
@@ -11743,6 +11746,7 @@
     "0001654954-26-010856": "2026-12-29",
     "0001654954-26-010858": "2026-12-29",
     "0001654954-26-010860": "2026-12-29",
+    "0001654954-26-010862": "2026-12-29",
     "0001655286-26-000002": "2026-12-16",
     "0001655286-26-000004": "2026-12-17",
     "0001655286-26-000006": "2026-12-17",
@@ -15302,10 +15306,13 @@
   "last_index_scan": "2026-12-29",
   "last_scan": {
     "deferred": 0,
-    "errors": [],
+    "errors": [
+      "Valuation recheck BUKS: HTTPError"
+    ],
     "pending": 0,
-    "processed": 7,
-    "scanned_at": "2026-12-29T13:36:44+00:00",
+    "processed": 4,
+    "scanned_at": "2026-12-29T13:52:28+00:00",
+    "valuation_rechecks": 1,
     "warnings": []
   },
   "pending": {},
@@ -286488,7 +286495,224 @@
       "status": "CATALYST_LEAD",
       "ticker": "CARL",
       "url": "https://www.sec.gov/Archives/edgar/data/1794546/0001794546-26-000028.txt"
+    },
+    {
+      "cik": 1967631,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001213900-26-133351",
+      "name": "Jinxin Technology Holding Co (0001967631) (Filer)",
+      "path": "edgar/data/1967631/0001213900-26-133351.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "NAMI",
+      "url": "https://www.sec.gov/Archives/edgar/data/1967631/0001213900-26-133351.txt"
+    },
+    {
+      "cik": 1005516,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001213900-26-133353",
+      "name": "BOS BETTER ONLINE SOLUTIONS LTD (0001005516) (Filer)",
+      "path": "edgar/data/1005516/0001213900-26-133353.txt",
+      "signals": {
+        "risk": [
+          "going concern"
+        ]
+      },
+      "status": "NO_TRIGGER",
+      "ticker": "BOSC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1005516/0001213900-26-133353.txt"
+    },
+    {
+      "cik": 1331754,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001331754-26-000260",
+      "name": "Federal Home Loan Bank of Indianapolis (0001331754) (Filer)",
+      "path": "edgar/data/1331754/0001331754-26-000260.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1331754/0001331754-26-000260.txt"
+    },
+    {
+      "cik": 839923,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001654954-26-010862",
+      "name": "VODAFONE GROUP PUBLIC LTD CO (0000839923) (Filer)",
+      "path": "edgar/data/839923/0001654954-26-010862.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/839923/0001654954-26-010862.txt"
+    },
+    {
+      "cik": 1327688,
+      "date": "2026-12-04",
+      "decision": {
+        "alternative_routes": [],
+        "failed": [
+          "20-session price runup"
+        ],
+        "missing": [
+          "EV / annual sales",
+          "EV / annual operating income",
+          "material risk review",
+          "Trading 212 Invest availability"
+        ],
+        "passed": [
+          "fresh reporting period",
+          "market cap USD",
+          "median daily dollar volume",
+          "quarterly revenue",
+          "quarterly revenue growth",
+          "prior quarterly growth",
+          "cash runway",
+          "operating income",
+          "free cash flow",
+          "share dilution"
+        ],
+        "verdict": "REJECT_GROWTH"
+      },
+      "form": "10-Q",
+      "id": "0001327688-26-000025",
+      "metrics": {
+        "annual_op_income": 4256000,
+        "annual_revenue": 273602000,
+        "cash": 15763000,
+        "debt": null,
+        "dilution": 0.007246376811594235,
+        "ev_op": null,
+        "ev_sales": null,
+        "evidence": [
+          {
+            "accn": "0001327688-26-000025",
+            "end": "2026-10-31",
+            "filed": "2026-12-04",
+            "start": "2026-08-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 86120000
+          },
+          {
+            "accn": "0001327688-26-000025",
+            "end": "2025-10-31",
+            "filed": "2026-12-04",
+            "start": "2025-08-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 67625000
+          },
+          {
+            "accn": "0001327688-26-000020",
+            "end": "2026-07-31",
+            "filed": "2026-09-04",
+            "start": "2026-05-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 83228000
+          },
+          {
+            "accn": "0001327688-26-000020",
+            "end": "2025-07-31",
+            "filed": "2026-09-04",
+            "start": "2025-05-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 66364000
+          },
+          {
+            "accn": "0001327688-26-000025",
+            "end": "2026-10-31",
+            "filed": "2026-12-04",
+            "start": "2026-08-01",
+            "tag": "OperatingIncomeLoss",
+            "val": 4551000
+          },
+          {
+            "accn": "0001327688-26-000025",
+            "end": "2026-10-31",
+            "filed": "2026-12-04",
+            "start": null,
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "val": 15763000
+          },
+          {
+            "accn": "0001327688-26-000025",
+            "end": "2026-11-30",
+            "filed": "2026-12-04",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 27800000
+          },
+          {
+            "accn": "0001193125-25-312961",
+            "end": "2025-12-01",
+            "filed": "2025-12-09",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 27600000
+          },
+          {
+            "accn": "0001327688-26-000025",
+            "end": "2026-10-31",
+            "filed": "2026-12-04",
+            "start": "2026-02-01",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "val": 26335000
+          },
+          {
+            "accn": "0001327688-26-000025",
+            "end": "2026-10-31",
+            "filed": "2026-12-04",
+            "start": "2026-02-01",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "val": 5464000
+          },
+          {
+            "accn": "0001327688-26-000009",
+            "end": "2026-01-31",
+            "filed": "2026-04-03",
+            "start": "2025-02-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 273602000
+          },
+          {
+            "accn": "0001327688-26-000009",
+            "end": "2026-01-31",
+            "filed": "2026-04-03",
+            "start": "2025-02-01",
+            "tag": "OperatingIncomeLoss",
+            "val": 4256000
+          }
+        ],
+        "fcf": 20871000,
+        "growth": 0.27349353049907577,
+        "liquidity": 9427251.239999998,
+        "market_cap": 703618000.0,
+        "op_income": 4551000,
+        "period_age": 59,
+        "period_end": "2026-10-31",
+        "price_date": "2026-12-28",
+        "prior_growth": 0.254113676089446,
+        "return60": 0.2185844968704862,
+        "revenue": 86120000,
+        "risk_clear": null,
+        "runup20": 0.42350956130483675,
+        "runway": 999,
+        "share_count_date": "2026-11-30",
+        "shares": 27800000,
+        "t212": null
+      },
+      "name": "OOMA INC",
+      "path": "edgar/data/1327688/0001327688-26-000025.txt",
+      "status": "REJECT_GROWTH",
+      "ticker": "OOMA",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt",
+      "valuation_reviewed_on": "2026-12-29"
     }
   ],
-  "requeued_unpriced_leads_v1": true
+  "requeued_unpriced_leads_v1": true,
+  "valuation_attempts": {
+    "0000015847-26-000055": "2026-12-29",
+    "0001327688-26-000025": "2026-12-29"
+  }
 }
