@@ -2,11 +2,11 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-29T13:52:28+00:00**
+Last scan recorded **2026-12-29T14:03:34+00:00**
 
-**4** processed this scan · **0** queued · **1** source issues
+**10** processed this scan · **0** queued · **2** source issues
 
-**1** existing filings rechecked with newer closing prices.
+**2** existing filings rechecked with newer closing prices.
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -16,6 +16,20 @@ Last scan recorded **2026-12-29T13:52:28+00:00**
 
 No fully qualified or high-priority candidates in the live ledger.
 
+### Latest valuation rechecks
+
+- **FEIM** · 2026-12-15 · [Original source](<https://www.sec.gov/Archives/edgar/data/39020/0001185185-26-006053.txt>)
+  Valuation rechecked using the 2026-12-28 close. Failed checks: share dilution, 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+- **P** · 2026-12-09 · [Original source](<https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt>)
+  Valuation rechecked using the 2026-12-28 close. Failed checks: market cap USD. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+- **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
+  Valuation rechecked using the 2026-12-28 close. Failed checks: 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+
+### Independently checked liquidity
+
+- **BUKS** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt>)
+  Median daily turnover: $381,960 through 2026-12-28. Source: https://stockanalysis.com/quote/otc/BUKS/history/
+
 ## Screening outcomes
 
 **244** live filing decisions.
@@ -24,15 +38,14 @@ No fully qualified or high-priority candidates in the live ledger.
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
-| Financial lead | 1 |
+| Financial lead | 0 |
 | Missing evidence | 67 |
-| Failed profitable-growth screen | 176 |
+| Failed profitable-growth screen | 177 |
 
 ```mermaid
 pie showData
-    "Financial lead" : 1
     "Missing evidence" : 67
-    "Failed profitable-growth screen" : 176
+    "Failed profitable-growth screen" : 177
 ```
 
 
@@ -81,13 +94,15 @@ A filing can appear under several checks.
 
 ### Financial watchlist
 
-- **BUKS** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt>)
-  Missing evidence — market cap USD, median daily dollar volume, EV / annual sales, EV / annual operating income, 20-session price runup, material risk review, Trading 212 Invest availability
+No entries recorded.
+
 
 ## Early companies and commercial signals
 
 IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
 
+- **Veraxa Biotech AG - Post de-SPAC (0002079109) (Filer)** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2079109/0001829126-26-013890.txt>)
+  commercial launch, commercial launch, commercial launch, Patent, patent, Commercialization
 - **ELPW** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2015691/0001493152-26-058548.txt>)
   commercialization, commercialization, Patent
 - **Lavenzia Corp (0002166689) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2166689/0002166689-26-000003.txt>)
@@ -98,20 +113,19 @@ IPOs and company-reported product or customer milestones can appear here before 
   customer deployments, commercialization, commercialization, patent
 - **Soteria Battery Innovation Group Inc. (0001807687) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1807687/0001213900-26-133301.txt>)
   commercial launch, commercial launch, Commercial Launch, patent, patent, commercialization
-- **TMS** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2048951/0001193125-26-511076.txt>)
 
 - **CARL** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1794546/0001794546-26-000028.txt>)
   Patent, patent, Patent
+- **CLRO** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002511.txt>)
+  patent, patent, patent
 - **BETRF** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1464165/0001477932-26-007777.txt>)
   patent, patent, patent
 - **CMND** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1892500/0001213900-26-133348.txt>)
   patent
 - **GRAN** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2027722/0001213900-26-133341.txt>)
   patent
-- **SEED** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1321851/0001104659-26-141168.txt>)
-  commercialization, commercialization
-- **Rigetti Computing, Inc. (0001838359) (Filer)** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1838359/0001104659-26-141165.txt>)
-  customer deployments
+- **AXM** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2130999/0001193125-26-511430.txt>)
+  Patent, Patent, patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -146,6 +160,7 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-- Valuation recheck BUKS: HTTPError
+- Price BUKS: HTTP 404
+- Trading 212 BUKS: HTTPError
 
 [Full research ledger](state/live.json)

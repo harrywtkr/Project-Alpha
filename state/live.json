@@ -54,7 +54,7 @@
     "0000014846-26-000052": "2026-12-16",
     "0000014930-26-000141": "2026-12-13",
     "0000015615-26-000152": "2026-12-16",
-    "0000015847-26-000055": "2026-12-15",
+    "0000015847-26-000055": "2026-12-29",
     "0000015847-26-000056": "2026-12-16",
     "0000016160-26-000049": "2026-12-20",
     "0000016732-26-000040": "2026-12-16",
@@ -1166,6 +1166,7 @@
     "0000933267-26-000115": "2026-12-23",
     "0000933267-26-000117": "2026-12-28",
     "0000933267-26-000119": "2026-12-28",
+    "0000933267-26-000121": "2026-12-29",
     "0000934549-26-000053": "2026-12-16",
     "0000935596-26-000035": "2026-12-16",
     "0000935596-26-000036": "2026-12-16",
@@ -2867,6 +2868,7 @@
     "0001104659-26-141168": "2026-12-29",
     "0001104659-26-141169": "2026-12-29",
     "0001104659-26-141170": "2026-12-29",
+    "0001104659-26-141180": "2026-12-29",
     "0001105078-26-000002": "2026-12-18",
     "0001105838-26-000011": "2026-12-17",
     "0001105838-26-000014": "2026-12-19",
@@ -3419,6 +3421,7 @@
     "0001174947-26-001060": "2026-12-23",
     "0001174947-26-001063": "2026-12-25",
     "0001174947-26-001065": "2026-12-25",
+    "0001174947-26-001068": "2026-12-29",
     "0001175454-26-000071": "2026-12-21",
     "0001175680-26-000047": "2026-12-17",
     "0001176256-26-000106": "2026-12-23",
@@ -5919,6 +5922,7 @@
     "0001193125-26-511249": "2026-12-29",
     "0001193125-26-511260": "2026-12-29",
     "0001193125-26-511287": "2026-12-29",
+    "0001193125-26-511430": "2026-12-29",
     "0001193202-26-000013": "2026-12-17",
     "0001193805-26-001582": "2026-12-16",
     "0001193805-26-001583": "2026-12-16",
@@ -8067,6 +8071,7 @@
     "0001435109-26-000179": "2026-12-24",
     "0001435109-26-000180": "2026-12-24",
     "0001435109-26-000181": "2026-12-24",
+    "0001435109-26-000182": "2026-12-29",
     "0001435618-26-000013": "2026-12-24",
     "0001435648-26-000039": "2026-12-16",
     "0001435941-26-000002": "2026-12-20",
@@ -10189,6 +10194,7 @@
     "0001581760-26-000219": "2026-12-19",
     "0001581760-26-000221": "2026-12-19",
     "0001582328-26-000019": "2026-12-23",
+    "0001582883-26-000010": "2026-12-29",
     "0001583139-26-000002": "2026-12-16",
     "0001583179-26-000011": "2026-12-16",
     "0001583708-26-000064": "2026-12-12",
@@ -12373,6 +12379,7 @@
     "0001753926-26-002481": "2026-12-24",
     "0001753926-26-002494": "2026-12-23",
     "0001753926-26-002495": "2026-12-23",
+    "0001753926-26-002511": "2026-12-29",
     "0001754028-26-000002": "2026-12-17",
     "0001754045-26-000012": "2026-12-19",
     "0001754045-26-000014": "2026-12-24",
@@ -12898,6 +12905,7 @@
     "0001829126-26-013858": "2026-12-29",
     "0001829126-26-013859": "2026-12-29",
     "0001829126-26-013861": "2026-12-29",
+    "0001829126-26-013890": "2026-12-29",
     "0001829353-26-000023": "2026-12-18",
     "0001829655-26-000083": "2026-12-16",
     "0001829655-26-000086": "2026-12-24",
@@ -13403,6 +13411,7 @@
     "0001938537-26-000008": "2026-12-16",
     "0001938861-26-000032": "2026-12-15",
     "0001939433-26-000194": "2026-12-15",
+    "0001939433-26-000206": "2026-12-29",
     "0001940272-26-000036": "2026-12-15",
     "0001940653-26-000009": "2026-12-23",
     "0001940842-26-000012": "2026-12-20",
@@ -15307,12 +15316,13 @@
   "last_scan": {
     "deferred": 0,
     "errors": [
-      "Valuation recheck BUKS: HTTPError"
+      "Price BUKS: HTTP 404",
+      "Trading 212 BUKS: HTTPError"
     ],
     "pending": 0,
-    "processed": 4,
-    "scanned_at": "2026-12-29T13:52:28+00:00",
-    "valuation_rechecks": 1,
+    "processed": 10,
+    "scanned_at": "2026-12-29T14:03:34+00:00",
+    "valuation_rechecks": 2,
     "warnings": []
   },
   "pending": {},
@@ -286708,11 +286718,866 @@
       "ticker": "OOMA",
       "url": "https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt",
       "valuation_reviewed_on": "2026-12-29"
+    },
+    {
+      "cik": 15847,
+      "date": "2026-12-11",
+      "decision": {
+        "alternative_routes": [],
+        "failed": [],
+        "missing": [
+          "market cap USD",
+          "median daily dollar volume",
+          "EV / annual sales",
+          "EV / annual operating income",
+          "20-session price runup",
+          "material risk review",
+          "Trading 212 Invest availability"
+        ],
+        "passed": [
+          "fresh reporting period",
+          "quarterly revenue",
+          "quarterly revenue growth",
+          "prior quarterly growth",
+          "cash runway",
+          "operating income",
+          "free cash flow",
+          "share dilution"
+        ],
+        "verdict": "REVIEW_MISSING"
+      },
+      "form": "10-Q",
+      "id": "0000015847-26-000055",
+      "metrics": {
+        "annual_op_income": 28453000,
+        "annual_revenue": 97967000,
+        "cash": 28099000,
+        "debt": 26545000,
+        "dilution": -0.017077054183261886,
+        "evidence": [
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": "2026-08-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 34317000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2025-10-31",
+            "filed": "2026-12-11",
+            "start": "2025-08-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 23251000
+          },
+          {
+            "accn": "0000015847-26-000042",
+            "end": "2026-07-31",
+            "filed": "2026-09-11",
+            "start": "2026-05-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 30781000
+          },
+          {
+            "accn": "0000015847-26-000042",
+            "end": "2025-07-31",
+            "filed": "2026-09-11",
+            "start": "2025-05-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 20125000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": "2026-08-01",
+            "tag": "OperatingIncomeLoss",
+            "val": 12999000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": null,
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "val": 28099000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": null,
+            "tag": "LongTermDebtCurrent",
+            "val": 3883000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": null,
+            "tag": "LongTermDebtNoncurrent",
+            "val": 22662000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-12-11",
+            "filed": "2026-12-11",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 63181306
+          },
+          {
+            "accn": "0000015847-25-000021",
+            "end": "2025-12-05",
+            "filed": "2025-12-11",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 64279002
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": "2026-05-01",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "val": 4804000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": "2026-05-01",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "val": 4536000
+          },
+          {
+            "accn": "0000015847-26-000020",
+            "end": "2026-04-30",
+            "filed": "2026-07-08",
+            "start": "2025-05-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 97967000
+          },
+          {
+            "accn": "0000015847-26-000020",
+            "end": "2026-04-30",
+            "filed": "2026-07-08",
+            "start": "2025-05-01",
+            "tag": "OperatingIncomeLoss",
+            "val": 28453000
+          }
+        ],
+        "fcf": 268000,
+        "growth": 0.4759365188594038,
+        "op_income": 12999000,
+        "period_age": 41,
+        "period_end": "2026-10-31",
+        "prior_growth": 0.5294906832298136,
+        "revenue": 34317000,
+        "risk_clear": null,
+        "runway": 999,
+        "share_count_date": "2026-12-11",
+        "shares": 63181306,
+        "t212": null
+      },
+      "name": "BUTLER NATIONAL CORP (0000015847) (Filer)",
+      "path": "edgar/data/15847/0000015847-26-000055.txt",
+      "status": "FINANCIAL_LEAD",
+      "ticker": "BUKS",
+      "url": "https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt"
+    },
+    {
+      "cik": 1867181,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001435109-26-000182",
+      "insider": {
+        "issuer_cik": "0001777677",
+        "issuer_ticker": "NONE",
+        "purchase_value_usd_unverified_currency": 499.999665,
+        "transactions": 1
+      },
+      "name": "Staloch Alison (0001867181) (Reporting)",
+      "path": "edgar/data/1867181/0001435109-26-000182.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "NONE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1867181/0001435109-26-000182.txt"
+    },
+    {
+      "cik": 2079109,
+      "date": "2026-12-29",
+      "form": "F-1",
+      "id": "0001829126-26-013890",
+      "name": "Veraxa Biotech AG - Post de-SPAC (0002079109) (Filer)",
+      "path": "edgar/data/2079109/0001829126-26-013890.txt",
+      "signals": {
+        "commercial": [
+          "commercial launch",
+          "commercial launch",
+          "commercial launch"
+        ],
+        "contract": [
+          "entered into August 8, 2024, later assumed by the Company pursuant to the Assignment, Assumption and Amendment Agreement",
+          "entered into a Warrant Limited Waiver and Note Amendment (the “Warrant Limited Waiver”) and a Warrant Exchange Agreement",
+          "entered into a Collaboration and License Agreement (the “License Agreement"
+        ],
+        "risk": [
+          "material weakness",
+          "material weakness",
+          "material weakness"
+        ],
+        "technology": [
+          "Patent",
+          "patent",
+          "Commercialization"
+        ]
+      },
+      "status": "IPO_LEAD",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/2079109/0001829126-26-013890.txt"
+    },
+    {
+      "cik": 933267,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0000933267-26-000121",
+      "name": "IRSA INVESTMENTS & REPRESENTATIONS INC (0000933267) (Filer)",
+      "path": "edgar/data/933267/0000933267-26-000121.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "IRS",
+      "url": "https://www.sec.gov/Archives/edgar/data/933267/0000933267-26-000121.txt"
+    },
+    {
+      "cik": 1582883,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001582883-26-000010",
+      "insider": {
+        "issuer_cik": "0000910073",
+        "issuer_ticker": "NYSE:FLG",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Smith Lee Matthew (0001582883) (Reporting)",
+      "path": "edgar/data/1582883/0001582883-26-000010.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "NYSE:FLG",
+      "url": "https://www.sec.gov/Archives/edgar/data/1582883/0001582883-26-000010.txt"
+    },
+    {
+      "cik": 866374,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001104659-26-141180",
+      "name": "FLEX LTD. (0000866374) (Filer)",
+      "path": "edgar/data/866374/0001104659-26-141180.txt",
+      "signals": {
+        "contract": [
+          "entered into a Credit Agreement, dated as of November 17, 2026 (the “Credit Agreement",
+          "entered into Amendment No. 1 to the Credit Agreement",
+          "entered into the Credit Agreement"
+        ],
+        "policy": [
+          "Executive Order"
+        ],
+        "risk": [
+          "going concern",
+          "going concern"
+        ],
+        "technology": [
+          "Patent",
+          "Patent",
+          "patent"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "FLEX",
+      "url": "https://www.sec.gov/Archives/edgar/data/866374/0001104659-26-141180.txt"
+    },
+    {
+      "cik": 1939433,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001939433-26-000206",
+      "name": "Cohen & Steers Income Opportunities REIT, Inc. (0001939433) (Filer)",
+      "path": "edgar/data/1939433/0001939433-26-000206.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1939433/0001939433-26-000206.txt"
+    },
+    {
+      "cik": 1681206,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001174947-26-001068",
+      "name": "NI Holdings, Inc. (0001681206) (Filer)",
+      "path": "edgar/data/1681206/0001174947-26-001068.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "NODK",
+      "url": "https://www.sec.gov/Archives/edgar/data/1681206/0001174947-26-001068.txt"
+    },
+    {
+      "cik": 2130999,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001193125-26-511430",
+      "name": "Axiom Solutions International, Inc. (0002130999) (Filer)",
+      "path": "edgar/data/2130999/0001193125-26-511430.txt",
+      "signals": {
+        "contract": [
+          "entered into a Credit Agreement, dated as of November 17, 2026 (the “Credit Agreement",
+          "entered into Amendment No. 1 to the Credit Agreement",
+          "entered into the Credit Agreement"
+        ],
+        "policy": [
+          "Executive Order"
+        ],
+        "risk": [
+          "going concern",
+          "going concern"
+        ],
+        "technology": [
+          "Patent",
+          "Patent",
+          "patent"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "AXM",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130999/0001193125-26-511430.txt"
+    },
+    {
+      "cik": 840715,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001753926-26-002511",
+      "name": "CLEARONE INC (0000840715) (Filer)",
+      "path": "edgar/data/840715/0001753926-26-002511.txt",
+      "signals": {
+        "contract": [
+          "entered into an Agreement"
+        ],
+        "risk": [
+          "substantial doubt",
+          "going concern"
+        ],
+        "technology": [
+          "patent",
+          "patent",
+          "patent"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "CLRO",
+      "url": "https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002511.txt"
+    },
+    {
+      "cik": 39020,
+      "date": "2026-12-15",
+      "decision": {
+        "alternative_routes": [],
+        "failed": [
+          "share dilution",
+          "20-session price runup"
+        ],
+        "missing": [
+          "EV / annual sales",
+          "EV / annual operating income",
+          "material risk review",
+          "Trading 212 Invest availability"
+        ],
+        "passed": [
+          "fresh reporting period",
+          "market cap USD",
+          "median daily dollar volume",
+          "quarterly revenue",
+          "quarterly revenue growth",
+          "prior quarterly growth",
+          "cash runway",
+          "operating income",
+          "free cash flow"
+        ],
+        "verdict": "REJECT_GROWTH"
+      },
+      "form": "10-Q",
+      "id": "0001185185-26-006053",
+      "metrics": {
+        "annual_op_income": -3001000,
+        "annual_revenue": 63227000,
+        "cash": 18345000,
+        "debt": null,
+        "dilution": 0.15310237728975085,
+        "ev_op": null,
+        "ev_sales": null,
+        "evidence": [
+          {
+            "accn": "0001185185-26-006053",
+            "end": "2026-10-31",
+            "filed": "2026-12-15",
+            "start": "2026-08-01",
+            "tag": "Revenues",
+            "val": 23095000
+          },
+          {
+            "accn": "0001185185-26-006053",
+            "end": "2025-10-31",
+            "filed": "2026-12-15",
+            "start": "2025-08-01",
+            "tag": "Revenues",
+            "val": 17127000
+          },
+          {
+            "accn": "0001185185-26-003983",
+            "end": "2026-07-31",
+            "filed": "2026-09-14",
+            "start": "2026-05-01",
+            "tag": "Revenues",
+            "val": 23451000
+          },
+          {
+            "accn": "0001185185-26-003983",
+            "end": "2025-07-31",
+            "filed": "2026-09-14",
+            "start": "2025-05-01",
+            "tag": "Revenues",
+            "val": 13812000
+          },
+          {
+            "accn": "0001185185-26-006053",
+            "end": "2026-10-31",
+            "filed": "2026-12-15",
+            "start": "2026-08-01",
+            "tag": "OperatingIncomeLoss",
+            "val": 6293000
+          },
+          {
+            "accn": "0001185185-26-006053",
+            "end": "2026-10-31",
+            "filed": "2026-12-15",
+            "start": null,
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "val": 18345000
+          },
+          {
+            "accn": "0001185185-26-006053",
+            "end": "2026-12-09",
+            "filed": "2026-12-15",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 11274628
+          },
+          {
+            "accn": "0001185185-25-002057",
+            "end": "2025-12-10",
+            "filed": "2025-12-15",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 9777647
+          },
+          {
+            "accn": "0001185185-26-006053",
+            "end": "2026-10-31",
+            "filed": "2026-12-15",
+            "start": "2026-05-01",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "val": 12389000
+          },
+          {
+            "accn": "0001185185-26-006053",
+            "end": "2026-10-31",
+            "filed": "2026-12-15",
+            "start": "2026-05-01",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "val": 1444000
+          },
+          {
+            "accn": "0001185185-26-002997",
+            "end": "2026-04-30",
+            "filed": "2026-07-17",
+            "start": "2025-05-01",
+            "tag": "Revenues",
+            "val": 63227000
+          },
+          {
+            "accn": "0001185185-26-002997",
+            "end": "2026-04-30",
+            "filed": "2026-07-17",
+            "start": "2025-05-01",
+            "tag": "OperatingIncomeLoss",
+            "val": -3001000
+          }
+        ],
+        "fcf": 10945000,
+        "growth": 0.3484556548140363,
+        "liquidity": 17723524.555,
+        "market_cap": 1051359061.0,
+        "op_income": 6293000,
+        "period_age": 59,
+        "period_end": "2026-10-31",
+        "price_date": "2026-12-28",
+        "prior_growth": 0.6978714161598609,
+        "return60": 0.08254005107963769,
+        "revenue": 23095000,
+        "risk_clear": null,
+        "runup20": 0.5872340425531914,
+        "runway": 999,
+        "shares": 11274628,
+        "t212": null
+      },
+      "name": "FREQUENCY ELECTRONICS INC (0000039020) (Filer)",
+      "path": "edgar/data/39020/0001185185-26-006053.txt",
+      "status": "REJECT_GROWTH",
+      "ticker": "FEIM",
+      "url": "https://www.sec.gov/Archives/edgar/data/39020/0001185185-26-006053.txt",
+      "valuation_reviewed_on": "2026-12-29"
+    },
+    {
+      "cik": 1474432,
+      "date": "2026-12-09",
+      "decision": {
+        "alternative_routes": [],
+        "failed": [
+          "market cap USD"
+        ],
+        "missing": [
+          "EV / annual sales",
+          "EV / annual operating income",
+          "material risk review",
+          "Trading 212 Invest availability"
+        ],
+        "passed": [
+          "fresh reporting period",
+          "median daily dollar volume",
+          "quarterly revenue",
+          "quarterly revenue growth",
+          "prior quarterly growth",
+          "cash runway",
+          "operating income",
+          "free cash flow",
+          "share dilution",
+          "20-session price runup"
+        ],
+        "verdict": "REJECT_GROWTH"
+      },
+      "form": "10-Q",
+      "id": "0001474432-26-000114",
+      "metrics": {
+        "annual_op_income": 114816000,
+        "annual_revenue": 3662843000,
+        "cash": 653927000,
+        "debt": null,
+        "dilution": 0.013458226996346356,
+        "ev_op": null,
+        "ev_sales": null,
+        "evidence": [
+          {
+            "accn": "0001474432-26-000114",
+            "end": "2026-11-01",
+            "filed": "2026-12-09",
+            "start": "2026-08-03",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "val": 1459791000
+          },
+          {
+            "accn": "0001474432-26-000114",
+            "end": "2025-11-02",
+            "filed": "2026-12-09",
+            "start": "2025-08-04",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "val": 964453000
+          },
+          {
+            "accn": "0001474432-26-000088",
+            "end": "2026-08-02",
+            "filed": "2026-09-04",
+            "start": "2026-05-04",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "val": 1185898000
+          },
+          {
+            "accn": "0001474432-26-000088",
+            "end": "2025-08-03",
+            "filed": "2026-09-04",
+            "start": "2025-05-05",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "val": 861002000
+          },
+          {
+            "accn": "0001474432-26-000114",
+            "end": "2026-11-01",
+            "filed": "2026-12-09",
+            "start": "2026-08-03",
+            "tag": "OperatingIncomeLoss",
+            "val": 150057000
+          },
+          {
+            "accn": "0001474432-26-000114",
+            "end": "2026-11-01",
+            "filed": "2026-12-09",
+            "start": null,
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "val": 653927000
+          },
+          {
+            "accn": "0001474432-26-000114",
+            "end": "2026-12-02",
+            "filed": "2026-12-09",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 334615174
+          },
+          {
+            "accn": "0001474432-25-000065",
+            "end": "2025-12-03",
+            "filed": "2025-12-10",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 330171649
+          },
+          {
+            "accn": "0001474432-26-000114",
+            "end": "2026-11-01",
+            "filed": "2026-12-09",
+            "start": "2026-02-02",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "val": 486547000
+          },
+          {
+            "accn": "0001474432-26-000114",
+            "end": "2026-11-01",
+            "filed": "2026-12-09",
+            "start": "2026-02-02",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "val": 347551000
+          },
+          {
+            "accn": "0001474432-26-000027",
+            "end": "2026-02-01",
+            "filed": "2026-03-25",
+            "start": "2025-02-03",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "val": 3662843000
+          },
+          {
+            "accn": "0001474432-26-000027",
+            "end": "2026-02-01",
+            "filed": "2026-03-25",
+            "start": "2025-02-03",
+            "tag": "OperatingIncomeLoss",
+            "val": 114816000
+          }
+        ],
+        "fcf": 138996000,
+        "growth": 0.5135947526732769,
+        "liquidity": 258168831.945,
+        "market_cap": 46096586370.24,
+        "op_income": 150057000,
+        "period_age": 58,
+        "period_end": "2026-11-01",
+        "price_date": "2026-12-28",
+        "prior_growth": 0.37734639408503123,
+        "return60": 0.027293064876957374,
+        "revenue": 1459791000,
+        "risk_clear": null,
+        "runup20": 0.3559055118110237,
+        "runway": 999,
+        "share_count_date": "2026-12-02",
+        "shares": 334615174,
+        "t212": null
+      },
+      "name": "Everpure, Inc. (0001474432) (Filer)",
+      "path": "edgar/data/1474432/0001474432-26-000114.txt",
+      "status": "REJECT_GROWTH",
+      "ticker": "P",
+      "url": "https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt",
+      "valuation_reviewed_on": "2026-12-29"
+    },
+    {
+      "cik": 15847,
+      "date": "2026-12-11",
+      "decision": {
+        "alternative_routes": [],
+        "failed": [
+          "median daily dollar volume"
+        ],
+        "missing": [
+          "market cap USD",
+          "EV / annual sales",
+          "EV / annual operating income",
+          "20-session price runup",
+          "material risk review",
+          "Trading 212 Invest availability"
+        ],
+        "passed": [
+          "fresh reporting period",
+          "quarterly revenue",
+          "quarterly revenue growth",
+          "prior quarterly growth",
+          "cash runway",
+          "operating income",
+          "free cash flow",
+          "share dilution"
+        ],
+        "verdict": "REJECT_GROWTH"
+      },
+      "form": "10-Q",
+      "id": "0000015847-26-000055",
+      "metrics": {
+        "annual_op_income": 28453000,
+        "annual_revenue": 97967000,
+        "cash": 28099000,
+        "debt": 26545000,
+        "dilution": -0.017077054183261886,
+        "evidence": [
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": "2026-08-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 34317000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2025-10-31",
+            "filed": "2026-12-11",
+            "start": "2025-08-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 23251000
+          },
+          {
+            "accn": "0000015847-26-000042",
+            "end": "2026-07-31",
+            "filed": "2026-09-11",
+            "start": "2026-05-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 30781000
+          },
+          {
+            "accn": "0000015847-26-000042",
+            "end": "2025-07-31",
+            "filed": "2026-09-11",
+            "start": "2025-05-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 20125000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": "2026-08-01",
+            "tag": "OperatingIncomeLoss",
+            "val": 12999000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": null,
+            "tag": "CashAndCashEquivalentsAtCarryingValue",
+            "val": 28099000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": null,
+            "tag": "LongTermDebtCurrent",
+            "val": 3883000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": null,
+            "tag": "LongTermDebtNoncurrent",
+            "val": 22662000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-12-11",
+            "filed": "2026-12-11",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 63181306
+          },
+          {
+            "accn": "0000015847-25-000021",
+            "end": "2025-12-05",
+            "filed": "2025-12-11",
+            "start": null,
+            "tag": "EntityCommonStockSharesOutstanding",
+            "val": 64279002
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": "2026-05-01",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "val": 4804000
+          },
+          {
+            "accn": "0000015847-26-000055",
+            "end": "2026-10-31",
+            "filed": "2026-12-11",
+            "start": "2026-05-01",
+            "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+            "val": 4536000
+          },
+          {
+            "accn": "0000015847-26-000020",
+            "end": "2026-04-30",
+            "filed": "2026-07-08",
+            "start": "2025-05-01",
+            "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+            "val": 97967000
+          },
+          {
+            "accn": "0000015847-26-000020",
+            "end": "2026-04-30",
+            "filed": "2026-07-08",
+            "start": "2025-05-01",
+            "tag": "OperatingIncomeLoss",
+            "val": 28453000
+          }
+        ],
+        "fcf": 268000,
+        "growth": 0.4759365188594038,
+        "liquidity": 381959.78,
+        "liquidity_review_date": "2026-12-28",
+        "liquidity_review_source": "https://stockanalysis.com/quote/otc/BUKS/history/",
+        "op_income": 12999000,
+        "period_age": 59,
+        "period_end": "2026-10-31",
+        "prior_growth": 0.5294906832298136,
+        "revenue": 34317000,
+        "risk_clear": null,
+        "runway": 999,
+        "share_count_date": "2026-12-11",
+        "shares": 63181306,
+        "t212": null
+      },
+      "name": "BUTLER NATIONAL CORP (0000015847) (Filer)",
+      "path": "edgar/data/15847/0000015847-26-000055.txt",
+      "status": "REJECT_GROWTH",
+      "ticker": "BUKS",
+      "url": "https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt"
     }
   ],
   "requeued_unpriced_leads_v1": true,
+  "review_versions": {
+    "0000015847-26-000055": "4994599c81b57636f9bf5d0843db89b10b3a01a5453a85f2d33800bcc43b10fd"
+  },
   "valuation_attempts": {
     "0000015847-26-000055": "2026-12-29",
-    "0001327688-26-000025": "2026-12-29"
-  }
+    "0001185185-26-006053": "2026-12-29",
+    "0001327688-26-000025": "2026-12-29",
+    "0001474432-26-000114": "2026-12-29"
+  },
+  "valuation_unavailable_until": {}
 }
