@@ -2,11 +2,11 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-29T14:03:34+00:00**
+Last scan recorded **2026-12-29T14:14:46+00:00**
 
-**10** processed this scan · **0** queued · **2** source issues
+**10** processed this scan · **0** queued · **1** source issues
 
-**2** existing filings rechecked with newer closing prices.
+**1** existing filings rechecked with newer closing prices.
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -16,12 +16,19 @@ Last scan recorded **2026-12-29T14:03:34+00:00**
 
 No fully qualified or high-priority candidates in the live ledger.
 
+### Early research
+
+- **BUKS** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt>)
+  Early exception: thin liquidity.
+
 ### Latest valuation rechecks
 
 - **FEIM** · 2026-12-15 · [Original source](<https://www.sec.gov/Archives/edgar/data/39020/0001185185-26-006053.txt>)
   Valuation rechecked using the 2026-12-28 close. Failed checks: share dilution, 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
 - **P** · 2026-12-09 · [Original source](<https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt>)
   Valuation rechecked using the 2026-12-28 close. Failed checks: market cap USD. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+- **DELL** · 2026-12-08 · [Original source](<https://www.sec.gov/Archives/edgar/data/1571996/0001571996-26-000054.txt>)
+  Valuation rechecked using the 2026-12-28 close. Failed checks: market cap USD. Missing evidence: material risk review, Trading 212 Invest availability.
 - **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
   Valuation rechecked using the 2026-12-28 close. Failed checks: 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
 
@@ -61,10 +68,10 @@ A filing can appear under several checks.
 | quarterly revenue | 40 | 89 |
 | free cash flow | 40 | 104 |
 | material risk review | 0 | 244 |
-| Trading 212 Invest availability | 0 | 244 |
-| EV / annual operating income | 1 | 241 |
-| EV / annual sales | 0 | 239 |
-| market cap USD | 11 | 223 |
+| Trading 212 Invest availability | 0 | 243 |
+| EV / annual operating income | 1 | 240 |
+| EV / annual sales | 0 | 238 |
+| market cap USD | 11 | 222 |
 
 <details>
 <summary>Recent rejected filings</summary>
@@ -130,7 +137,7 @@ IPOs and company-reported product or customer milestones can appear here before 
 ### Emerging growth, turnarounds and funded catalysts
 
 - **DELL** · 2026-12-08 · [Original source](<https://www.sec.gov/Archives/edgar/data/1571996/0001571996-26-000054.txt>)
-  TURNAROUND_REVIEW: drawdown + growth + nonnegative FCF; verify cause
+  Valuation rechecked using the 2026-12-28 close. TURNAROUND_REVIEW: drawdown + growth + nonnegative FCF; verify cause
 
 ## US legislation, executive actions and contracts
 
@@ -161,6 +168,5 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 ## Source health
 
 - Price BUKS: HTTP 404
-- Trading 212 BUKS: HTTPError
 
 [Full research ledger](state/live.json)

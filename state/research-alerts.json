@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "current": true,
+    "detected_at": "2026-12-29T14:14:46+00:00",
+    "early_exception": "thin liquidity",
+    "failed": [
+      "median daily dollar volume"
+    ],
+    "filing_date": "2026-12-11",
+    "id": "0000015847-26-000055-EARLY_RESEARCH",
+    "market_source": "https://stockanalysis.com/quote/otc/BUKS/history/",
+    "metrics": {
+      "cash": 28099000,
+      "debt": 26545000,
+      "dilution": -0.017077054183261886,
+      "ev_op": 9.094049158963907,
+      "ev_sales": 2.641225930364307,
+      "fcf": 268000,
+      "growth": 0.4759365188594038,
+      "liquidity": 381959.78,
+      "market_cap": 260306980.72,
+      "op_income": 12999000,
+      "period_end": "2026-10-31",
+      "price_date": "2026-12-28",
+      "prior_growth": 0.5294906832298136,
+      "revenue": 34317000,
+      "runup20": -0.1968810916
+    },
+    "missing": [
+      "material risk review"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "market cap USD",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "EV / annual sales",
+      "EV / annual operating income",
+      "20-session price runup",
+      "Trading 212 Invest availability"
+    ],
+    "rule_version": "3.0.0",
+    "source": "https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt",
+    "ticker": "BUKS",
+    "tier": "EARLY_RESEARCH"
+  }
+]
