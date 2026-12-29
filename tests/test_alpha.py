@@ -271,12 +271,15 @@ class TestResearchAlertFeed(unittest.TestCase):
                   (alpha.PRICE_CHECKS - alpha.VALUATION_CHECKS))
         record = dict(id='early', ticker='TEST', date='2026-12-10', status='REJECT_GROWTH',
                       decision=dict(passed=sorted(passed), failed=['share dilution'], missing=[]),
-                      metrics=dict(period_end='2026-10-31', dilution=.153))
+                      metrics=dict(period_end='2026-10-31', price_date='2026-12-28', dilution=.153))
         self.assertTrue(alpha.is_early_research(record, '2026-12-29'))
         with tempfile.TemporaryDirectory() as tmp, patch.object(alpha, 'STATE', Path(tmp)):
             alpha.publish_research_alerts([record], '2026-12-29T15:00:00Z')
             alerts = alpha.load(Path(tmp) / 'research-alerts.json', [])
         self.assertEqual([a['tier'] for a in alerts], ['EARLY_RESEARCH'])
+        record['metrics']['price_date'] = '2026-12-11'
+        self.assertFalse(alpha.is_early_research(record, '2026-12-29'))
+        record['metrics']['price_date'] = '2026-12-28'
         record['decision']['passed'].remove('median daily dollar volume')
         self.assertFalse(alpha.is_early_research(record, '2026-12-29'))
 
