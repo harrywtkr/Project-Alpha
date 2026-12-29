@@ -234,6 +234,17 @@ def price_data(ticker,asof,dated=False):
     if len(rows)<21 or days(rows[-1]['date'],asof)>7:raise ValueError('missing or stale price series')
     last=rows[-1]; return dict(price=last['close'],price_date=last['date'],liquidity=statistics.median([r['close']*r['volume'] for r in rows[-20:]]),runup20=growth(last['close'],rows[-21]['close']),return60=growth(last['close'],rows[-61]['close']) if len(rows)>=61 else None)
 
+
+def apply_price(metrics, prices):
+    metrics.update(prices)
+    shares = metrics.get('shares')
+    market_cap = prices['price'] * shares if shares is not None else None
+    cash, debt = metrics.get('cash'), metrics.get('debt')
+    ev = market_cap + debt - cash if None not in (market_cap, cash, debt) else None
+    metrics.update(market_cap=market_cap, ev_sales=ratio(ev, metrics.get('annual_revenue')),
+                   ev_op=ratio(ev, metrics.get('annual_op_income')))
+
+
 def issuer_name(name):
     words = re.findall(r'[a-z0-9]+', html.unescape(name or '').lower())
     suffixes = {'inc', 'incorporated', 'corp', 'corporation', 'co', 'company', 'ltd', 'limited', 'plc'}
@@ -378,6 +389,88 @@ CORE_FINANCIAL_CHECKS = {
     'prior quarterly growth', 'cash runway', 'operating income', 'free cash flow', 'share dilution',
 }
 VALUATION_CHECKS = {'EV / annual sales', 'EV / annual operating income'}
+PRICE_CHECKS = VALUATION_CHECKS | {'market cap USD', 'median daily dollar volume',
+                                  '20-session price runup'}
+
+
+def growth_status(decision):
+    if decision['failed'] or not CORE_FINANCIAL_CHECKS.issubset(decision['passed']):
+        return decision['verdict']
+    if not decision['missing']:
+        return 'QUALIFIED_RESEARCH'
+    if set(decision['missing']) <= {'Trading 212 Invest availability', 'material risk review'}:
+        return 'HIGH_PRIORITY_REVIEW'
+    return 'FINANCIAL_LEAD'
+
+
+def check_invest_listing(record, metrics, issuer_titles, listing_cache, errors):
+    decision = screen(metrics)
+    if metrics.get('t212') is not None or decision['failed'] or len(decision['passed']) < 8:
+        return
+    ticker = record['ticker']
+    if ticker not in listing_cache and len(listing_cache) < 4:
+        listing_cache[ticker] = None
+        try:
+            listing_cache[ticker] = invest_listing(ticker, issuer_titles.get(record['cik']))
+        except (OSError, ValueError, RuntimeError) as ex:
+            errors.append(f'Trading 212 {ticker}: {type(ex).__name__}')
+    if listing_cache.get(ticker):
+        record['invest_listing'] = listing_cache[ticker]
+        metrics['t212'] = True
+
+
+def valuation_candidates(records, pending, attempts, today):
+    """Use the latest completed financial filing per issuer and wait for newer queued filings."""
+    latest = {}
+    for record in [*records, *pending]:
+        if record.get('form') not in ('10-Q', '10-K'):
+            continue
+        key = (iso_date(record['date']), record['id'])
+        issuer = record['cik']
+        if issuer not in latest or key >= latest[issuer][0]:
+            latest[issuer] = (key, record)
+    candidates = []
+    for _, record in latest.values():
+        decision = record.get('decision')
+        metrics = record.get('metrics') or {}
+        period_end = metrics.get('period_end')
+        if (record.get('ticker') and decision and period_end and
+                0 <= days(period_end, today) <= 150 and
+                CORE_FINANCIAL_CHECKS.issubset(decision['passed']) and
+                set(decision['failed']) <= PRICE_CHECKS and
+                attempts.get(record['id'], '') < today):
+            candidates.append(record)
+    return sorted(candidates, key=lambda record: (attempts.get(record['id'], ''), record['id']))
+
+
+def refresh_valuations(state, today, price_budget, deadline, issuer_titles, listing_cache, errors):
+    attempts = state.setdefault('valuation_attempts', {})
+    candidates = valuation_candidates(state['records'], state['pending'].values(), attempts, today)
+    refreshed = []
+    for record in candidates[:price_budget]:
+        if time.monotonic() + RULES['price_delay_seconds'] >= deadline:
+            break
+        ticker = record['ticker']
+        attempts[record['id']] = today
+        try:
+            time.sleep(RULES['price_delay_seconds'])
+            prices = price_data(ticker, today, dated=True)
+        except (OSError, ValueError, KeyError, RuntimeError) as ex:
+            errors.append(f'Valuation recheck {ticker}: {type(ex).__name__}')
+            continue
+        metrics = dict(record['metrics'])
+        if prices['price_date'] <= max(iso_date(record['date']), metrics.get('price_date') or ''):
+            continue
+        metrics['period_age'] = days(metrics['period_end'], today)
+        apply_price(metrics, prices)
+        metrics.pop('price')
+        updated = {**record, 'metrics': metrics, 'valuation_reviewed_on': today}
+        updated.pop('ai_review', None)
+        check_invest_listing(updated, metrics, issuer_titles, listing_cache, errors)
+        updated['decision'] = screen(metrics)
+        updated['status'] = growth_status(updated['decision'])
+        refreshed.append(updated)
+    return refreshed
 
 
 def publish_research_alerts(records, scanned_at):
@@ -389,7 +482,10 @@ def publish_research_alerts(records, scanned_at):
     cutoff = dt.date.fromisoformat(scanned_at[:10]) - dt.timedelta(days=14)
     for record in latest.values():
         decision = record.get('decision')
-        if not decision or not record.get('ticker') or dt.date.fromisoformat(iso_date(record['date'])) < cutoff:
+        if not decision or not record.get('ticker'):
+            continue
+        review_date = record.get('valuation_reviewed_on')
+        if dt.date.fromisoformat(iso_date(record['date'])) < cutoff and review_date != scanned_at[:10]:
             continue
         status = record['status']
         failed = set(decision['failed'])
@@ -410,6 +506,7 @@ def publish_research_alerts(records, scanned_at):
             'detected_at': scanned_at,
             'tier': tier,
             'source': record.get('url'),
+            'passed': decision['passed'],
             'failed': decision['failed'],
             'missing': decision['missing'],
             'metrics': {key: metrics[key] for key in ('revenue', 'growth', 'op_income', 'fcf',
@@ -437,6 +534,9 @@ def render(records, errors, stats):
             label = f' · {kind(record)}' if kind else ''
             lines.append(f"- **{name}** · {iso_date(record['date'])}{label} · {source_link(record.get('url'))}")
             detail = evidence(record) if evidence else ''
+            if record.get('valuation_reviewed_on'):
+                price_date = record['metrics']['price_date']
+                detail = f"Valuation rechecked using the {price_date} close. {detail}".strip()
             if detail:
                 lines.append(f'  {clean(detail)}')
         lines.append('')
@@ -458,6 +558,7 @@ def render(records, errors, stats):
         '[Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)', '',
         f"Last scan recorded **{stats.get('scanned_at') or 'Unknown'}**", '',
         f"**{stats['processed']:,}** processed this scan · **{stats['pending']:,}** queued · **{len(errors):,}** source issues", '',
+        f"**{stats.get('valuation_rechecks', 0):,}** existing filings rechecked with newer closing prices.", '',
         f"**{stats.get('deferred', 0):,}** queued filings waiting for a retry after a source failure.", '',
         '## Ready to investigate', '',
         '[Research alert history](state/research-alerts.json)', '',
@@ -647,29 +748,14 @@ def run(args):
                 if needs_price and prices < RULES['max_price_requests_per_run']:
                     try:
                         time.sleep(RULES['price_delay_seconds'])
-                        prices+=1;m.update(price_data(a['ticker'],e['date'],dated=True))
-                        if m.get('shares') is not None:m['market_cap']=m['price']*m['shares']
-                        if all(m.get(k) is not None for k in ('market_cap','cash','debt')):
-                            ev=m['market_cap']+m['debt']-m['cash'];m['ev_sales']=ratio(ev,m['annual_revenue']);m['ev_op']=ratio(ev,m['annual_op_income'])
+                        prices+=1;apply_price(m, price_data(a['ticker'],e['date'],dated=True))
                     except HTTPError as ex:
                         errors.append(f'Price {a["ticker"]}: HTTP {ex.code}')
                     except Exception as ex:
                         errors.append(f'Price {a["ticker"]}: {type(ex).__name__}')
-                decision = screen(m)
-                ticker = a['ticker']
-                if m['t212'] is None and not decision['failed'] and len(decision['passed']) >= 8:
-                    if ticker not in listing_cache and len(listing_cache) < 4:
-                        listing_cache[ticker] = None
-                        try:
-                            listing_cache[ticker] = invest_listing(ticker, issuer_titles.get(e['cik']))
-                        except (OSError, ValueError, RuntimeError) as ex:
-                            errors.append(f'Trading 212 {ticker}: {type(ex).__name__}')
-                    if listing_cache.get(ticker):
-                        a['invest_listing'] = listing_cache[ticker]
-                        m['t212'] = True
-                a['decision']=screen(m);m.pop('price',None);a['metrics']=m;a['status']=a['decision']['verdict']
-                if not a['decision']['failed'] and CORE_FINANCIAL_CHECKS.issubset(a['decision']['passed']) and a['status']!='QUALIFIED_RESEARCH':
-                    a['status']='HIGH_PRIORITY_REVIEW' if set(a['decision']['missing']).issubset({'Trading 212 Invest availability','material risk review'}) else 'FINANCIAL_LEAD'
+                check_invest_listing(a, m, issuer_titles, listing_cache, errors)
+                a['decision']=screen(m);m.pop('price',None);a['metrics']=m
+                a['status']=growth_status(a['decision'])
                 if a['status'] in ('HIGH_PRIORITY_REVIEW','FINANCIAL_LEAD') and not hard and ai<RULES['max_ai_per_run'] and os.getenv('GEMINI_API_KEY'):
                     try:ai+=1;a['ai_review']=optional_ai(a)
                     except Exception:errors.append(f'AI review {a["ticker"]}: unavailable')
@@ -691,8 +777,16 @@ def run(args):
                 retry_at = now + dt.timedelta(hours=min(168, 2 ** min(attempts - 1, 8)))
                 e['retry_after'] = retry_at.isoformat()
                 deferred += 1
+    refreshed = []
+    if price_enabled:
+        budget = min(2, RULES['max_price_requests_per_run'] - prices)
+        if budget:
+            refreshed = refresh_valuations(state, today, budget, deadline, issuer_titles,
+                                           listing_cache, errors)
+            state['records'].extend(refreshed)
     # Keep public SEC-derived evidence; no raw third-party price series or private account data.
     stats = {'processed': processed, 'pending': len(state['pending']), 'deferred': deferred,
+             'valuation_rechecks': len(refreshed),
              'scanned_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
              'warnings': warnings}
     state['last_scan'] = {**stats, 'errors': errors}
