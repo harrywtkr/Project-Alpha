@@ -1,1 +1,9 @@
-{}
+{
+  "0000015847-26-000055": {
+    "market_liquidity": {
+      "date": "2026-12-28",
+      "median_daily_dollar_volume": 381959.78,
+      "source": "https://stockanalysis.com/quote/otc/BUKS/history/"
+    }
+  }
+}
