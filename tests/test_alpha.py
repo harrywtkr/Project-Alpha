@@ -265,5 +265,27 @@ class TestScanHealth(unittest.TestCase):
                     self.assertIn('Coverage warning', page)
 
 
+class TestResearchAlertFeed(unittest.TestCase):
+    def test_feed_keeps_new_watchlist_and_valuation_cases_once(self):
+        def record(identifier, status, failures=(), date='2026-12-29'):
+            return dict(id=identifier, ticker=identifier, status=status, date=date,
+                        decision=dict(passed=list(alpha.CORE_FINANCIAL_CHECKS),
+                                      failed=list(failures), missing=['material risk review']))
+
+        records = [
+            record('A', 'FINANCIAL_LEAD'),
+            record('B', 'REJECT_GROWTH', ['EV / annual operating income']),
+            record('C', 'REJECT_GROWTH', ['median daily dollar volume']),
+            record('D', 'FINANCIAL_LEAD', date='2026-12-04'),
+        ]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(alpha, 'STATE', Path(tmp)):
+            alpha.publish_research_alerts(records, '2026-12-29T14:00:00Z')
+            alpha.publish_research_alerts(records, '2026-12-29T15:00:00Z')
+            alerts = alpha.load(Path(tmp) / 'research-alerts.json', [])
+        self.assertEqual([(a['ticker'], a['tier']) for a in alerts],
+                         [('A', 'FINANCIAL_LEAD'), ('B', 'VALUATION_WATCH')])
+        self.assertEqual(alerts[1]['failed'], ['EV / annual operating income'])
+
+
 if __name__ == '__main__':
     unittest.main()

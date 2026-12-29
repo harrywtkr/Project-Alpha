@@ -373,6 +373,52 @@ def notify(text):
         try: jget('https://api.telegram.org/bot'+token+'/sendMessage',payload={'chat_id':chat,'text':text[:3900],'disable_web_page_preview':True})
         except Exception: raise RuntimeError('Telegram notification failed') from None
 
+CORE_FINANCIAL_CHECKS = {
+    'fresh reporting period', 'quarterly revenue', 'quarterly revenue growth',
+    'prior quarterly growth', 'cash runway', 'operating income', 'free cash flow', 'share dilution',
+}
+VALUATION_CHECKS = {'EV / annual sales', 'EV / annual operating income'}
+
+
+def publish_research_alerts(records, scanned_at):
+    """Keep a durable, deduplicated record of new watchlist and review alerts."""
+    path = STATE / 'research-alerts.json'
+    alerts = load(path, [])
+    seen = {entry['id'] for entry in alerts}
+    latest = {record['id']: record for record in records}
+    cutoff = dt.date.fromisoformat(scanned_at[:10]) - dt.timedelta(days=14)
+    for record in latest.values():
+        decision = record.get('decision')
+        if not decision or not record.get('ticker') or dt.date.fromisoformat(iso_date(record['date'])) < cutoff:
+            continue
+        status = record['status']
+        failed = set(decision['failed'])
+        if status in ('QUALIFIED_RESEARCH', 'HIGH_PRIORITY_REVIEW', 'FINANCIAL_LEAD'):
+            tier = status
+        elif failed and failed <= VALUATION_CHECKS and CORE_FINANCIAL_CHECKS.issubset(decision['passed']):
+            tier = 'VALUATION_WATCH'
+        else:
+            continue
+        alert_id = record['id'] + '-' + tier
+        if alert_id in seen:
+            continue
+        metrics = record.get('metrics', {})
+        alerts.append({
+            'id': alert_id,
+            'ticker': record['ticker'],
+            'filing_date': iso_date(record['date']),
+            'detected_at': scanned_at,
+            'tier': tier,
+            'source': record.get('url'),
+            'failed': decision['failed'],
+            'missing': decision['missing'],
+            'metrics': {key: metrics[key] for key in ('revenue', 'growth', 'op_income', 'fcf',
+                                                      'ev_sales', 'ev_op', 'price_date') if metrics.get(key) is not None},
+        })
+        seen.add(alert_id)
+    save(path, alerts)
+
+
 def render(records, errors, stats):
     def clean(value):
         return html.escape(str(value).replace('\n', ' ')[:300]).replace('|', '&#124;')
@@ -414,6 +460,7 @@ def render(records, errors, stats):
         f"**{stats['processed']:,}** processed this scan · **{stats['pending']:,}** queued · **{len(errors):,}** source issues", '',
         f"**{stats.get('deferred', 0):,}** queued filings waiting for a retry after a source failure.", '',
         '## Ready to investigate', '',
+        '[Research alert history](state/research-alerts.json)', '',
     ]
     if alerts:
         add_records(alerts, 8, lambda r: dict(outcomes)[r['status']],
@@ -621,8 +668,7 @@ def run(args):
                         a['invest_listing'] = listing_cache[ticker]
                         m['t212'] = True
                 a['decision']=screen(m);m.pop('price',None);a['metrics']=m;a['status']=a['decision']['verdict']
-                core={'fresh reporting period','quarterly revenue','quarterly revenue growth','prior quarterly growth','cash runway','operating income','free cash flow','share dilution'}
-                if not a['decision']['failed'] and core.issubset(a['decision']['passed']) and a['status']!='QUALIFIED_RESEARCH':
+                if not a['decision']['failed'] and CORE_FINANCIAL_CHECKS.issubset(a['decision']['passed']) and a['status']!='QUALIFIED_RESEARCH':
                     a['status']='HIGH_PRIORITY_REVIEW' if set(a['decision']['missing']).issubset({'Trading 212 Invest availability','material risk review'}) else 'FINANCIAL_LEAD'
                 if a['status'] in ('HIGH_PRIORITY_REVIEW','FINANCIAL_LEAD') and not hard and ai<RULES['max_ai_per_run'] and os.getenv('GEMINI_API_KEY'):
                     try:ai+=1;a['ai_review']=optional_ai(a)
@@ -651,6 +697,7 @@ def run(args):
              'warnings': warnings}
     state['last_scan'] = {**stats, 'errors': errors}
     save(STATE/'live.json', state)
+    publish_research_alerts(state['records'], stats['scanned_at'])
     render(state['records'], errors, stats)
     qualified=[a for a in new if a['status']=='QUALIFIED_RESEARCH']
     alerts=[a for a in new if a['status'] in ('QUALIFIED_RESEARCH','HIGH_PRIORITY_REVIEW')]
