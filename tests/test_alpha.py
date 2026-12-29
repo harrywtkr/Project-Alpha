@@ -266,6 +266,35 @@ class TestScanHealth(unittest.TestCase):
 
 
 class TestResearchAlertFeed(unittest.TestCase):
+    def test_early_research_requires_only_a_near_dilution_miss_and_verified_liquidity(self):
+        passed = (alpha.CORE_FINANCIAL_CHECKS - {'share dilution'} |
+                  (alpha.PRICE_CHECKS - alpha.VALUATION_CHECKS))
+        record = dict(id='early', ticker='TEST', date='2026-12-10', status='REJECT_GROWTH',
+                      decision=dict(passed=sorted(passed), failed=['share dilution'], missing=[]),
+                      metrics=dict(period_end='2026-10-31', dilution=.153))
+        self.assertTrue(alpha.is_early_research(record, '2026-12-29'))
+        with tempfile.TemporaryDirectory() as tmp, patch.object(alpha, 'STATE', Path(tmp)):
+            alpha.publish_research_alerts([record], '2026-12-29T15:00:00Z')
+            alerts = alpha.load(Path(tmp) / 'research-alerts.json', [])
+        self.assertEqual([a['tier'] for a in alerts], ['EARLY_RESEARCH'])
+        record['decision']['passed'].remove('median daily dollar volume')
+        self.assertFalse(alpha.is_early_research(record, '2026-12-29'))
+
+    def test_reviewed_liquidity_records_failure_and_expires(self):
+        metrics = dict(period_end='2026-10-31', period_age=40, revenue=30_000_000,
+                       growth=.27, prior_growth=.25, runway=24, op_income=2_000_000,
+                       fcf=1_000_000, dilution=.01)
+        record = dict(id='filing', date='2026-12-10', ticker='TEST', metrics=metrics,
+                      decision=alpha.screen(metrics))
+        records = [record]
+        reviews = {'filing': {'market_liquidity': {'date': '2026-12-28',
+                    'median_daily_dollar_volume': 381960, 'source': 'https://example.com/history'}}}
+        alpha.apply_reviewed_liquidity(records, reviews, '2026-12-29')
+        self.assertEqual(records[-1]['decision']['failed'], ['median daily dollar volume'])
+        self.assertNotIn('market_cap', records[-1]['metrics'])
+        alpha.apply_reviewed_liquidity(records, reviews, '2027-01-05')
+        self.assertIn('median daily dollar volume', records[-1]['decision']['missing'])
+
     def test_feed_keeps_new_watchlist_and_valuation_cases_once(self):
         def record(identifier, status, failures=(), date='2026-12-29'):
             return dict(id=identifier, ticker=identifier, status=status, date=date,
