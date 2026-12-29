@@ -266,6 +266,35 @@ class TestScanHealth(unittest.TestCase):
 
 
 class TestResearchAlertFeed(unittest.TestCase):
+    def test_early_bands_do_not_change_qualification(self):
+        base = dict(period_end='2026-10-31', period_age=59, price_date='2026-12-28',
+                    market_cap=260_000_000, liquidity=600_000, runup20=.15,
+                    revenue=34_000_000, growth=.32, prior_growth=.20, runway=24,
+                    op_income=2_000_000, fcf=1_000_000, dilution=.04)
+        for changes, expected in [({'liquidity': 381960}, True), ({'liquidity': 249999}, False),
+                                  ({'growth': .22}, True), ({'growth': .19}, False),
+                                  ({'liquidity': 381960, 'growth': .22}, False)]:
+            metrics = {**base, **changes}
+            decision = alpha.screen(metrics)
+            self.assertEqual(decision['verdict'], 'REJECT_GROWTH')
+            record = dict(date='2026-12-11', metrics=metrics, decision=decision)
+            self.assertEqual(bool(alpha.is_early_research(record, '2026-12-29')), expected)
+
+    def test_superseded_alert_retains_marker_and_is_inactive(self):
+        record = dict(id='original', cik=1, form='10-Q', ticker='TEST', date='2026-12-19',
+                      status='FINANCIAL_LEAD', decision=dict(passed=list(alpha.CORE_FINANCIAL_CHECKS),
+                                                             failed=[], missing=[]))
+        newer = dict(id='newer', cik=1, form='10-Q', ticker='TEST', date='2026-12-28',
+                     status='REJECT_GROWTH', decision=dict(passed=[], failed=['cash runway'], missing=[]))
+        with tempfile.TemporaryDirectory() as tmp, patch.object(alpha, 'STATE', Path(tmp)):
+            alpha.publish_research_alerts([record], '2026-12-27T14:00:00Z')
+            alpha.publish_research_alerts([record, newer], '2026-12-29T14:00:00Z')
+            alerts = alpha.load(Path(tmp) / 'research-alerts.json', [])
+        self.assertEqual(len(alerts), 1)
+        self.assertEqual(alerts[0]['id'], 'original-FINANCIAL_LEAD')
+        self.assertEqual(alerts[0]['detected_at'], '2026-12-27T14:00:00Z')
+        self.assertFalse(alerts[0]['current'])
+
     def test_early_research_requires_only_a_near_dilution_miss_and_verified_liquidity(self):
         passed = (alpha.CORE_FINANCIAL_CHECKS - {'share dilution'} |
                   (alpha.PRICE_CHECKS - alpha.VALUATION_CHECKS))
@@ -297,6 +326,25 @@ class TestResearchAlertFeed(unittest.TestCase):
         self.assertNotIn('market_cap', records[-1]['metrics'])
         alpha.apply_reviewed_liquidity(records, reviews, '2027-01-05')
         self.assertIn('median daily dollar volume', records[-1]['decision']['missing'])
+
+    def test_reviewed_market_snapshot_does_not_override_newer_automated_data(self):
+        metrics = dict(period_end='2026-10-31', period_age=55, cash=10_000_000, debt=20_000_000,
+                       annual_revenue=100_000_000, annual_op_income=10_000_000)
+        record = dict(id='filing', date='2026-12-10', ticker='TEST', metrics=metrics,
+                      decision=alpha.screen(metrics))
+        records = [record]
+        reviews = {'filing': {'market_liquidity': {'date': '2026-12-28',
+                    'median_daily_dollar_volume': 381960, 'source': 'https://example.com/history',
+                    'market_cap': 200_000_000, 'runup20': -.07}}}
+        alpha.apply_reviewed_liquidity(records, reviews, '2026-12-29')
+        self.assertEqual(records[-1]['metrics']['price_date'], '2026-12-28')
+        self.assertEqual(records[-1]['metrics']['ev_op'], 21)
+        latest = records[-1]['metrics']
+        latest['shares'] = 10_000_000
+        alpha.apply_price(latest, dict(price=21, price_date='2026-12-29', liquidity=550_000, runup20=-.03))
+        alpha.apply_reviewed_liquidity(records, reviews, '2026-12-30')
+        self.assertEqual(records[-1]['metrics']['liquidity'], 550_000)
+        self.assertNotIn('reviewed_market_snapshot', latest)
 
     def test_feed_keeps_new_watchlist_and_valuation_cases_once(self):
         def record(identifier, status, failures=(), date='2026-12-29'):

@@ -1,8 +1,12 @@
 {
   "0000015847-26-000055": {
+    "t212": true,
+    "t212_source": "https://www.trading212.com/trading-instruments/invest/BUKS.US — ISIN US1237201041",
     "market_liquidity": {
       "date": "2026-12-28",
       "median_daily_dollar_volume": 381959.78,
+      "market_cap": 260306980.72,
+      "runup20": -0.1968810916,
       "source": "https://stockanalysis.com/quote/otc/BUKS/history/"
     }
   }
