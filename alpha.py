@@ -236,6 +236,8 @@ def price_data(ticker,asof,dated=False):
 
 
 def apply_price(metrics, prices):
+    metrics.pop('liquidity_review_date', None)
+    metrics.pop('liquidity_review_source', None)
     metrics.update(prices)
     shares = metrics.get('shares')
     market_cap = prices['price'] * shares if shares is not None else None
@@ -391,6 +393,8 @@ CORE_FINANCIAL_CHECKS = {
 VALUATION_CHECKS = {'EV / annual sales', 'EV / annual operating income'}
 PRICE_CHECKS = VALUATION_CHECKS | {'market cap USD', 'median daily dollar volume',
                                   '20-session price runup'}
+EARLY_RESEARCH_DAYS = 30
+EARLY_DILUTION_HEADROOM = .06
 
 
 def growth_status(decision):
@@ -401,6 +405,20 @@ def growth_status(decision):
     if set(decision['missing']) <= {'Trading 212 Invest availability', 'material risk review'}:
         return 'HIGH_PRIORITY_REVIEW'
     return 'FINANCIAL_LEAD'
+
+
+def is_early_research(record, asof):
+    decision = record.get('decision') or {}
+    metrics = record.get('metrics') or {}
+    passed = CORE_FINANCIAL_CHECKS - {'share dilution'} | (PRICE_CHECKS - VALUATION_CHECKS)
+    dilution = metrics.get('dilution')
+    period_end = metrics.get('period_end')
+    return (set(decision.get('failed', ())) == {'share dilution'} and
+            passed.issubset(decision.get('passed', ())) and
+            dilution is not None and
+            RULES['max_dilution'] < dilution <= RULES['max_dilution'] + EARLY_DILUTION_HEADROOM and
+            period_end and 0 <= days(period_end, asof) <= 150 and
+            0 <= days(iso_date(record['date']), asof) <= EARLY_RESEARCH_DAYS)
 
 
 def check_invest_listing(record, metrics, issuer_titles, listing_cache, errors):
@@ -445,7 +463,12 @@ def valuation_candidates(records, pending, attempts, today):
 
 def refresh_valuations(state, today, price_budget, deadline, issuer_titles, listing_cache, errors):
     attempts = state.setdefault('valuation_attempts', {})
+    unavailable = state.setdefault('valuation_unavailable_until', {})
+    for ticker, until in list(unavailable.items()):
+        if until <= today:
+            del unavailable[ticker]
     candidates = valuation_candidates(state['records'], state['pending'].values(), attempts, today)
+    candidates = [record for record in candidates if record['ticker'] not in unavailable]
     refreshed = []
     for record in candidates[:price_budget]:
         if time.monotonic() + RULES['price_delay_seconds'] >= deadline:
@@ -455,6 +478,11 @@ def refresh_valuations(state, today, price_budget, deadline, issuer_titles, list
         try:
             time.sleep(RULES['price_delay_seconds'])
             prices = price_data(ticker, today, dated=True)
+        except HTTPError as ex:
+            if ex.code == 404:
+                unavailable[ticker] = (dt.date.fromisoformat(today) + dt.timedelta(days=7)).isoformat()
+            errors.append(f'Valuation recheck {ticker}: historical price source returned HTTP {ex.code}')
+            continue
         except (OSError, ValueError, KeyError, RuntimeError) as ex:
             errors.append(f'Valuation recheck {ticker}: {type(ex).__name__}')
             continue
@@ -473,6 +501,42 @@ def refresh_valuations(state, today, price_budget, deadline, issuer_titles, list
     return refreshed
 
 
+def apply_reviewed_liquidity(records, reviews, today):
+    """Use a dated, independently checked turnover observation when daily bars are absent."""
+    latest = {record['id']: record for record in records}
+    for identifier, record in latest.items():
+        metrics = record.get('metrics')
+        if not metrics or not record.get('decision') or not metrics.get('period_end'):
+            continue
+        review = reviews.get(identifier, {}).get('market_liquidity') or {}
+        observed, source, turnover = (review.get(key) for key in
+                                      ('date', 'source', 'median_daily_dollar_volume'))
+        verified = (isinstance(observed, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', observed) and
+                    isinstance(source, str) and source.startswith('https://') and
+                    isinstance(turnover, (int, float)) and not isinstance(turnover, bool) and
+                    math.isfinite(turnover) and turnover >= 0)
+        if verified:
+            try:
+                verified = iso_date(record['date']) <= observed and 0 < days(observed, today) <= 7
+            except ValueError:
+                verified = False
+        previous = metrics.get('liquidity_review_date')
+        if verified and not metrics.get('price_date'):
+            if (previous, metrics.get('liquidity_review_source'), metrics.get('liquidity')) == (observed, source, turnover):
+                continue
+            metrics = {**metrics, 'liquidity': turnover, 'liquidity_review_date': observed,
+                       'liquidity_review_source': source}
+        elif previous:
+            metrics = {**metrics, 'liquidity': None}
+            del metrics['liquidity_review_date'], metrics['liquidity_review_source']
+        else:
+            continue
+        metrics['period_age'] = days(metrics['period_end'], today)
+        decision = screen(metrics)
+        records.append({**record, 'metrics': metrics, 'decision': decision,
+                        'status': growth_status(decision)})
+
+
 def publish_research_alerts(records, scanned_at):
     """Keep a durable, deduplicated record of new watchlist and review alerts."""
     path = STATE / 'research-alerts.json'
@@ -485,7 +549,9 @@ def publish_research_alerts(records, scanned_at):
         if not decision or not record.get('ticker'):
             continue
         review_date = record.get('valuation_reviewed_on')
-        if dt.date.fromisoformat(iso_date(record['date'])) < cutoff and review_date != scanned_at[:10]:
+        early = is_early_research(record, scanned_at[:10])
+        if (dt.date.fromisoformat(iso_date(record['date'])) < cutoff and
+                review_date != scanned_at[:10] and not early):
             continue
         status = record['status']
         failed = set(decision['failed'])
@@ -493,6 +559,8 @@ def publish_research_alerts(records, scanned_at):
             tier = status
         elif failed and failed <= VALUATION_CHECKS and CORE_FINANCIAL_CHECKS.issubset(decision['passed']):
             tier = 'VALUATION_WATCH'
+        elif early:
+            tier = 'EARLY_RESEARCH'
         else:
             continue
         alert_id = record['id'] + '-' + tier
@@ -510,7 +578,8 @@ def publish_research_alerts(records, scanned_at):
             'failed': decision['failed'],
             'missing': decision['missing'],
             'metrics': {key: metrics[key] for key in ('revenue', 'growth', 'op_income', 'fcf',
-                                                      'ev_sales', 'ev_op', 'price_date') if metrics.get(key) is not None},
+                                                       'ev_sales', 'ev_op', 'price_date', 'dilution',
+                                                       'market_cap', 'liquidity') if metrics.get(key) is not None},
         })
         seen.add(alert_id)
     save(path, alerts)
@@ -568,6 +637,21 @@ def render(records, errors, stats):
                     lambda r: ', '.join(r['decision'].get('missing', ())))
     else:
         lines.extend(['No fully qualified or high-priority candidates in the live ledger.', ''])
+
+    asof = (stats.get('scanned_at') or TODAY())[:10]
+    early = [record for record in decisions if record.get('ticker') and
+             is_early_research(record, asof)]
+    if early:
+        lines.extend(['### Early research', ''])
+        add_records(early, 8, evidence=lambda r: 'Share dilution exceeds the main screen limit. '
+                    'Market cap, liquidity, run-up and the other core financial checks passed.')
+    reviewed_liquidity = [record for record in decisions if record.get('ticker') and
+                          record.get('metrics', {}).get('liquidity_review_date')]
+    if reviewed_liquidity:
+        lines.extend(['### Independently checked liquidity', ''])
+        add_records(reviewed_liquidity, 8, evidence=lambda r:
+                    f"Median daily turnover: ${r['metrics']['liquidity']:,.0f} through "
+                    f"{r['metrics']['liquidity_review_date']}. Source: {r['metrics']['liquidity_review_source']}")
 
     lines.extend(['## Screening outcomes', '', f'**{len(decisions):,}** live filing decisions.', '',
                   '| Outcome | Filings |', '|---|---:|'])
@@ -784,6 +868,7 @@ def run(args):
             refreshed = refresh_valuations(state, today, budget, deadline, issuer_titles,
                                            listing_cache, errors)
             state['records'].extend(refreshed)
+    apply_reviewed_liquidity(state['records'], reviews, today)
     # Keep public SEC-derived evidence; no raw third-party price series or private account data.
     stats = {'processed': processed, 'pending': len(state['pending']), 'deferred': deferred,
              'valuation_rechecks': len(refreshed),
