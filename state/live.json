@@ -790,6 +790,9 @@
     "0000893538-26-000159": "2026-12-15",
     "0000894671-26-000080": "2026-12-18",
     "0000894671-26-000082": "2026-12-18",
+    "0000894671-26-000086": "2026-12-29",
+    "0000894671-26-000088": "2026-12-29",
+    "0000894671-26-000090": "2026-12-29",
     "0000895345-26-000513": "2026-12-16",
     "0000895345-26-000515": "2026-12-17",
     "0000895345-26-000520": "2026-12-17",
@@ -2960,6 +2963,7 @@
     "0001128361-26-000058": "2026-12-16",
     "0001129928-26-000088": "2026-12-16",
     "0001129928-26-000094": "2026-12-28",
+    "0001129928-26-000096": "2026-12-29",
     "0001130144-26-000100": "2026-12-15",
     "0001130144-26-000105": "2026-12-16",
     "0001130464-26-000155": "2026-12-24",
@@ -3402,6 +3406,7 @@
     "0001171843-26-008285": "2026-12-29",
     "0001171843-26-008286": "2026-12-29",
     "0001171843-26-008287": "2026-12-29",
+    "0001171843-26-008288": "2026-12-29",
     "0001173514-26-000271": "2026-12-16",
     "0001173514-26-000272": "2026-12-16",
     "0001173514-26-000273": "2026-12-16",
@@ -3564,6 +3569,7 @@
     "0001178913-26-005882": "2026-12-28",
     "0001178913-26-005884": "2026-12-28",
     "0001178913-26-005899": "2026-12-29",
+    "0001178913-26-005915": "2026-12-29",
     "0001179684-26-000025": "2026-12-19",
     "0001179745-26-000012": "2026-12-17",
     "0001180153-26-000003": "2026-12-16",
@@ -5929,6 +5935,7 @@
     "0001193125-26-511287": "2026-12-29",
     "0001193125-26-511430": "2026-12-29",
     "0001193125-26-511491": "2026-12-29",
+    "0001193125-26-511554": "2026-12-29",
     "0001193202-26-000013": "2026-12-17",
     "0001193805-26-001582": "2026-12-16",
     "0001193805-26-001583": "2026-12-16",
@@ -6952,6 +6959,9 @@
     "0001213900-26-133351": "2026-12-29",
     "0001213900-26-133353": "2026-12-29",
     "0001213900-26-133356": "2026-12-29",
+    "0001213900-26-133357": "2026-12-29",
+    "0001213900-26-133368": "2026-12-29",
+    "0001213900-26-133397": "2026-12-29",
     "0001214659-26-015090": "2026-12-15",
     "0001214659-26-015106": "2026-12-15",
     "0001214659-26-015109": "2026-12-12",
@@ -7729,12 +7739,14 @@
     "0001330399-26-000185": "2026-12-17",
     "0001330399-26-000187": "2026-12-22",
     "0001330399-26-000189": "2026-12-28",
+    "0001330399-26-000191": "2026-12-29",
     "0001331451-26-000229": "2026-12-16",
     "0001331451-26-000232": "2026-12-16",
     "0001331451-26-000236": "2026-12-17",
     "0001331451-26-000239": "2026-12-17",
     "0001331451-26-000241": "2026-12-17",
     "0001331451-26-000243": "2026-12-22",
+    "0001331451-26-000247": "2026-12-29",
     "0001331463-26-000232": "2026-12-16",
     "0001331463-26-000236": "2026-12-16",
     "0001331463-26-000241": "2026-12-16",
@@ -8651,6 +8663,7 @@
     "0001467373-26-000057": "2026-12-17",
     "0001467437-26-000007": "2026-12-17",
     "0001467623-26-000065": "2026-12-18",
+    "0001468091-26-000057": "2026-12-29",
     "0001468308-26-000040": "2026-12-19",
     "0001468327-26-000107": "2026-12-16",
     "0001468327-26-000109": "2026-12-11",
@@ -8760,6 +8773,7 @@
     "0001477932-26-007772": "2026-12-29",
     "0001477932-26-007777": "2026-12-29",
     "0001477932-26-007781": "2026-12-29",
+    "0001477932-26-007783": "2026-12-29",
     "0001478360-26-000002": "2026-12-17",
     "0001478669-26-000024": "2026-12-18",
     "0001479079-26-000055": "2026-12-17",
@@ -9699,6 +9713,8 @@
     "0001493152-26-058548": "2026-12-29",
     "0001493152-26-058550": "2026-12-29",
     "0001493152-26-058552": "2026-12-29",
+    "0001493152-26-058554": "2026-12-29",
+    "0001493152-26-058556": "2026-12-29",
     "0001494211-26-000004": "2026-12-16",
     "0001494259-26-000090": "2026-12-16",
     "0001494393-26-000015": "2026-12-17",
@@ -10168,6 +10184,7 @@
     "0001575872-26-000856": "2026-12-28",
     "0001575872-26-000858": "2026-12-28",
     "0001575872-26-000860": "2026-12-28",
+    "0001575872-26-000862": "2026-12-29",
     "0001575917-26-000012": "2026-12-24",
     "0001575965-26-000077": "2026-12-17",
     "0001575965-26-000080": "2026-12-18",
@@ -11584,6 +11601,7 @@
     "0001651688-26-000004": "2026-12-19",
     "0001651747-26-000003": "2026-12-25",
     "0001652037-26-000002": "2026-12-17",
+    "0001652044-26-000091": "2026-12-29",
     "0001652321-26-000007": "2026-12-16",
     "0001652321-26-000009": "2026-12-17",
     "0001652437-26-000012": "2026-12-17",
@@ -11595,6 +11613,7 @@
     "0001653242-26-000188": "2026-12-17",
     "0001653242-26-000189": "2026-12-17",
     "0001653242-26-000190": "2026-12-19",
+    "0001653242-26-000191": "2026-12-29",
     "0001653340-26-000009": "2026-12-16",
     "0001653482-26-000185": "2026-12-16",
     "0001653482-26-000189": "2026-12-19",
@@ -11762,6 +11781,7 @@
     "0001654954-26-010858": "2026-12-29",
     "0001654954-26-010860": "2026-12-29",
     "0001654954-26-010862": "2026-12-29",
+    "0001654954-26-010864": "2026-12-29",
     "0001655286-26-000002": "2026-12-16",
     "0001655286-26-000004": "2026-12-17",
     "0001655286-26-000006": "2026-12-17",
@@ -12733,6 +12753,7 @@
     "0001812556-26-000014": "2026-12-16",
     "0001812556-26-000016": "2026-12-19",
     "0001813117-26-000004": "2026-12-19",
+    "0001814053-26-000004": "2026-12-29",
     "0001814189-26-000011": "2026-12-16",
     "0001814238-26-000024": "2026-12-17",
     "0001814777-26-000032": "2026-12-24",
@@ -13577,6 +13598,11 @@
     "0001976408-26-001063": "2026-12-23",
     "0001976408-26-001067": "2026-12-24",
     "0001976408-26-001068": "2026-12-25",
+    "0001976408-26-001083": "2026-12-29",
+    "0001976408-26-001084": "2026-12-29",
+    "0001976408-26-001085": "2026-12-29",
+    "0001976408-26-001086": "2026-12-29",
+    "0001976408-26-001087": "2026-12-29",
     "0001976718-26-000015": "2026-12-19",
     "0001976827-26-000008": "2026-12-15",
     "0001976927-26-000096": "2026-12-15",
@@ -14062,6 +14088,7 @@
     "0002069613-26-000009": "2026-12-17",
     "0002069692-26-000077": "2026-12-17",
     "0002069822-26-000002": "2026-12-17",
+    "0002070264-26-000013": "2026-12-29",
     "0002070402-26-000009": "2026-12-23",
     "0002070582-26-000007": "2026-12-15",
     "0002070664-26-000008": "2026-12-15",
@@ -15324,13 +15351,11 @@
   "last_index_scan": "2026-12-29",
   "last_scan": {
     "deferred": 0,
-    "errors": [
-      "Price BUKS: HTTP 404"
-    ],
+    "errors": [],
     "pending": 0,
-    "processed": 10,
-    "scanned_at": "2026-12-29T14:14:46+00:00",
-    "valuation_rechecks": 1,
+    "processed": 27,
+    "scanned_at": "2026-12-29T16:00:56+00:00",
+    "valuation_rechecks": 0,
     "warnings": []
   },
   "pending": {},
@@ -288235,6 +288260,427 @@
       "status": "REJECT_GROWTH",
       "ticker": "BUKS",
       "url": "https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt"
+    },
+    {
+      "cik": 1287884,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0000894671-26-000086",
+      "insider": {
+        "issuer_cik": "0000894671",
+        "issuer_ticker": "OVBC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "SHEPHERD TOM RAY (0001287884) (Reporting)",
+      "path": "edgar/data/1287884/0000894671-26-000086.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "OVBC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1287884/0000894671-26-000086.txt"
+    },
+    {
+      "cik": 1129928,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001129928-26-000096",
+      "name": "ONCOLYTICS BIOTECH INC (0001129928) (Filer)",
+      "path": "edgar/data/1129928/0001129928-26-000096.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "ONCY",
+      "url": "https://www.sec.gov/Archives/edgar/data/1129928/0001129928-26-000096.txt"
+    },
+    {
+      "cik": 1699953,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0000894671-26-000088",
+      "insider": {
+        "issuer_cik": "0000894671",
+        "issuer_ticker": "OVBC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "CANADY KIMBERLY A (0001699953) (Reporting)",
+      "path": "edgar/data/1699953/0000894671-26-000088.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "OVBC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1699953/0000894671-26-000088.txt"
+    },
+    {
+      "cik": 1296484,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001171843-26-008288",
+      "name": "TOP SHIPS INC. (0001296484) (Filer)",
+      "path": "edgar/data/1296484/0001171843-26-008288.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "TOPS",
+      "url": "https://www.sec.gov/Archives/edgar/data/1296484/0001171843-26-008288.txt"
+    },
+    {
+      "cik": 1167131,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0000894671-26-000090",
+      "insider": {
+        "issuer_cik": "0000894671",
+        "issuer_ticker": "OVBC",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "SHOCKEY SCOTT W (0001167131) (Reporting)",
+      "path": "edgar/data/1167131/0000894671-26-000090.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "OVBC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1167131/0000894671-26-000090.txt"
+    },
+    {
+      "cik": 1010134,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001178913-26-005915",
+      "name": "ICTS INTERNATIONAL N V (0001010134) (Filer)",
+      "path": "edgar/data/1010134/0001178913-26-005915.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "ICTSF",
+      "url": "https://www.sec.gov/Archives/edgar/data/1010134/0001178913-26-005915.txt"
+    },
+    {
+      "cik": 2145470,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001654954-26-010864",
+      "name": "DS SMITH PLC (0002145470) (Filer)",
+      "path": "edgar/data/2145470/0001654954-26-010864.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "SMDS",
+      "url": "https://www.sec.gov/Archives/edgar/data/2145470/0001654954-26-010864.txt"
+    },
+    {
+      "cik": 2070264,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0002070264-26-000013",
+      "insider": {
+        "issuer_cik": "0000721994",
+        "issuer_ticker": "LKFN",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Truex Melinda Jo (0002070264) (Reporting)",
+      "path": "edgar/data/2070264/0002070264-26-000013.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "LKFN",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070264/0002070264-26-000013.txt"
+    },
+    {
+      "cik": 2096330,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001193125-26-511554",
+      "name": "CVC-PE Global Private Equity Fund, LP (0002096330) (Filer)",
+      "path": "edgar/data/2096330/0001193125-26-511554.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/2096330/0001193125-26-511554.txt"
+    },
+    {
+      "cik": 1829065,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001653242-26-000191",
+      "insider": {
+        "issuer_cik": "0001653242",
+        "issuer_ticker": "NTB",
+        "purchase_value_usd_unverified_currency": 92990.7,
+        "transactions": 1
+      },
+      "name": "Lynch Mark T (0001829065) (Reporting)",
+      "path": "edgar/data/1829065/0001653242-26-000191.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "NTB",
+      "url": "https://www.sec.gov/Archives/edgar/data/1829065/0001653242-26-000191.txt"
+    },
+    {
+      "cik": 1806524,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001213900-26-133357",
+      "name": "Lion Group Holding Ltd (0001806524) (Filer)",
+      "path": "edgar/data/1806524/0001213900-26-133357.txt",
+      "signals": {
+        "contract": [
+          "entered into a restructuring agreement",
+          "entered into a restructuring agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "LGHL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1806524/0001213900-26-133357.txt"
+    },
+    {
+      "cik": 1814053,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001814053-26-000004",
+      "insider": {
+        "issuer_cik": "0000750558",
+        "issuer_ticker": "QNBC",
+        "purchase_value_usd_unverified_currency": 10000.000530000001,
+        "transactions": 1
+      },
+      "name": "Bimes Randy S. (0001814053) (Reporting)",
+      "path": "edgar/data/1814053/0001814053-26-000004.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "QNBC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1814053/0001814053-26-000004.txt"
+    },
+    {
+      "cik": 1951222,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001213900-26-133368",
+      "name": "SEALSQ Corp (0001951222) (Filer)",
+      "path": "edgar/data/1951222/0001213900-26-133368.txt",
+      "signals": {
+        "technology": [
+          "commercialization"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "LAES",
+      "url": "https://www.sec.gov/Archives/edgar/data/1951222/0001213900-26-133368.txt"
+    },
+    {
+      "cik": 2081569,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001976408-26-001083",
+      "insider": {
+        "issuer_cik": "0001901279",
+        "issuer_ticker": "NYAX",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Greenberg Aaron Samuel (0002081569) (Reporting)",
+      "path": "edgar/data/2081569/0001976408-26-001083.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "NYAX",
+      "url": "https://www.sec.gov/Archives/edgar/data/2081569/0001976408-26-001083.txt"
+    },
+    {
+      "cik": 1652044,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001652044-26-000091",
+      "name": "Alphabet Inc. (0001652044) (Filer)",
+      "path": "edgar/data/1652044/0001652044-26-000091.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/0001652044-26-000091.txt"
+    },
+    {
+      "cik": 2110874,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001976408-26-001087",
+      "insider": {
+        "issuer_cik": "0001901279",
+        "issuer_ticker": "NYAX",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Sever Michal (0002110874) (Reporting)",
+      "path": "edgar/data/2110874/0001976408-26-001087.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "NYAX",
+      "url": "https://www.sec.gov/Archives/edgar/data/2110874/0001976408-26-001087.txt"
+    },
+    {
+      "cik": 1825452,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001213900-26-133397",
+      "name": "Onfolio Holdings, Inc (0001825452) (Filer)",
+      "path": "edgar/data/1825452/0001213900-26-133397.txt",
+      "signals": {
+        "contract": [
+          "entered into a Securities Purchase Agreement (the “Purchase Agreement"
+        ],
+        "policy": [
+          "executive order",
+          "executive order",
+          "executive order"
+        ],
+        "risk": [
+          "reverse stock split",
+          "reverse stock split",
+          "going concern"
+        ],
+        "technology": [
+          "patent",
+          "patent",
+          "patent"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1825452/0001213900-26-133397.txt"
+    },
+    {
+      "cik": 2081572,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001976408-26-001084",
+      "insider": {
+        "issuer_cik": "0001901279",
+        "issuer_ticker": "NYAX",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Furman Carly Lisanne (0002081572) (Reporting)",
+      "path": "edgar/data/2081572/0001976408-26-001084.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "NYAX",
+      "url": "https://www.sec.gov/Archives/edgar/data/2081572/0001976408-26-001084.txt"
+    },
+    {
+      "cik": 1330399,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001330399-26-000191",
+      "name": "Federal Home Loan Bank of Pittsburgh (0001330399) (Filer)",
+      "path": "edgar/data/1330399/0001330399-26-000191.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1330399/0001330399-26-000191.txt"
+    },
+    {
+      "cik": 2081585,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001976408-26-001085",
+      "insider": {
+        "issuer_cik": "0001901279",
+        "issuer_ticker": "NYAX",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Tepper Oren (0002081585) (Reporting)",
+      "path": "edgar/data/2081585/0001976408-26-001085.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "NYAX",
+      "url": "https://www.sec.gov/Archives/edgar/data/2081585/0001976408-26-001085.txt"
+    },
+    {
+      "cik": 1331451,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001331451-26-000247",
+      "name": "Federal Home Loan Bank of Chicago (0001331451) (Filer)",
+      "path": "edgar/data/1331451/0001331451-26-000247.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1331451/0001331451-26-000247.txt"
+    },
+    {
+      "cik": 1999977,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001976408-26-001086",
+      "insider": {
+        "issuer_cik": "0001901279",
+        "issuer_ticker": "NYAX",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Manor Sagit (0001999977) (Reporting)",
+      "path": "edgar/data/1999977/0001976408-26-001086.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "NYAX",
+      "url": "https://www.sec.gov/Archives/edgar/data/1999977/0001976408-26-001086.txt"
+    },
+    {
+      "cik": 1135951,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001575872-26-000862",
+      "name": "DR REDDYS LABORATORIES LTD (0001135951) (Filer)",
+      "path": "edgar/data/1135951/0001575872-26-000862.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "RDY",
+      "url": "https://www.sec.gov/Archives/edgar/data/1135951/0001575872-26-000862.txt"
+    },
+    {
+      "cik": 1468091,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001468091-26-000057",
+      "name": "VEON Ltd. (0001468091) (Filer)",
+      "path": "edgar/data/1468091/0001468091-26-000057.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "VEON",
+      "url": "https://www.sec.gov/Archives/edgar/data/1468091/0001468091-26-000057.txt"
+    },
+    {
+      "cik": 1976663,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001477932-26-007783",
+      "name": "Nexscient, Inc. (0001976663) (Filer)",
+      "path": "edgar/data/1976663/0001477932-26-007783.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": "NXNT",
+      "url": "https://www.sec.gov/Archives/edgar/data/1976663/0001477932-26-007783.txt"
+    },
+    {
+      "cik": 946644,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001493152-26-058554",
+      "name": "AIM ImmunoTech Inc. (0000946644) (Filer)",
+      "path": "edgar/data/946644/0001493152-26-058554.txt",
+      "signals": {
+        "contract": [
+          "entered into an Exchange Agreement (the “Exchange Agreement",
+          "signed by the party against whom such waiver is sought to be enforced. 16. Successors and Assigns . This Agreement"
+        ],
+        "risk": [
+          "at-the-market offering",
+          "reverse stock split"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "AIM",
+      "url": "https://www.sec.gov/Archives/edgar/data/946644/0001493152-26-058554.txt"
+    },
+    {
+      "cik": 2011458,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001493152-26-058556",
+      "name": "Zenta Group Co Ltd (0002011458) (Filer)",
+      "path": "edgar/data/2011458/0001493152-26-058556.txt",
+      "signals": {
+        "risk": [
+          "Reverse Stock Split",
+          "reverse stock split"
+        ]
+      },
+      "status": "NO_TRIGGER",
+      "ticker": "ZTG",
+      "url": "https://www.sec.gov/Archives/edgar/data/2011458/0001493152-26-058556.txt"
     }
   ],
   "requeued_unpriced_leads_v1": true,

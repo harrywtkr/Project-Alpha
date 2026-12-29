@@ -2,11 +2,11 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-29T14:14:46+00:00**
+Last scan recorded **2026-12-29T16:00:56+00:00**
 
-**10** processed this scan · **0** queued · **1** source issues
+**27** processed this scan · **0** queued · **0** source issues
 
-**1** existing filings rechecked with newer closing prices.
+**0** existing filings rechecked with newer closing prices.
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -127,12 +127,12 @@ IPOs and company-reported product or customer milestones can appear here before 
   patent, patent, patent
 - **BETRF** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1464165/0001477932-26-007777.txt>)
   patent, patent, patent
+- **Onfolio Holdings, Inc (0001825452) (Filer)** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1825452/0001213900-26-133397.txt>)
+  patent, patent, patent
+- **LAES** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1951222/0001213900-26-133368.txt>)
+  commercialization
 - **CMND** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1892500/0001213900-26-133348.txt>)
   patent
-- **GRAN** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2027722/0001213900-26-133341.txt>)
-  patent
-- **AXM** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2130999/0001193125-26-511430.txt>)
-  Patent, Patent, patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -167,6 +167,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-- Price BUKS: HTTP 404
+No issues reported in the last recorded scan.
 
 [Full research ledger](state/live.json)
