@@ -286,6 +286,40 @@ class TestResearchAlertFeed(unittest.TestCase):
                          [('A', 'FINANCIAL_LEAD'), ('B', 'VALUATION_WATCH')])
         self.assertEqual(alerts[1]['failed'], ['EV / annual operating income'])
 
+    def test_existing_filing_can_clear_valuation_and_alert_once(self):
+        metrics = dict(period_end='2026-10-31', period_age=34, revenue=30_000_000,
+                       growth=.27, prior_growth=.25, runway=24, op_income=2_000_000,
+                       fcf=1_000_000, dilution=.01, shares=10_000_000,
+                       cash=10_000_000, debt=20_000_000, annual_revenue=100_000_000,
+                       annual_op_income=10_000_000, risk_clear=None, t212=True)
+        alpha.apply_price(metrics, dict(price=50, price_date='2026-12-03',
+                                        liquidity=1_000_000, runup20=.10))
+        metrics.pop('price')
+        prior = dict(id='filing', cik=1, form='10-Q', date='2026-12-04', ticker='TEST',
+                     status='REJECT_GROWTH', metrics=metrics, decision=alpha.screen(metrics))
+        state = dict(records=[prior], pending={})
+        close = dict(price=20, price_date='2026-12-28', liquidity=1_000_000, runup20=-.05)
+        with patch.object(alpha, 'price_data', return_value=close) as fetch_price, \
+             patch.object(alpha.time, 'sleep'):
+            result = alpha.refresh_valuations(state, '2026-12-29', 2, float('inf'), {}, {}, [])
+            self.assertEqual(alpha.refresh_valuations(state, '2026-12-29', 2, float('inf'),
+                                                      {}, {}, []), [])
+        fetch_price.assert_called_once_with('TEST', '2026-12-29', dated=True)
+        self.assertEqual(result[0]['status'], 'HIGH_PRIORITY_REVIEW')
+        self.assertEqual(result[0]['date'], prior['date'])
+        self.assertEqual(result[0]['metrics']['ev_op'], 21)
+        self.assertNotIn('price', result[0]['metrics'])
+        self.assertEqual(prior['metrics']['ev_op'], 51)
+        with tempfile.TemporaryDirectory() as tmp, patch.object(alpha, 'STATE', Path(tmp)):
+            for hour in (14, 15):
+                alpha.publish_research_alerts([prior, *result], f'2026-12-29T{hour}:00:00Z')
+            alerts = alpha.load(Path(tmp) / 'research-alerts.json', [])
+        self.assertEqual([a['id'] for a in alerts], ['filing-HIGH_PRIORITY_REVIEW'])
+
+        pending = dict(id='newer', cik=1, form='10-Q', date='2026-12-29')
+        self.assertEqual(alpha.valuation_candidates([prior], [pending], {}, '2026-12-29'), [])
+        self.assertEqual(alpha.valuation_candidates([prior], [], {}, '2027-04-01'), [])
+
 
 if __name__ == '__main__':
     unittest.main()
