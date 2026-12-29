@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-28T16:28:47+00:00**
+Last scan recorded **2026-12-29T00:48:35+00:00**
 
-**162** processed this scan · **0** queued · **0** source issues
+**179** processed this scan · **0** queued · **1** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -14,20 +14,20 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**241** live filing decisions.
+**244** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
 | Financial lead | 2 |
-| Missing evidence | 64 |
+| Missing evidence | 67 |
 | Failed profitable-growth screen | 175 |
 
 ```mermaid
 pie showData
     "Financial lead" : 2
-    "Missing evidence" : 64
+    "Missing evidence" : 67
     "Failed profitable-growth screen" : 175
 ```
 
@@ -38,16 +38,16 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 108 | 106 |
-| operating income | 71 | 100 |
-| prior quarterly growth | 65 | 135 |
-| quarterly revenue | 40 | 86 |
-| free cash flow | 40 | 101 |
-| material risk review | 0 | 241 |
-| Trading 212 Invest availability | 0 | 241 |
-| EV / annual operating income | 1 | 238 |
-| EV / annual sales | 0 | 236 |
-| market cap USD | 11 | 220 |
+| quarterly revenue growth | 108 | 109 |
+| operating income | 71 | 103 |
+| prior quarterly growth | 65 | 138 |
+| quarterly revenue | 40 | 89 |
+| free cash flow | 40 | 104 |
+| material risk review | 0 | 244 |
+| Trading 212 Invest availability | 0 | 244 |
+| EV / annual operating income | 1 | 241 |
+| EV / annual sales | 0 | 239 |
+| market cap USD | 11 | 223 |
 
 <details>
 <summary>Recent rejected filings</summary>
@@ -86,29 +86,30 @@ A filing can appear under several checks.
 
 IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
 
+- **Lavenzia Corp (0002166689) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2166689/0002166689-26-000003.txt>)
+  commercial launch, commercial launch, commercial launch, commercialization, commercial launch, commercialization
 - **AMSS** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1851491/0001575872-26-000858.txt>)
   commercialization, commercialization, commercialization
+- **Edge Total Intelligence Inc. (0002086584) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2086584/0001493152-26-058415.txt>)
+  customer deployments, commercialization, commercialization, patent
 - **APVO** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1671584/0001193125-26-509266.txt>)
   commercialization, commercialization
+- **ClearThink 2 Acquisition Corp. (0002164352) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2164352/0001185185-26-006258.txt>)
 - **T3 Defense Inc. (0001787518) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1787518/0001185185-26-006243.txt>)
   patent, commercialization, patent
-- **LTRN** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1763950/0001493152-26-058221.txt>)
-  patent, patent, patent
-- **SOAR AI, Inc. (0001853070) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1853070/0001493152-26-058184.txt>)
-- **IntelliCloud Warehouse Holdings Ltd. (0002151855) (Filer)** · 2026-12-23 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2151855/0001213900-26-132543.txt>)
 
-- **MEDS** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2030763/0001493152-26-058358.txt>)
+- **WULF** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1083301/0001628280-26-081321.txt>)
   patent
-- **BOF** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1962481/0001493152-26-058354.txt>)
+- **SBMT** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2067674/0001539497-26-003420.txt>)
+  first commercial delivery, first commercial delivery
+- **ZOAR** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2078148/0001493152-26-058507.txt>)
   patent, patent
-- **RIME** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/923601/0001493152-26-058349.txt>)
+- **Soluna Holdings, Inc (0000064463) (Filer)** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/64463/0001493152-26-058446.txt>)
   patent, patent, patent
-- **NSPR** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1433607/0001493152-26-058330.txt>)
-  commercial launch, commercialization, commercialization, commercial launch
-- **MIRA** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1904286/0001493152-26-058327.txt>)
-  commercialization, patent, patent
-- **TNXP** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1430306/0001493152-26-058301.txt>)
-  Patent, Patent, Patent
+- **GNLX** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1231457/0001493152-26-058414.txt>)
+  patent
+- **FRSX** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1691221/0001493152-26-058408.txt>)
+  Commercialization, Commercialization, Commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -143,6 +144,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- USAspending: top 100 only; more awards exist
 
 [Full research ledger](state/live.json)
