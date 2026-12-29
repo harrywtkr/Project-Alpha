@@ -407,16 +407,25 @@ def growth_status(decision):
     return 'FINANCIAL_LEAD'
 
 
+def is_early_dilution_candidate(record):
+    decision = record.get('decision') or {}
+    metrics = record.get('metrics') or {}
+    passed = CORE_FINANCIAL_CHECKS - {'share dilution'}
+    dilution = metrics.get('dilution')
+    failed = set(decision.get('failed', ()))
+    return ('share dilution' in failed and failed <= (PRICE_CHECKS | {'share dilution'}) and
+            passed.issubset(decision.get('passed', ())) and
+            dilution is not None and
+            RULES['max_dilution'] < dilution <= RULES['max_dilution'] + EARLY_DILUTION_HEADROOM)
+
+
 def is_early_research(record, asof):
     decision = record.get('decision') or {}
     metrics = record.get('metrics') or {}
-    passed = CORE_FINANCIAL_CHECKS - {'share dilution'} | (PRICE_CHECKS - VALUATION_CHECKS)
-    dilution = metrics.get('dilution')
-    period_end = metrics.get('period_end')
-    return (set(decision.get('failed', ())) == {'share dilution'} and
-            passed.issubset(decision.get('passed', ())) and
-            dilution is not None and
-            RULES['max_dilution'] < dilution <= RULES['max_dilution'] + EARLY_DILUTION_HEADROOM and
+    period_end, price_date = metrics.get('period_end'), metrics.get('price_date')
+    return (is_early_dilution_candidate(record) and set(decision['failed']) == {'share dilution'} and
+            (PRICE_CHECKS - VALUATION_CHECKS).issubset(decision['passed']) and
+            price_date and 0 < days(price_date, asof) <= 4 and
             period_end and 0 <= days(period_end, asof) <= 150 and
             0 <= days(iso_date(record['date']), asof) <= EARLY_RESEARCH_DAYS)
 
@@ -452,10 +461,13 @@ def valuation_candidates(records, pending, attempts, today):
         decision = record.get('decision')
         metrics = record.get('metrics') or {}
         period_end = metrics.get('period_end')
-        if (record.get('ticker') and decision and period_end and
+        eligible_financials = (decision and CORE_FINANCIAL_CHECKS.issubset(decision['passed']) and
+                               set(decision['failed']) <= PRICE_CHECKS)
+        early_dilution = (is_early_dilution_candidate(record) and
+                          0 <= days(iso_date(record['date']), today) <= EARLY_RESEARCH_DAYS)
+        if (record.get('ticker') and period_end and
                 0 <= days(period_end, today) <= 150 and
-                CORE_FINANCIAL_CHECKS.issubset(decision['passed']) and
-                set(decision['failed']) <= PRICE_CHECKS and
+                (eligible_financials or early_dilution) and
                 attempts.get(record['id'], '') < today):
             candidates.append(record)
     return sorted(candidates, key=lambda record: (attempts.get(record['id'], ''), record['id']))
@@ -645,6 +657,13 @@ def render(records, errors, stats):
         lines.extend(['### Early research', ''])
         add_records(early, 8, evidence=lambda r: 'Share dilution exceeds the main screen limit. '
                     'Market cap, liquidity, run-up and the other core financial checks passed.')
+    recent_rechecks = sorted((record for record in decisions if record.get('valuation_reviewed_on')),
+                             key=lambda record: record['valuation_reviewed_on'], reverse=True)
+    if recent_rechecks:
+        lines.extend(['### Latest valuation rechecks', ''])
+        add_records(recent_rechecks, 8, evidence=lambda r:
+                    'Failed checks: ' + (', '.join(r['decision']['failed']) or 'none') +
+                    '. Missing evidence: ' + (', '.join(r['decision']['missing']) or 'none') + '.')
     reviewed_liquidity = [record for record in decisions if record.get('ticker') and
                           record.get('metrics', {}).get('liquidity_review_date')]
     if reviewed_liquidity:
