@@ -2864,6 +2864,9 @@
     "0001104659-26-141155": "2026-12-29",
     "0001104659-26-141160": "2026-12-29",
     "0001104659-26-141165": "2026-12-29",
+    "0001104659-26-141168": "2026-12-29",
+    "0001104659-26-141169": "2026-12-29",
+    "0001104659-26-141170": "2026-12-29",
     "0001105078-26-000002": "2026-12-18",
     "0001105838-26-000011": "2026-12-17",
     "0001105838-26-000014": "2026-12-19",
@@ -6935,6 +6938,7 @@
     "0001213900-26-133343": "2026-12-29",
     "0001213900-26-133346": "2026-12-29",
     "0001213900-26-133348": "2026-12-29",
+    "0001213900-26-133349": "2026-12-29",
     "0001214659-26-015090": "2026-12-15",
     "0001214659-26-015106": "2026-12-15",
     "0001214659-26-015109": "2026-12-12",
@@ -11451,6 +11455,7 @@
     "0001628280-26-081361": "2026-12-29",
     "0001628280-26-081362": "2026-12-29",
     "0001628280-26-081363": "2026-12-29",
+    "0001628280-26-081367": "2026-12-29",
     "0001629473-26-000010": "2026-12-16",
     "0001629475-26-000010": "2026-12-16",
     "0001629963-26-000011": "2026-12-23",
@@ -12269,6 +12274,7 @@
     "0001731122-26-001545": "2026-12-23",
     "0001731122-26-001566": "2026-12-29",
     "0001731122-26-001567": "2026-12-29",
+    "0001731122-26-001569": "2026-12-29",
     "0001732485-26-000004": "2026-12-17",
     "0001732485-26-000006": "2026-12-17",
     "0001732772-26-000001": "2026-12-17",
@@ -12616,6 +12622,7 @@
     "0001794156-26-000042": "2026-12-17",
     "0001794156-26-000044": "2026-12-19",
     "0001794156-26-000046": "2026-12-29",
+    "0001794546-26-000028": "2026-12-29",
     "0001794887-26-000007": "2026-12-18",
     "0001794950-26-000002": "2026-12-17",
     "0001795113-26-000005": "2026-12-23",
@@ -15297,8 +15304,8 @@
     "deferred": 0,
     "errors": [],
     "pending": 0,
-    "processed": 77,
-    "scanned_at": "2026-12-29T13:18:42+00:00",
+    "processed": 7,
+    "scanned_at": "2026-12-29T13:36:44+00:00",
     "warnings": []
   },
   "pending": {},
@@ -286350,6 +286357,137 @@
       "status": "CATALYST_LEAD",
       "ticker": "BETRF",
       "url": "https://www.sec.gov/Archives/edgar/data/1464165/0001477932-26-007777.txt"
+    },
+    {
+      "cik": 1321851,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001104659-26-141168",
+      "name": "Origin Agritech LTD (0001321851) (Filer)",
+      "path": "edgar/data/1321851/0001104659-26-141168.txt",
+      "signals": {
+        "contract": [
+          "entered into a Securities Purchase Agreement (the “Agreement",
+          "signed a Securities Purchase Agreement"
+        ],
+        "technology": [
+          "commercialization",
+          "commercialization"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "SEED",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321851/0001104659-26-141168.txt"
+    },
+    {
+      "cik": 1783464,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001104659-26-141169",
+      "insider": {
+        "issuer_cik": "0000004977",
+        "issuer_ticker": "AFL",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Japan Post Holdings Co., Ltd. (0001783464) (Reporting)",
+      "path": "edgar/data/1783464/0001104659-26-141169.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "AFL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-141169.txt"
+    },
+    {
+      "cik": 1783464,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001104659-26-141170",
+      "insider": {
+        "issuer_cik": "0000004977",
+        "issuer_ticker": "AFL",
+        "purchase_value_usd_unverified_currency": 0,
+        "transactions": 0
+      },
+      "name": "Japan Post Holdings Co., Ltd. (0001783464) (Reporting)",
+      "path": "edgar/data/1783464/0001104659-26-141170.txt",
+      "status": "NO_MATERIAL_PURCHASE",
+      "ticker": "AFL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783464/0001104659-26-141170.txt"
+    },
+    {
+      "cik": 1023514,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001628280-26-081367",
+      "name": "HARMONY GOLD MINING CO LTD (0001023514) (Filer)",
+      "path": "edgar/data/1023514/0001628280-26-081367.txt",
+      "signals": {},
+      "status": "NO_TRIGGER",
+      "ticker": null,
+      "url": "https://www.sec.gov/Archives/edgar/data/1023514/0001628280-26-081367.txt"
+    },
+    {
+      "cik": 2070001,
+      "date": "2026-12-29",
+      "form": "4",
+      "id": "0001213900-26-133349",
+      "insider": {
+        "issuer_cik": "0002029138",
+        "issuer_ticker": "SAGT",
+        "purchase_value_usd_unverified_currency": 5775000.0,
+        "transactions": 1
+      },
+      "name": "Ng Chen Lok (0002070001) (Reporting)",
+      "path": "edgar/data/2070001/0001213900-26-133349.txt",
+      "status": "INSIDER_PURCHASE_LEAD",
+      "ticker": "SAGT",
+      "url": "https://www.sec.gov/Archives/edgar/data/2070001/0001213900-26-133349.txt"
+    },
+    {
+      "cik": 1815566,
+      "date": "2026-12-29",
+      "form": "6-K",
+      "id": "0001731122-26-001569",
+      "name": "Infobird Co., Ltd (0001815566) (Filer)",
+      "path": "edgar/data/1815566/0001731122-26-001569.txt",
+      "signals": {
+        "contract": [
+          "entered into a share transfer agreement (the “Share Transfer Agreement"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "IFBD",
+      "url": "https://www.sec.gov/Archives/edgar/data/1815566/0001731122-26-001569.txt"
+    },
+    {
+      "cik": 1794546,
+      "date": "2026-12-29",
+      "form": "8-K",
+      "id": "0001794546-26-000028",
+      "name": "CARLSMED, INC. (0001794546) (Filer)",
+      "path": "edgar/data/1794546/0001794546-26-000028.txt",
+      "signals": {
+        "contract": [
+          "entered into the Seventh Amendment (the “Seventh Amendment”) to the Loan and Security Agreement",
+          "entered into a Loan and Security Agreement (the “Hercules Loan Agreement",
+          "entered into an intercreditor and subordination agreement (the “Intercreditor Agreement"
+        ],
+        "policy": [
+          "Executive Order",
+          "Executive Order",
+          "Executive Order"
+        ],
+        "risk": [
+          "going concern"
+        ],
+        "technology": [
+          "Patent",
+          "patent",
+          "Patent"
+        ]
+      },
+      "status": "CATALYST_LEAD",
+      "ticker": "CARL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794546/0001794546-26-000028.txt"
     }
   ],
   "requeued_unpriced_leads_v1": true

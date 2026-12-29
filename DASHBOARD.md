@@ -2,13 +2,15 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-29T13:18:42+00:00**
+Last scan recorded **2026-12-29T13:36:44+00:00**
 
-**77** processed this scan · **0** queued · **0** source issues
+**7** processed this scan · **0** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
 ## Ready to investigate
+
+[Research alert history](state/research-alerts.json)
 
 No fully qualified or high-priority candidates in the live ledger.
 
@@ -98,18 +100,18 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercial launch, commercial launch, Commercial Launch, patent, patent, commercialization
 - **TMS** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2048951/0001193125-26-511076.txt>)
 
+- **CARL** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1794546/0001794546-26-000028.txt>)
+  Patent, patent, Patent
 - **BETRF** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1464165/0001477932-26-007777.txt>)
   patent, patent, patent
 - **CMND** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1892500/0001213900-26-133348.txt>)
   patent
 - **GRAN** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2027722/0001213900-26-133341.txt>)
   patent
+- **SEED** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1321851/0001104659-26-141168.txt>)
+  commercialization, commercialization
 - **Rigetti Computing, Inc. (0001838359) (Filer)** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1838359/0001104659-26-141165.txt>)
   customer deployments
-- **WULF** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1083301/0001628280-26-081321.txt>)
-  patent
-- **SBMT** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2067674/0001539497-26-003420.txt>)
-  first commercial delivery, first commercial delivery
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -137,7 +139,7 @@ Both chambers are included. A bill publication is a research lead. Verify its le
 
 ## Has the screen added value?
 
-Historical filing coverage **200 of 2,053**.
+Historical filing coverage **300 of 2,053**.
 
 The replay still needs dated returns and a benchmark comparison before it can show whether the screen added value.
 [Historical coverage](state/history-coverage.json) · [Historical decisions](state/historical-decisions.json)
