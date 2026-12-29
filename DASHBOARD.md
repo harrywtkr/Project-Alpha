@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-29T07:46:07+00:00**
+Last scan recorded **2026-12-29T13:18:42+00:00**
 
-**39** processed this scan · **0** queued · **0** source issues
+**77** processed this scan · **0** queued · **0** source issues
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -86,30 +86,30 @@ A filing can appear under several checks.
 
 IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
 
+- **ELPW** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2015691/0001493152-26-058548.txt>)
+  commercialization, commercialization, Patent
 - **Lavenzia Corp (0002166689) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2166689/0002166689-26-000003.txt>)
   commercial launch, commercial launch, commercial launch, commercialization, commercial launch, commercialization
 - **AMSS** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1851491/0001575872-26-000858.txt>)
   commercialization, commercialization, commercialization
 - **Edge Total Intelligence Inc. (0002086584) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2086584/0001493152-26-058415.txt>)
   customer deployments, commercialization, commercialization, patent
-- **APVO** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1671584/0001193125-26-509266.txt>)
-  commercialization, commercialization
-- **ClearThink 2 Acquisition Corp. (0002164352) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2164352/0001185185-26-006258.txt>)
-- **T3 Defense Inc. (0001787518) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1787518/0001185185-26-006243.txt>)
-  patent, commercialization, patent
+- **Soteria Battery Innovation Group Inc. (0001807687) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1807687/0001213900-26-133301.txt>)
+  commercial launch, commercial launch, Commercial Launch, patent, patent, commercialization
+- **TMS** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2048951/0001193125-26-511076.txt>)
 
+- **BETRF** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1464165/0001477932-26-007777.txt>)
+  patent, patent, patent
+- **CMND** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1892500/0001213900-26-133348.txt>)
+  patent
+- **GRAN** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2027722/0001213900-26-133341.txt>)
+  patent
+- **Rigetti Computing, Inc. (0001838359) (Filer)** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1838359/0001104659-26-141165.txt>)
+  customer deployments
 - **WULF** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1083301/0001628280-26-081321.txt>)
   patent
 - **SBMT** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2067674/0001539497-26-003420.txt>)
   first commercial delivery, first commercial delivery
-- **ZOAR** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2078148/0001493152-26-058507.txt>)
-  patent, patent
-- **Soluna Holdings, Inc (0000064463) (Filer)** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/64463/0001493152-26-058446.txt>)
-  patent, patent, patent
-- **GNLX** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1231457/0001493152-26-058414.txt>)
-  patent
-- **FRSX** · 2026-12-28 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1691221/0001493152-26-058408.txt>)
-  Commercialization, Commercialization, Commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
 
