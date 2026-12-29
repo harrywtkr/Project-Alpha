@@ -231,5 +231,39 @@ class TestShareCountDates(unittest.TestCase):
         self.assertNotIn('market cap USD', decision['failed'])
 
 
+class TestScanHealth(unittest.TestCase):
+    def test_award_limit_is_a_warning_but_source_failure_still_fails(self):
+        for source_failed in (False, True):
+            with self.subTest(source_failed=source_failed), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                with (
+                    patch.multiple(alpha, ROOT=root, STATE=root),
+                    patch('alpha.jget', return_value={}),
+                    patch('alpha.current_events', return_value=([], [])),
+                    patch('alpha.index_window', return_value=([], [], {})),
+                    patch('alpha.policy_events', return_value=[]),
+                    patch('alpha.congressional_events', return_value=[]),
+                    patch('alpha.award_events', return_value=([], True),
+                          side_effect=TimeoutError if source_failed else None),
+                    contextlib.redirect_stdout(io.StringIO()),
+                ):
+                    if source_failed:
+                        with self.assertRaises(SystemExit) as failure:
+                            alpha.run(None)
+                        self.assertEqual(failure.exception.code, 2)
+                    else:
+                        alpha.run(None)
+                scan = alpha.load(root / 'live.json', {})['last_scan']
+                page = (root / 'DASHBOARD.md').read_text()
+                self.assertEqual(scan['processed'], 0)
+                self.assertEqual(scan['pending'], 0)
+                if source_failed:
+                    self.assertIn('USAspending: TimeoutError', scan['errors'])
+                else:
+                    self.assertEqual(scan['errors'], [])
+                    self.assertIn('top 100 awards', scan['warnings'][0])
+                    self.assertIn('Coverage warning', page)
+
+
 if __name__ == '__main__':
     unittest.main()

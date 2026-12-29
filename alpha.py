@@ -476,7 +476,9 @@ def render(records, errors, stats):
     lines.extend(['The replay still needs dated returns and a benchmark comparison before it can show whether the screen added value.',
                   '[Historical coverage](state/history-coverage.json) · [Historical decisions](state/historical-decisions.json)', '',
                   '## Source health', ''])
-    lines.extend(['- ' + clean(error) for error in errors[:20]] or ['No issues reported in the last recorded scan.'])
+    source_health = ['- ' + clean(error) for error in errors[:20]]
+    source_health.extend('- Coverage warning · ' + clean(message) for message in stats.get('warnings', ()))
+    lines.extend(source_health or ['No issues reported in the last recorded scan.'])
     lines.extend(['', '[Full research ledger](state/live.json)'])
     (ROOT / 'DASHBOARD.md').write_text('\n'.join(lines) + '\n')
 
@@ -508,6 +510,7 @@ def filing_queue(pending, now=None):
 def run(args):
     deadline = time.monotonic() + 10 * 60
     state=load(STATE/'live.json',{'done':{},'pending':{},'records':[],'indexes':[]}); errors=[]; events=[]; today=TODAY(); now=dt.datetime.now(dt.timezone.utc)
+    warnings = []
     tickers=jget(SEC+'/files/company_tickers.json'); mapping={}; issuer_titles={}
     for row in tickers.values():
         cik = int(row['cik_str'])
@@ -537,7 +540,8 @@ def run(args):
             for e in awards:
                 if e['id'] not in state['done']:state['records'].append(e);state['done'][e['id']]=today
             state['last_award_scan']=today
-            if truncated:errors.append('USAspending: top 100 only; more awards exist')
+            if truncated:
+                warnings.append('USAspending returned the top 100 awards. More awards exist.')
         except Exception as e:errors.append('USAspending: '+type(e).__name__)
     if state.get('last_congress_scan') != today:
         try:
@@ -643,7 +647,8 @@ def run(args):
                 deferred += 1
     # Keep public SEC-derived evidence; no raw third-party price series or private account data.
     stats = {'processed': processed, 'pending': len(state['pending']), 'deferred': deferred,
-             'scanned_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
+             'scanned_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),
+             'warnings': warnings}
     state['last_scan'] = {**stats, 'errors': errors}
     save(STATE/'live.json', state)
     render(state['records'], errors, stats)
