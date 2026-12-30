@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-29T22:12:14+00:00**
+Last scan recorded **2026-12-30T02:51:31+00:00**
 
-**146** processed this scan · **0** queued · **0** source issues
+**180** processed this scan · **230** queued · **0** source issues
 
 **0** existing filings rechecked with newer closing prices.
 
@@ -39,7 +39,7 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**250** live filing decisions.
+**251** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
@@ -47,12 +47,12 @@ No fully qualified or high-priority candidates in the live ledger.
 | High-priority review | 0 |
 | Financial lead | 0 |
 | Missing evidence | 71 |
-| Failed profitable-growth screen | 179 |
+| Failed profitable-growth screen | 180 |
 
 ```mermaid
 pie showData
     "Missing evidence" : 71
-    "Failed profitable-growth screen" : 179
+    "Failed profitable-growth screen" : 180
 ```
 
 
@@ -62,22 +62,24 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 108 | 115 |
-| operating income | 72 | 108 |
-| prior quarterly growth | 65 | 144 |
-| quarterly revenue | 41 | 94 |
-| free cash flow | 41 | 109 |
-| material risk review | 0 | 250 |
-| Trading 212 Invest availability | 0 | 249 |
-| EV / annual operating income | 1 | 246 |
-| EV / annual sales | 0 | 244 |
-| market cap USD | 11 | 228 |
+| quarterly revenue growth | 108 | 116 |
+| operating income | 72 | 109 |
+| prior quarterly growth | 65 | 145 |
+| quarterly revenue | 41 | 95 |
+| free cash flow | 41 | 110 |
+| material risk review | 0 | 251 |
+| Trading 212 Invest availability | 0 | 250 |
+| EV / annual operating income | 1 | 247 |
+| EV / annual sales | 0 | 245 |
+| market cap USD | 11 | 229 |
 
 <details>
 <summary>Recent rejected filings</summary>
 
 - **CNBX** · 2026-12-29 · [Original source](<https://www.sec.gov/Archives/edgar/data/1343009/0001683168-26-009801.txt>)
   Failed checks — quarterly revenue, operating income
+- **CIMG** · 2026-12-29 · [Original source](<https://www.sec.gov/Archives/edgar/data/1527613/0001493152-26-058619.txt>)
+  Failed checks — share dilution
 - **MTTN** · 2026-12-29 · [Original source](<https://www.sec.gov/Archives/edgar/data/2075109/0001213900-26-133549.txt>)
   Failed checks — free cash flow
 - **GSHD** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1726978/0001726978-26-000101.txt>)
@@ -94,8 +96,6 @@ A filing can appear under several checks.
   Failed checks — free cash flow
 - **CTXR** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1506251/0001213900-26-132574.txt>)
   Failed checks — share dilution
-- **AREC** · 2026-12-22 · [Original source](<https://www.sec.gov/Archives/edgar/data/1590715/0001477932-26-007697.txt>)
-  Failed checks — fresh reporting period, quarterly revenue, operating income
 
 </details>
 
@@ -110,29 +110,28 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 - **Veraxa Biotech AG - Post de-SPAC (0002079109) (Filer)** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2079109/0001829126-26-013890.txt>)
   commercial launch, commercial launch, commercial launch, Patent, patent, Commercialization
+- **VBIO** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1787740/0001683168-26-009811.txt>)
+  commercialization, commercialization
 - **ELPW** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2015691/0001493152-26-058548.txt>)
   commercialization, commercialization, Patent
+- **Siris Performance Acquisition Corp. (0002167374) (Filer)** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2167374/0001213900-26-133632.txt>)
 - **A.D.A.M. Innovations Corp (0002146981) (Filer)** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2146981/0001104659-26-141341.txt>)
   commercialization, commercialization, commercialization
 - **Lavenzia Corp (0002166689) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2166689/0002166689-26-000003.txt>)
   commercial launch, commercial launch, commercial launch, commercialization, commercial launch, commercialization
-- **AMSS** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1851491/0001575872-26-000858.txt>)
-  commercialization, commercialization, commercialization
-- **Edge Total Intelligence Inc. (0002086584) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2086584/0001493152-26-058415.txt>)
-  customer deployments, commercialization, commercialization, patent
 
 - **CARL** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1794546/0001794546-26-000028.txt>)
   Patent, patent, Patent
 - **CLRO** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002511.txt>)
   patent, patent, patent
+- **FBDT** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1892704/0001493152-26-058621.txt>)
+  patent, Patent, patent
 - **Cycurion, Inc. (0001868419) (Filer)** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1868419/0001493152-26-058595.txt>)
   patent, patent, patent
 - **MEDS** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2030763/0001493152-26-058589.txt>)
   patent
 - **Isiah Enterprises, Inc. (0001622244) (Filer)** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1622244/0001493152-26-058576.txt>)
   commercialization
-- **BETRF** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1464165/0001477932-26-007777.txt>)
-  patent, patent, patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
@@ -143,10 +142,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006** · 2026-12-27 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-109hr4912rh>)
-- **H. Res. 1711 (IH) - Original Resolution urging the President of the United States and the United Nations to give peace a chance by recognizing the Palestinian nation’s right to exist as a sovereign nation-state, with borders to be negotiated, and to support Palestine’s admission to the United Nation** · 2026-12-25 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hres1711ih>)
-- **H.R. 3307 (RDS) - Eastern Mediterranean Gateway Act** · 2026-12-25 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr3307rds>)
-- **H.R. 3286 (RDS) - Mammoth Cave National Park Boundary Adjustment Act of 2026** · 2026-12-25 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr3286rds>)
+- **S. Res. 1006 (ATS) - Congratulating Adams State University&#x27;s men’s and women’s cross country teams for winning the 2026 National Collegiate Athletic Association Division II Cross Country Championships.** · 2026-12-29 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres1006ats>)
+- **S. 6084 (CPS) - Space Ready Let&#x27;s Go Act** · 2026-12-29 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6084cps>)
+- **S. 6016 (IS) - No Betting on Patients Act** · 2026-12-29 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6016is>)
+- **S. 6002 (IS) - Buy Green Act of 2026** · 2026-12-29 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6002is>)
 
 - **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026** · 2026-12-17 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on>)
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
@@ -167,6 +166,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- Coverage warning · USAspending returned the top 100 awards. More awards exist.
 
 [Full research ledger](state/live.json)
