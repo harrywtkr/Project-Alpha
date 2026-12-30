@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-30T09:59:45+00:00**
+Last scan recorded **2026-12-30T17:39:36+00:00**
 
-**58** processed this scan · **0** queued · **0** source issues
+**107** processed this scan · **0** queued · **0** source issues
 
 **0** existing filings rechecked with newer closing prices.
 
@@ -120,18 +120,18 @@ IPOs and company-reported product or customer milestones can appear here before 
 - **Lavenzia Corp (0002166689) (Filer)** · 2026-12-28 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2166689/0002166689-26-000003.txt>)
   commercial launch, commercial launch, commercial launch, commercialization, commercial launch, commercialization
 
-- **CARL** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1794546/0001794546-26-000028.txt>)
-  Patent, patent, Patent
-- **CLRO** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/840715/0001753926-26-002511.txt>)
-  patent, patent, patent
-- **FBDT** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1892704/0001493152-26-058621.txt>)
-  patent, Patent, patent
-- **Cycurion, Inc. (0001868419) (Filer)** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1868419/0001493152-26-058595.txt>)
-  patent, patent, patent
-- **MEDS** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2030763/0001493152-26-058589.txt>)
-  patent
-- **Isiah Enterprises, Inc. (0001622244) (Filer)** · 2026-12-29 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1622244/0001493152-26-058576.txt>)
+- **ALRTF** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1930419/0001903596-26-000466.txt>)
+  commercialization, commercialization, commercialization
+- **IBG** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1924482/0001731122-26-001577.txt>)
+  patent, patent
+- **HUTCHMED (China) Ltd (0001648257) (Filer)** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1648257/0001648257-26-000091.txt>)
   commercialization
+- **BFRI** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1858685/0001493152-26-058715.txt>)
+  commercial launch, commercial launch, commercialization, commercial launch, commercial launch
+- **OXBRIDGE RE HOLDINGS Ltd (0001584831) (Filer)** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1584831/0001493152-26-058710.txt>)
+  commercialization
+- **SharonAI Holdings Inc. (0002068385) (Filer)** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2068385/0001493152-26-058703.txt>)
+  patent
 
 ### Emerging growth, turnarounds and funded catalysts
 
