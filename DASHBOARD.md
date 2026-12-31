@@ -2,11 +2,11 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-31T03:44:11+00:00**
+Last scan recorded **2026-12-31T11:41:44+00:00**
 
-**180** processed this scan · **127** queued · **0** source issues
+**178** processed this scan · **0** queued · **0** source issues
 
-**2** existing filings rechecked with newer closing prices.
+**0** existing filings rechecked with newer closing prices.
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -39,19 +39,19 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**256** live filing decisions.
+**257** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
 | Financial lead | 0 |
-| Missing evidence | 72 |
+| Missing evidence | 73 |
 | Failed profitable-growth screen | 184 |
 
 ```mermaid
 pie showData
-    "Missing evidence" : 72
+    "Missing evidence" : 73
     "Failed profitable-growth screen" : 184
 ```
 
@@ -62,16 +62,16 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 110 | 119 |
-| operating income | 74 | 111 |
-| prior quarterly growth | 67 | 148 |
-| quarterly revenue | 43 | 97 |
-| free cash flow | 42 | 113 |
-| material risk review | 0 | 256 |
-| Trading 212 Invest availability | 0 | 255 |
-| EV / annual operating income | 1 | 252 |
-| EV / annual sales | 0 | 250 |
-| market cap USD | 11 | 234 |
+| quarterly revenue growth | 110 | 120 |
+| operating income | 74 | 112 |
+| prior quarterly growth | 67 | 149 |
+| quarterly revenue | 43 | 98 |
+| free cash flow | 42 | 114 |
+| material risk review | 0 | 257 |
+| Trading 212 Invest availability | 0 | 256 |
+| EV / annual operating income | 1 | 253 |
+| EV / annual sales | 0 | 251 |
+| market cap USD | 11 | 235 |
 
 <details>
 <summary>Recent rejected filings</summary>
@@ -119,18 +119,18 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercialization, commercialization, Patent
 - **Siris Performance Acquisition Corp. (0002167374) (Filer)** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2167374/0001213900-26-133632.txt>)
 
+- **Clinuvel Pharmaceuticals Ltd (0001290877) (Filer)** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1290877/0001493152-26-058951.txt>)
+  patent
+- **SVA** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1084201/0001213900-26-134228.txt>)
+  commercialization
+- **Siddhi Acquisition Corp (Cayman Islands) (0002034037) (Filer)** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2034037/0001213900-26-134224.txt>)
+  patent, patent, Patent
+- **PC** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1998056/0001185185-26-006314.txt>)
+  patent
+- **Blueport Acquisition Ltd (0002064177) (Filer)** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2064177/0001185185-26-006310.txt>)
+  commercialization
 - **ALRTF** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1930419/0001903596-26-000466.txt>)
   commercialization, commercialization, commercialization
-- **Blaize Holdings, Inc. (0001871638) (Filer)** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1871638/0001871638-26-000098.txt>)
-  commercialization, Patent, Patent
-- **IBG** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1924482/0001731122-26-001577.txt>)
-  patent, patent
-- **HUTCHMED (China) Ltd (0001648257) (Filer)** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1648257/0001648257-26-000091.txt>)
-  commercialization
-- **BullFrog AI Holdings, Inc. (0001829247) (Filer)** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1829247/0001628280-26-081495.txt>)
-  commercialization, commercialization
-- **Cycurion, Inc. (0001868419) (Filer)** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1868419/0001493152-26-058909.txt>)
-  commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
 
