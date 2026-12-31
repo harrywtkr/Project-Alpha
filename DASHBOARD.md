@@ -2,11 +2,11 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-30T23:00:42+00:00**
+Last scan recorded **2026-12-31T03:41:35+00:00**
 
-**180** processed this scan · **0** queued · **0** source issues
+**180** processed this scan · **307** queued · **0** source issues
 
-**0** existing filings rechecked with newer closing prices.
+**2** existing filings rechecked with newer closing prices.
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -24,13 +24,13 @@ No fully qualified or high-priority candidates in the live ledger.
 ### Latest valuation rechecks
 
 - **FEIM** · 2026-12-15 · [Original source](<https://www.sec.gov/Archives/edgar/data/39020/0001185185-26-006053.txt>)
-  Valuation rechecked using the 2026-12-28 close. Failed checks: share dilution, 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+  Valuation rechecked using the 2026-12-29 close. Failed checks: share dilution, 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+- **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
+  Valuation rechecked using the 2026-12-29 close. Failed checks: 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
 - **P** · 2026-12-09 · [Original source](<https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt>)
   Valuation rechecked using the 2026-12-28 close. Failed checks: market cap USD. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
 - **DELL** · 2026-12-08 · [Original source](<https://www.sec.gov/Archives/edgar/data/1571996/0001571996-26-000054.txt>)
   Valuation rechecked using the 2026-12-28 close. Failed checks: market cap USD. Missing evidence: material risk review, Trading 212 Invest availability.
-- **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
-  Valuation rechecked using the 2026-12-28 close. Failed checks: 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
 
 ### Independently checked liquidity
 
@@ -141,10 +141,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **S. Res. 1006 (ATS) - Congratulating Adams State University&#x27;s men’s and women’s cross country teams for winning the 2026 National Collegiate Athletic Association Division II Cross Country Championships.** · 2026-12-29 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres1006ats>)
-- **S. 6084 (CPS) - Space Ready Let&#x27;s Go Act** · 2026-12-29 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6084cps>)
-- **S. 6016 (IS) - No Betting on Patients Act** · 2026-12-29 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6016is>)
-- **S. 6002 (IS) - Buy Green Act of 2026** · 2026-12-29 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6002is>)
+- **S. Res. 1012 (ATS) - Honoring the courage and humanitarian legacy of Archbishop Damaskinos of Athens during the Holocaust.** · 2026-12-30 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres1012ats>)
+- **S. 6034 (IS) - Tracking and Recognizing Unlawful ExpenditureS in Congressional scoring, Oversight, Reporting, and EstimateS Act** · 2026-12-30 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6034is>)
+- **S. 6017 (IS) - Stop Illegal Impoundments Act** · 2026-12-30 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6017is>)
+- **S. 6015 (IS) - Private Prison Information Act of 2026** · 2026-12-30 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119s6015is>)
 
 - **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026** · 2026-12-17 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on>)
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
@@ -165,6 +165,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- Coverage warning · USAspending returned the top 100 awards. More awards exist.
 
 [Full research ledger](state/live.json)
