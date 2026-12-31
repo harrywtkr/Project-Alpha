@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2026-12-31T11:41:44+00:00**
+Last scan recorded **2026-12-31T19:07:19+00:00**
 
-**178** processed this scan · **0** queued · **0** source issues
+**72** processed this scan · **0** queued · **0** source issues
 
 **0** existing filings rechecked with newer closing prices.
 
@@ -39,7 +39,7 @@ No fully qualified or high-priority candidates in the live ledger.
 
 ## Screening outcomes
 
-**257** live filing decisions.
+**259** live filing decisions.
 
 | Outcome | Filings |
 |---|---:|
@@ -47,12 +47,12 @@ No fully qualified or high-priority candidates in the live ledger.
 | High-priority review | 0 |
 | Financial lead | 0 |
 | Missing evidence | 73 |
-| Failed profitable-growth screen | 184 |
+| Failed profitable-growth screen | 186 |
 
 ```mermaid
 pie showData
     "Missing evidence" : 73
-    "Failed profitable-growth screen" : 184
+    "Failed profitable-growth screen" : 186
 ```
 
 
@@ -62,20 +62,24 @@ A filing can appear under several checks.
 
 | Check | Failed | Missing evidence |
 |---|---:|---:|
-| quarterly revenue growth | 110 | 120 |
-| operating income | 74 | 112 |
-| prior quarterly growth | 67 | 149 |
-| quarterly revenue | 43 | 98 |
-| free cash flow | 42 | 114 |
-| material risk review | 0 | 257 |
-| Trading 212 Invest availability | 0 | 256 |
-| EV / annual operating income | 1 | 253 |
-| EV / annual sales | 0 | 251 |
-| market cap USD | 11 | 235 |
+| quarterly revenue growth | 112 | 120 |
+| operating income | 75 | 112 |
+| prior quarterly growth | 68 | 149 |
+| quarterly revenue | 44 | 98 |
+| free cash flow | 42 | 115 |
+| material risk review | 0 | 259 |
+| Trading 212 Invest availability | 0 | 258 |
+| EV / annual operating income | 1 | 255 |
+| EV / annual sales | 0 | 253 |
+| market cap USD | 11 | 237 |
 
 <details>
 <summary>Recent rejected filings</summary>
 
+- **GSMT** · 2026-12-31 · [Original source](<https://www.sec.gov/Archives/edgar/data/1940243/0001940243-26-000028.txt>)
+  Failed checks — quarterly revenue, quarterly revenue growth, operating income
+- **TAYD** · 2026-12-31 · [Original source](<https://www.sec.gov/Archives/edgar/data/96536/0001376474-26-000772.txt>)
+  Failed checks — quarterly revenue growth, prior quarterly growth
 - **WAST** · 2026-12-30 · [Original source](<https://www.sec.gov/Archives/edgar/data/1515139/0001493152-26-058906.txt>)
   Failed checks — quarterly revenue, quarterly revenue growth, prior quarterly growth, operating income, share dilution
 - **QGAI** · 2026-12-30 · [Original source](<https://www.sec.gov/Archives/edgar/data/1663038/0001477932-26-007826.txt>)
@@ -92,10 +96,6 @@ A filing can appear under several checks.
   Failed checks — free cash flow
 - **GSHD** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1726978/0001726978-26-000101.txt>)
   Failed checks — quarterly revenue growth
-- **SRCO** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/318299/0001493152-26-058237.txt>)
-  Failed checks — quarterly revenue, quarterly revenue growth, prior quarterly growth, operating income, share dilution
-- **OPTT** · 2026-12-23 · [Original source](<https://www.sec.gov/Archives/edgar/data/1378140/0001493152-26-058232.txt>)
-  Failed checks — quarterly revenue, cash runway, operating income, free cash flow
 
 </details>
 
@@ -108,6 +108,8 @@ No entries recorded.
 
 IPOs and company-reported product or customer milestones can appear here before profitability. These are discovery leads.
 
+- **PTIX** · 2026-12-31 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1022899/0001493152-26-058854.txt>)
+  commercial launch, patent, Commercialization, commercialization
 - **BAIGU YAN INC. (0002169250) (Filer)** · 2026-12-30 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2169250/0001520138-26-000605.txt>)
 - **CELU** · 2026-12-30 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/1752828/0001493152-26-058887.txt>)
   commercialization, commercialization, commercialization
@@ -117,20 +119,19 @@ IPOs and company-reported product or customer milestones can appear here before 
   commercialization, commercialization
 - **ELPW** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2015691/0001493152-26-058548.txt>)
   commercialization, commercialization, Patent
-- **Siris Performance Acquisition Corp. (0002167374) (Filer)** · 2026-12-29 · IPO filing · [Original source](<https://www.sec.gov/Archives/edgar/data/2167374/0001213900-26-133632.txt>)
 
+- **INCR** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1857030/0001493152-26-058975.txt>)
+  commercialization
+- **SEV** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1786471/0001493152-26-058972.txt>)
+  patent, patent
+- **INBS** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1725430/0001493152-26-058971.txt>)
+  patent
 - **Clinuvel Pharmaceuticals Ltd (0001290877) (Filer)** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1290877/0001493152-26-058951.txt>)
   patent
-- **SVA** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1084201/0001213900-26-134228.txt>)
-  commercialization
-- **Siddhi Acquisition Corp (Cayman Islands) (0002034037) (Filer)** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2034037/0001213900-26-134224.txt>)
-  patent, patent, Patent
-- **PC** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1998056/0001185185-26-006314.txt>)
+- **BOSC** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1005516/0001213900-26-134372.txt>)
+  patent, patent, patent
+- **EZGO** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1806904/0001213900-26-134268.txt>)
   patent
-- **Blueport Acquisition Ltd (0002064177) (Filer)** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/2064177/0001185185-26-006310.txt>)
-  commercialization
-- **ALRTF** · 2026-12-30 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1930419/0001903596-26-000466.txt>)
-  commercialization, commercialization, commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
 
