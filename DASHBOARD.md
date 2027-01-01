@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2027-01-01T00:30:13+00:00**
+Last scan recorded **2027-01-01T07:36:41+00:00**
 
-**180** processed this scan · **16** queued · **0** source issues
+**42** processed this scan · **0** queued · **0** source issues
 
 **2** existing filings rechecked with newer closing prices.
 
@@ -25,12 +25,12 @@ No fully qualified or high-priority candidates in the live ledger.
 
 - **FEIM** · 2026-12-15 · [Original source](<https://www.sec.gov/Archives/edgar/data/39020/0001185185-26-006053.txt>)
   Valuation rechecked using the 2026-12-30 close. Failed checks: share dilution, 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+- **P** · 2026-12-09 · [Original source](<https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt>)
+  Valuation rechecked using the 2026-12-31 close. Failed checks: market cap USD. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+- **DELL** · 2026-12-08 · [Original source](<https://www.sec.gov/Archives/edgar/data/1571996/0001571996-26-000054.txt>)
+  Valuation rechecked using the 2026-12-31 close. Failed checks: market cap USD. Missing evidence: material risk review, Trading 212 Invest availability.
 - **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
   Valuation rechecked using the 2026-12-30 close. Failed checks: 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
-- **P** · 2026-12-09 · [Original source](<https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt>)
-  Valuation rechecked using the 2026-12-29 close. Failed checks: market cap USD. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
-- **DELL** · 2026-12-08 · [Original source](<https://www.sec.gov/Archives/edgar/data/1571996/0001571996-26-000054.txt>)
-  Valuation rechecked using the 2026-12-29 close. Failed checks: market cap USD. Missing evidence: material risk review, Trading 212 Invest availability.
 
 ### Independently checked liquidity
 
@@ -129,15 +129,15 @@ IPOs and company-reported product or customer milestones can appear here before 
   patent, patent, patent
 - **LIS** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1973276/0001493152-26-059073.txt>)
   commercialization, commercialization
-- **INCR** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1857030/0001493152-26-058975.txt>)
-  commercialization
-- **SEV** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1786471/0001493152-26-058972.txt>)
+- **NAKA** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1946573/0001493152-26-059060.txt>)
   patent, patent
+- **OKYO** · 2026-12-31 · Company-reported milestone · [Original source](<https://www.sec.gov/Archives/edgar/data/1849296/0001493152-26-059057.txt>)
+  first commercial sale, commercialization, commercialization, commercialization
 
 ### Emerging growth, turnarounds and funded catalysts
 
 - **DELL** · 2026-12-08 · [Original source](<https://www.sec.gov/Archives/edgar/data/1571996/0001571996-26-000054.txt>)
-  Valuation rechecked using the 2026-12-29 close. TURNAROUND_REVIEW: drawdown + growth + nonnegative FCF; verify cause
+  Valuation rechecked using the 2026-12-31 close. TURNAROUND_REVIEW: drawdown + growth + nonnegative FCF; verify cause
 
 ## US legislation, executive actions and contracts
 
@@ -167,6 +167,6 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-- Coverage warning · USAspending returned the top 100 awards. More awards exist.
+No issues reported in the last recorded scan.
 
 [Full research ledger](state/live.json)
