@@ -1,6 +1,6 @@
 [
   {
-    "current": true,
+    "current": false,
     "detected_at": "2026-12-29T14:14:46+00:00",
     "early_exception": "thin liquidity",
     "failed": [
@@ -48,5 +48,51 @@
     "source": "https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt",
     "ticker": "BUKS",
     "tier": "EARLY_RESEARCH"
+  },
+  {
+    "current": true,
+    "detected_at": "2027-01-02T02:47:54+00:00",
+    "early_exception": null,
+    "failed": [],
+    "filing_date": "2026-12-04",
+    "id": "0001327688-26-000025-FINANCIAL_LEAD",
+    "market_source": "https://getmarkethistory.com/docs/guides/download-historical-price-data/",
+    "metrics": {
+      "cash": 15763000,
+      "dilution": 0.007246376811594235,
+      "fcf": 20871000,
+      "growth": 0.27349353049907577,
+      "liquidity": 9225091.094999999,
+      "market_cap": 701394000.0,
+      "op_income": 4551000,
+      "period_end": "2026-10-31",
+      "price_date": "2026-12-31",
+      "prior_growth": 0.254113676089446,
+      "revenue": 86120000,
+      "runup20": 0.3539039441910383
+    },
+    "missing": [
+      "EV / annual sales",
+      "EV / annual operating income",
+      "material risk review",
+      "Trading 212 Invest availability"
+    ],
+    "passed": [
+      "fresh reporting period",
+      "market cap USD",
+      "median daily dollar volume",
+      "quarterly revenue",
+      "quarterly revenue growth",
+      "prior quarterly growth",
+      "cash runway",
+      "operating income",
+      "free cash flow",
+      "share dilution",
+      "20-session price runup"
+    ],
+    "rule_version": "3.0.0",
+    "source": "https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt",
+    "ticker": "OOMA",
+    "tier": "FINANCIAL_LEAD"
   }
 ]

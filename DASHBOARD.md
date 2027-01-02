@@ -2,11 +2,11 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2027-01-01T22:12:34+00:00**
+Last scan recorded **2027-01-02T02:47:54+00:00**
 
-**0** processed this scan · **0** queued · **0** source issues
+**180** processed this scan · **37** queued · **2** source issues
 
-**0** existing filings rechecked with newer closing prices.
+**2** existing filings rechecked with newer closing prices.
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -16,21 +16,16 @@ Last scan recorded **2027-01-01T22:12:34+00:00**
 
 No fully qualified or high-priority candidates in the live ledger.
 
-### Early research
-
-- **BUKS** · 2026-12-11 · [Original source](<https://www.sec.gov/Archives/edgar/data/15847/0000015847-26-000055.txt>)
-  Early exception: thin liquidity.
-
 ### Latest valuation rechecks
 
 - **FEIM** · 2026-12-15 · [Original source](<https://www.sec.gov/Archives/edgar/data/39020/0001185185-26-006053.txt>)
-  Valuation rechecked using the 2026-12-30 close. Failed checks: share dilution, 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+  Valuation rechecked using the 2026-12-31 close. Failed checks: share dilution, 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
+- **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
+  Valuation rechecked using the 2026-12-31 close. Failed checks: none. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
 - **P** · 2026-12-09 · [Original source](<https://www.sec.gov/Archives/edgar/data/1474432/0001474432-26-000114.txt>)
   Valuation rechecked using the 2026-12-31 close. Failed checks: market cap USD. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
 - **DELL** · 2026-12-08 · [Original source](<https://www.sec.gov/Archives/edgar/data/1571996/0001571996-26-000054.txt>)
   Valuation rechecked using the 2026-12-31 close. Failed checks: market cap USD. Missing evidence: material risk review, Trading 212 Invest availability.
-- **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
-  Valuation rechecked using the 2026-12-30 close. Failed checks: 20-session price runup. Missing evidence: EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability.
 
 ### Independently checked liquidity
 
@@ -45,14 +40,15 @@ No fully qualified or high-priority candidates in the live ledger.
 |---|---:|
 | Fully qualified | 0 |
 | High-priority review | 0 |
-| Financial lead | 0 |
+| Financial lead | 1 |
 | Missing evidence | 74 |
-| Failed profitable-growth screen | 187 |
+| Failed profitable-growth screen | 186 |
 
 ```mermaid
 pie showData
+    "Financial lead" : 1
     "Missing evidence" : 74
-    "Failed profitable-growth screen" : 187
+    "Failed profitable-growth screen" : 186
 ```
 
 
@@ -101,8 +97,8 @@ A filing can appear under several checks.
 
 ### Financial watchlist
 
-No entries recorded.
-
+- **OOMA** · 2026-12-04 · [Original source](<https://www.sec.gov/Archives/edgar/data/1327688/0001327688-26-000025.txt>)
+  Valuation rechecked using the 2026-12-31 close. Missing evidence — EV / annual sales, EV / annual operating income, material risk review, Trading 212 Invest availability
 
 ## Early companies and commercial signals
 
@@ -143,10 +139,10 @@ IPOs and company-reported product or customer milestones can appear here before 
 
 Both chambers are included. A bill publication is a research lead. Verify its legislative status and any link to a company.
 
-- **S. Res. 983 (ATS) - Remembering the December 6, 2019, terrorist attack at Naval Air Station Pensacola and commemorating those who lost their lives, and those who were injured, in the line of duty.** · 2026-12-31 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres983ats>)
-- **S. Res. 948 (ATS) - Commending and congratulating Texas A&amp;M University for 150 years of service to the State of Texas and the United States.** · 2026-12-31 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres948ats>)
-- **S. Res. 862 (ATS) - Honoring the life and legacy of Dolly Parton, a daughter of Tennessee whose extraordinary contributions to music, philanthropy, literacy, education, health, conservation, and culture enriched the lives of countless Americans.** · 2026-12-31 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres862ats>)
-- **S. Res. 787 (IS) - Celebrating the historic anniversary of the June 24, 2022, decision of the Supreme Court of the United States in Dobbs v. Jackson Women’s Health Organization.** · 2026-12-31 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119sres787is>)
+- **H.R. 11624 (IH) - DCA Air Safety Act** · 2027-01-01 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr11624ih>)
+- **H.R. 11623 (IH) - Keep Veterans Powered Act of 2026** · 2027-01-01 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr11623ih>)
+- **H.R. 11621 (IH) - No Shortcuts for ICE Act** · 2027-01-01 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr11621ih>)
+- **H.R. 11620 (IH) - Flood Loss Offset and Affordability Tax Credit Act of 2026** · 2027-01-01 · Congressional bill · [Original source](<https://www.govinfo.gov/app/details/BILLS-119hr11620ih>)
 
 - **Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026** · 2026-12-17 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on>)
 - **Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry** · 2026-12-16 · Executive publication · [Original source](<https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas>)
@@ -167,6 +163,8 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 
 ## Source health
 
-No issues reported in the last recorded scan.
+- SEC index 2027/QTR1: HTTP 403
+- Trading 212 OOMA: HTTPError
+- Coverage warning · USAspending returned the top 100 awards. More awards exist.
 
 [Full research ledger](state/live.json)
