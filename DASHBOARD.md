@@ -2,11 +2,11 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2027-01-02T02:47:54+00:00**
+Last scan recorded **2027-01-02T09:41:43+00:00**
 
-**180** processed this scan · **37** queued · **2** source issues
+**37** processed this scan · **0** queued · **1** source issues
 
-**2** existing filings rechecked with newer closing prices.
+**0** existing filings rechecked with newer closing prices.
 
 **0** queued filings waiting for a retry after a source failure.
 
@@ -164,7 +164,5 @@ The replay still needs dated returns and a benchmark comparison before it can sh
 ## Source health
 
 - SEC index 2027/QTR1: HTTP 403
-- Trading 212 OOMA: HTTPError
-- Coverage warning · USAspending returned the top 100 awards. More awards exist.
 
 [Full research ledger](state/live.json)
