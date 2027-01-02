@@ -17434,8 +17434,8 @@
       "SEC index 2027/QTR1: HTTP 403"
     ],
     "pending": 0,
-    "processed": 37,
-    "scanned_at": "2027-01-02T09:41:43+00:00",
+    "processed": 0,
+    "scanned_at": "2027-01-02T16:40:36+00:00",
     "valuation_rechecks": 0,
     "warnings": []
   },

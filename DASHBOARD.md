@@ -2,9 +2,9 @@
 
 [Scanner runs](https://github.com/harrywtkr/Project-Alpha/actions/workflows/alpha.yml) · [Research alerts](https://github.com/harrywtkr/Project-Alpha/issues) · [Screening rules](rules.json)
 
-Last scan recorded **2027-01-02T09:41:43+00:00**
+Last scan recorded **2027-01-02T16:40:36+00:00**
 
-**37** processed this scan · **0** queued · **1** source issues
+**0** processed this scan · **0** queued · **1** source issues
 
 **0** existing filings rechecked with newer closing prices.
 
